@@ -1,5 +1,5 @@
 {
-"as_of": "2026.11.28.",
+"as_of": "2026.11.29.",
 "signal_note": "첫 조회를 기준으로 삼았습니다. 다음 조회부터 달라진 답변과 공식 자료 변경을 여기에 표시합니다.",
 "signals": [
 {
@@ -448,11 +448,11 @@
 }
 ],
 "news": {
-"as_of": "2026.11.28.",
+"as_of": "2026.11.29.",
 "rows": [
 {
 "name": "입지·지역 부담",
-"count": 95,
+"count": 91,
 "top": [
 {
 "t": "한국수력원자력, 경북 경주 나눔명문기업 명예의 전당 가입",
@@ -469,9 +469,31 @@
 ]
 },
 {
-"name": "정보·절차 신뢰",
-"count": 79,
+"name": "전력수요",
+"count": 82,
 "top": [
+{
+"t": "AI·반도체 전력 폭증에...대만도 탈원전 정책 폐기",
+"u": "https://www.fnnews.com/news/202611282317118449"
+},
+{
+"t": "원자력정책센터, 제12차 전기본 반영 위해 대형원전 10기 추가 제안",
+"u": "https://www.inpnews.kr/news/articleView.html?idxno=8390"
+},
+{
+"t": "AI 3강 목표에 전력수급 전략 부재, 12차 전기본에 명확한 답 필요",
+"u": "https://www.ainews1.co.kr/news/articleView.html?idxno=39241"
+}
+]
+},
+{
+"name": "정보·절차 신뢰",
+"count": 80,
+"top": [
+{
+"t": "정부, 반도체·AI 전력난 심화에도 원전 공론화 방식 비판 직면",
+"u": "https://www.ainews1.co.kr/news/articleView.html?idxno=39223"
+},
 {
 "t": "칼럼: 반도체 전력 수요 급증 속 원전 공론화 방식 비판",
 "u": "https://www.munhwa.com/article/11634632"
@@ -479,28 +501,6 @@
 {
 "t": "조희대 대법원장 탄핵 추진 및 제12차 전력수급기본계획 원전 공론화 파행",
 "u": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338714"
-},
-{
-"t": "원전 확대 측 불참 속 공론화위, 일정 강행 결정",
-"u": "https://www.energytimes.kr/news/articleView.html?idxno=71593"
-}
-]
-},
-{
-"name": "전력수요",
-"count": 78,
-"top": [
-{
-"t": "일본 도쿄전력, AI 데이터센터 유치 위해 송전망·원전 등 인프라에 9년간 10조2000억엔 투자",
-"u": "https://www.hankyung.com/article/2026112753541"
-},
-{
-"t": "신간 '전기 전쟁', AI 데이터센터 전력 수요와 빅테크의 원전 확보 경쟁 조명",
-"u": "https://www.hankyung.com/article/2026112752991"
-},
-{
-"t": "강창호, 데이터센터 전력 공급에 원자력 발전 핵심 역할 강조",
-"u": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525717"
 }
 ]
 },
@@ -509,23 +509,27 @@
 "count": 44,
 "top": [
 {
+"t": "미국 원자력규제위원회 규제개혁 이후 원전 계속운전 80년 승인 본격화",
+"u": "https://www.esnews.kr/news/articleView.html?idxno=7619"
+},
+{
+"t": "국내 원전 계속운전 규제 제도 개선 및 기간 확대 촉구",
+"u": "https://www.ainews1.co.kr/news/articleView.html?idxno=39227"
+},
+{
 "t": "부산연구원, 부산 지진재난 위험관리 방안 보고서 발간… 원전 위험 포함",
 "u": "https://www.newsis.com/view/NISX20261127_0003886699"
-},
-{
-"t": "원자력안전위원회, 2026년 하반기 방사선 안전관리자 전국 포럼 개최",
-"u": "https://www.yna.co.kr/view/AKR20261127126800017?input=1195m"
-},
-{
-"t": "원자력안전위원회, 2026년 하반기 방사선안전관리자 전국 포럼 개최",
-"u": "http://www.e-platform.net/news/articleView.html?idxno=107408"
 }
 ]
 },
 {
 "name": "대안 비교",
-"count": 29,
+"count": 30,
 "top": [
+{
+"t": "환경단체, COP31 앞두고 정부의 신규 원전 및 송전망 건설 계획 비판",
+"u": "https://www.newspenguin.com/news/articleView.html?idxno=22504"
+},
 {
 "t": "일본 도쿄전력, AI 데이터센터 유치 위해 송전망·원전 등 인프라에 9년간 10조2000억엔 투자",
 "u": "https://www.hankyung.com/article/2026112753541"
@@ -533,10 +537,6 @@
 {
 "t": "두산에너빌리티, 원전·가스터빈 이어 해상풍력 신성장 동력 추진",
 "u": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576766825281"
-},
-{
-"t": "과기정통부, 탄소중립 기술혁신 종합로드맵에서 원자력 제외",
-"u": "https://www.esgeconomy.com/news/articleView.html?idxno=17570"
 }
 ]
 },
@@ -560,8 +560,12 @@
 },
 {
 "name": "전기요금·비용",
-"count": 5,
+"count": 6,
 "top": [
+{
+"t": "독립신문, 독일 탈원전 이후 전력비용 상승 및 제조업 위축 보도",
+"u": "https://www.ainews1.co.kr/news/articleView.html?idxno=39239"
+},
 {
 "t": "신규 원전 건설 지연·비용 증가로 원전 장기 가동 추세 확산",
 "u": "https://www.ft.com/content/ea0f3201-34f4-4cd4-84f3-6510bcc8b313?syn-25a6b1a6=1"
@@ -569,10 +573,6 @@
 {
 "t": "신규 원전 공론화, 경제성 분석 및 사용후핵연료 처분비용 논의 한계 지적",
 "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261125010010013"
-},
-{
-"t": "김성환 기후장관, 유럽 탈원전 이후 전기요금 상승 언급하며 12차 전기본 반영 시사",
-"u": "https://www.mt.co.kr/economy/2026/11/25/2026112510225062289"
 }
 ]
 },
