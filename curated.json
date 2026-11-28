@@ -229453,5 +229453,97 @@
     "feed": "정책",
     "domain": "g-enews.com",
     "matched": "데이터센터 전력"
+  },
+  "1c960be81d632351": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "우상호 강원지사, 동해 AI데이터센터 착공을 '강원 경제 대전환 신호탄'으로 평가",
+    "summary": "우상호 강원지사는 동해 GS AI데이터센터 착공이 강원 경제 대전환의 신호탄이라고 밝혔다. 이 사업은 첨단산업 육성과 지역경제 활성화를 이끌 핵심 사업으로 주목받는다.",
+    "detail": "우상호 강원특별자치도지사는 동해 GS AI데이터센터 착공을 강원 경제 대전환의 신호탄으로 평가했다. 이 사업은 대규모 투자와 전력 인프라를 기반으로 강원특별자치도의 첨단산업 육성과 지역경제 활성화를 이끌 핵심 사업으로 주목받고 있다.",
+    "implication": "",
+    "why_important": "AI 데이터센터 건설은 지역 전력 인프라 확충 및 첨단산업 육성 정책과 연계되어 강원도의 경제 구조 변화를 촉진할 전망이다.",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#AI데이터센터",
+      "#강원경제"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-11-28T19:27:43.080804+00:00",
+    "title": "우상호 강원지사 \"동해 AI데이터센터 착공…강원 경제 대전환 신호탄\"",
+    "link": "https://www.newstnt.com/news/articleView.html?idxno=731096",
+    "feed": "정책",
+    "domain": "newstnt.com",
+    "matched": "데이터센터 전력"
+  },
+  "65092541f2685d55": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [
+      "restart_lto"
+    ],
+    "countries": [
+      "TW"
+    ],
+    "article_type": "policy",
+    "title_kr": "대만 지방선거서 탈원전 폐기·원자력 활용 국민투표안 가결",
+    "summary": "대만 지방선거와 함께 치러진 국민투표에서 탈원전 정책을 폐기하고 원자력 발전을 경제 활성화에 활용하는 안이 유효표의 61.99% 찬성으로 가결되었다. 이 안은 국민당이 발의했다.",
+    "detail": "대만 지방선거와 함께 치러진 국민투표에서 탈원전 정책을 폐기하고 원자력 발전을 경제 활성화에 활용하는 안이 유효표의 61.99% 찬성으로 가결되었다. 이 국민투표안은 국민당이 발의해 지난 8월 제3당인 민중당의 지지로 통과되었다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#대만",
+      "#원자력"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-11-28T19:27:43.080804+00:00",
+    "title": "대만 지방선거 '11대10'…국민당 신승, 민진당 단체장 2배로(종합2보)",
+    "link": "https://www.news1.kr/world/asia-australia/6369294",
+    "feed": "정책",
+    "domain": "news1.kr",
+    "matched": "원자력 정책"
   }
 }
