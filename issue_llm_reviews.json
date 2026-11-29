@@ -11582,6 +11582,26 @@
       "right_title": "체코 규제기관, 두코바니 원전 품질관리 현장 첫 점검 실시",
       "same_event": false
     },
+    "05a3894ad43c2432--26c5bd01e22db5dc": {
+      "embedding_similarity": 0.9074,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한수원 개소와 체코 규제기관 점검은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "체코 규제기관, 두코바니 원전 품질관리 현장 첫 점검 실시",
+      "same_event": false
+    },
+    "05a3894ad43c2432--33c00540548c9021": {
+      "embedding_similarity": 0.9023,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 체코 규제기관의 현장점검은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "체코 규제기관, 두코바니 원전 품질관리 현장 첫 점검 실시",
+      "same_event": false
+    },
     "05a3894ad43c2432--67356821492f5a39": {
       "embedding_similarity": 0.8774,
       "left_title": "한수원, 체코 두코바니 원전 새 시공사 내년 7월 공개경쟁 선출",
@@ -19409,6 +19429,16 @@
       "prompt_version": 1,
       "reason": "정부 관리체계와 한수원 반박 다름",
       "reviewed_at": "2026-11-10T07:41:57.470208+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공사 계약 협상 결렬 반박 및 추가 기회 부여 설명",
+      "same_event": false
+    },
+    "093f01e743b005f0--33c00540548c9021": {
+      "embedding_similarity": 0.8989,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 협상 결렬 보도 반박은 별개 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
       "right_title": "한수원, 체코 두코바니 원전 시공사 계약 협상 결렬 반박 및 추가 기회 부여 설명",
       "same_event": false
     },
@@ -27562,6 +27592,26 @@
       "right_title": "산업부, 체코 원전 추진계획 점검회의 개최",
       "same_event": false
     },
+    "0cecaaeb4878137b--26c5bd01e22db5dc": {
+      "embedding_similarity": 0.9063,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 산업부 점검회의는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "산업부, 체코 원전 추진계획 점검회의 개최",
+      "same_event": false
+    },
+    "0cecaaeb4878137b--33c00540548c9021": {
+      "embedding_similarity": 0.9121,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 산업부 점검회의는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "산업부, 체코 원전 추진계획 점검회의 개최",
+      "same_event": false
+    },
     "0cecaaeb4878137b--67356821492f5a39": {
       "embedding_similarity": 0.8807,
       "left_title": "한수원, 체코 두코바니 원전 새 시공사 내년 7월 공개경쟁 선출",
@@ -29039,6 +29089,16 @@
       "prompt_version": 1,
       "reason": "경쟁입찰 전환과 일정 추진은 별개 사안",
       "reviewed_at": "2026-11-13T07:35:16.540062+00:00",
+      "right_title": "한수원, 체코 두코바니 원전사업 일정 계획대로 추진 확인",
+      "same_event": false
+    },
+    "0db68d51b789ba06--33c00540548c9021": {
+      "embedding_similarity": 0.9122,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 사업 일정 추진은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
       "right_title": "한수원, 체코 두코바니 원전사업 일정 계획대로 추진 확인",
       "same_event": false
     },
@@ -40471,6 +40531,26 @@
       "reviewed_at": "2026-11-20T11:19:43.796585+00:00",
       "right_title": "완전히 결별…한수원, ‘체코 원전 시공’ 대우건설과 공식 계약 종료",
       "same_event": true
+    },
+    "138f231fbdca2b17--26c5bd01e22db5dc": {
+      "embedding_similarity": 0.901,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 컨소시엄 계약 종료는 별개 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공 대우건설 컨소시엄과 공식 계약 종료",
+      "same_event": false
+    },
+    "138f231fbdca2b17--33c00540548c9021": {
+      "embedding_similarity": 0.894,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 시공 컨소시엄 계약 종료는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공 대우건설 컨소시엄과 공식 계약 종료",
+      "same_event": false
     },
     "138f231fbdca2b17--45eff2631070e71e": {
       "embedding_similarity": 0.8796,
@@ -77072,6 +77152,56 @@
       "right_title": "한빛원전 사용후핵연료 저장 포화 임박…주민 반발",
       "same_event": false
     },
+    "26c5bd01e22db5dc--2f197e21dc3d5687": {
+      "embedding_similarity": 0.9018,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 산업장관의 완수 약속은 다른 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "산업장관, 체코 측에 두코바니 원전 사업 차질 없는 완수 약속",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--330b1c299702df0b": {
+      "embedding_similarity": 0.9127,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 시공사 이슈 수습은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "체코 원전 사업, 시공사 재선정 등 사업 차질 우려 속 정부 수습 나서",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--443896a2b7f31fb2": {
+      "embedding_similarity": 0.9101,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한수원 개소와 두산의 협력은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "두산에너빌리티, 체코 원전 기자재 분야 현지 기업과 협력 확대",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--4826656cec14468c": {
+      "embedding_similarity": 0.9165,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 사업관리 강화는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--4f2f3e2a5ae35840": {
+      "embedding_similarity": 0.9073,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 전·현직 장관 충돌은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원·대우건설 체코 두코바니 원전 사업 두고 전·현직 장관 충돌",
+      "same_event": false
+    },
     "26c5bd01e22db5dc--67356821492f5a39": {
       "embedding_similarity": 0.903,
       "left_title": "한수원, 체코 두코바니 원전 새 시공사 내년 7월 공개경쟁 선출",
@@ -77092,6 +77222,56 @@
       "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
       "same_event": false
     },
+    "26c5bd01e22db5dc--7ac40a5ebea46318": {
+      "embedding_similarity": 0.9048,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 체코 안전청의 감사 참관은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "체코 원자력안전청, 두코바니 원전 설계 품질보증감사 최초 참관",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--84ed84c5ffdc1ef3": {
+      "embedding_similarity": 0.9021,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 체코 안전청 품질 감사 참관은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "체코 원자력안전청, 두코바니 원전 건설허가 앞두고 韓 공급망 품질 감사 참관",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--8a21402c0b197f74": {
+      "embedding_similarity": 0.9056,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 산업부 장관 점검 회의는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "산업통상부 장관, 체코 부총리 방한 앞두고 한수원 등과 두코바니 원전 점검 회의 개최",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--8aed6acfd56d3a2a": {
+      "embedding_similarity": 0.9013,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 냉각탑 입찰 설명회는 별개 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 현장설명회 개최",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--9a0edfde07f61de8": {
+      "embedding_similarity": 0.9076,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 시공사 유력 지목은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공사로 현대건설·삼성물산 유력 지목",
+      "same_event": false
+    },
     "26c5bd01e22db5dc--9de163ee2d166b73": {
       "embedding_similarity": 0.8483,
       "left_title": "국회 산자중기위, 한수원 주도 팀코리아의 체코 원전 시공 협상 결렬 경위 청문회 추진",
@@ -77110,6 +77290,16 @@
       "reason": "세부 사안이 다름",
       "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
       "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--bf1eecd8010217e2": {
+      "embedding_similarity": 0.9059,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 시공사 협상 종료 대응은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "정부·한수원, 체코 두코바니 원전 시공사 협상 종료에도 사업 차질 없다고 진화",
       "same_event": false
     },
     "26c5bd01e22db5dc--bf21df13ebc30c1d": {
@@ -77142,6 +77332,16 @@
       "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
       "same_event": false
     },
+    "26c5bd01e22db5dc--cb395d91074a6f58": {
+      "embedding_similarity": 0.9029,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 적기 준공 의지 확인은 다른 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원·팀코리아, 체코 두코바니 원전 적기 준공 및 완수 의지 재확인",
+      "same_event": false
+    },
     "26c5bd01e22db5dc--ccfd15345d1b5f7b": {
       "embedding_similarity": 0.9005,
       "left_title": "산업부·한수원, 팀코리아 2차 점검회의 개최… 체코 두코바니 원전 신규 시공사 선정 및 일정 사수 총력",
@@ -77150,6 +77350,26 @@
       "reason": "세부 사안이 다름",
       "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
       "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--cf244e85e61f5be9": {
+      "embedding_similarity": 0.9162,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 준공 원칙 발표는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 5·6호기 적기 준공 원칙 재확인",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--d0322e11fcebe9c5": {
+      "embedding_similarity": 0.9074,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 새 시공사 선정은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 새 시공사 내년 7월까지 선정",
       "same_event": false
     },
     "26c5bd01e22db5dc--d59971dc5ad69759": {
@@ -77172,6 +77392,56 @@
       "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
       "same_event": false
     },
+    "26c5bd01e22db5dc--dd6c44f9639e99b1": {
+      "embedding_similarity": 0.9178,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 기자재 설명회는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 냉각탑 잠재공급사 현장설명회 개최",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--e299dc0cfab1d7ee": {
+      "embedding_similarity": 0.9147,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 시공사 협상 종료는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--e91fea64f65c02a2": {
+      "embedding_similarity": 0.9171,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 시공사 협상 결렬은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원·팀코리아, 체코 원전 시공사 협상 결렬에도 사업 차질 없이 추진",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--ecb261b01d0df845": {
+      "embedding_similarity": 0.9067,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 현지화율 목표 표명은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 현지화율 산정 방식 변경 논란에 60% 목표 유지 표명",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--f009844b6736b372": {
+      "embedding_similarity": 0.9009,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 시공 협력협약 종료는 다른 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한국수력원자력, 대우건설·두산에너빌리티와 체코 원전 시공 협력협약 종료",
+      "same_event": false
+    },
     "26c5bd01e22db5dc--f46b26a312497faa": {
       "embedding_similarity": 0.9156,
       "left_title": "한수원, 체코 두코바니 원전 냉각탑 유럽 잠재공급사 대상 현장설명회 개최",
@@ -77180,6 +77450,16 @@
       "reason": "세부 사안이 다름",
       "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
       "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--fd348296675d2b65": {
+      "embedding_similarity": 0.9062,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 정부의 일정 점검은 다른 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "체코 원전사업, 정부 주 단위 일정 관리…설계·인허가·시공사 선정 점검",
       "same_event": false
     },
     "26c8bdb43c8a5b9f--2dbbc57aa8e00e0c": {
@@ -95812,6 +96092,16 @@
       "right_title": "원안위, 고리 3·4호기 계속운전 심사 개시 및 사고관리계획서 상정",
       "same_event": true
     },
+    "330b1c299702df0b--33c00540548c9021": {
+      "embedding_similarity": 0.9158,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 시공사 이슈 수습은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "체코 원전 사업, 시공사 재선정 등 사업 차질 우려 속 정부 수습 나서",
+      "same_event": false
+    },
     "330b1c299702df0b--5e14bf6e70d9a886": {
       "embedding_similarity": 0.8865,
       "left_title": "체코 테믈린 원전 수주 전초전…美·佛 견제 속 한국 우선협상권 흔들",
@@ -97512,6 +97802,36 @@
       "right_title": "김동철 한전 사장, 전력망 투자 재원 위해 전기요금 인상 필요성 제기",
       "same_event": false
     },
+    "33c00540548c9021--443896a2b7f31fb2": {
+      "embedding_similarity": 0.9149,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한수원 개소와 두산의 협력은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "두산에너빌리티, 체코 원전 기자재 분야 현지 기업과 협력 확대",
+      "same_event": false
+    },
+    "33c00540548c9021--4f2f3e2a5ae35840": {
+      "embedding_similarity": 0.9102,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 전·현직 장관 충돌은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원·대우건설 체코 두코바니 원전 사업 두고 전·현직 장관 충돌",
+      "same_event": false
+    },
+    "33c00540548c9021--56f48df2b4225e64": {
+      "embedding_similarity": 0.9055,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 시공계약 지연 우려는 다른 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 원전 시공계약 지연 시 전체 사업 일정에 악영향 우려 표명",
+      "same_event": false
+    },
     "33c00540548c9021--71ccdebe11108c37": {
       "embedding_similarity": 0.8888,
       "left_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 절차 본격화…내년 상반기 계약 목표",
@@ -97520,6 +97840,16 @@
       "reason": "입찰 절차와 사무소 개소 사안 다름",
       "reviewed_at": "2026-11-29T07:26:34.615590+00:00",
       "right_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "same_event": false
+    },
+    "33c00540548c9021--9a0edfde07f61de8": {
+      "embedding_similarity": 0.8986,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 신규 시공사 유력 지목은 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공사로 현대건설·삼성물산 유력 지목",
       "same_event": false
     },
     "33c00540548c9021--9b402071eda1cb63": {
@@ -97542,6 +97872,26 @@
       "right_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
       "same_event": false
     },
+    "33c00540548c9021--ae09c2ba2fd18513": {
+      "embedding_similarity": 0.8948,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 국회의 진상 규명 요구는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 원전 시공사 교체 논란…국회 진상 규명 요구",
+      "same_event": false
+    },
+    "33c00540548c9021--bf1eecd8010217e2": {
+      "embedding_similarity": 0.9187,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 시공사 협상 문제는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "정부·한수원, 체코 두코바니 원전 시공사 협상 종료에도 사업 차질 없다고 진화",
+      "same_event": false
+    },
     "33c00540548c9021--bf21df13ebc30c1d": {
       "embedding_similarity": 0.8911,
       "left_title": "팀코리아, 체코 두코바니 원전 공동성명 발표…시공사 재선정 추진",
@@ -97562,6 +97912,46 @@
       "right_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
       "same_event": false
     },
+    "33c00540548c9021--cb395d91074a6f58": {
+      "embedding_similarity": 0.9048,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 사업 완수 의지 표명은 다른 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원·팀코리아, 체코 두코바니 원전 적기 준공 및 완수 의지 재확인",
+      "same_event": false
+    },
+    "33c00540548c9021--cf244e85e61f5be9": {
+      "embedding_similarity": 0.919,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소 행사와 준공 원칙 발표는 별개",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 5·6호기 적기 준공 원칙 재확인",
+      "same_event": false
+    },
+    "33c00540548c9021--d0322e11fcebe9c5": {
+      "embedding_similarity": 0.9046,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 새 시공사 선정 계획은 다른 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 새 시공사 내년 7월까지 선정",
+      "same_event": false
+    },
+    "33c00540548c9021--d1120a6c94024138": {
+      "embedding_similarity": 0.9056,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 양국 장관 회담은 서로 다른 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한-체코 산업부 장관, 두코바니 원전 사업 정상 추진 협력 논의",
+      "same_event": false
+    },
     "33c00540548c9021--d59971dc5ad69759": {
       "embedding_similarity": 0.8781,
       "left_title": "체코 원전 규제기관, 한국 두코바니 원전 품질관리 현장 첫 점검",
@@ -97570,6 +97960,16 @@
       "reason": "품질 점검과 사무소 개소 사안 다름",
       "reviewed_at": "2026-11-29T07:26:34.615590+00:00",
       "right_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "same_event": false
+    },
+    "33c00540548c9021--f009844b6736b372": {
+      "embedding_similarity": 0.9044,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 시공 협력협약 종료는 별개 사안",
+      "reviewed_at": "2026-11-29T22:52:33.010205+00:00",
+      "right_title": "한국수력원자력, 대우건설·두산에너빌리티와 체코 원전 시공 협력협약 종료",
       "same_event": false
     },
     "33c3f08807abca13--588bb6da7438aafa": {
