@@ -112,6 +112,26 @@
       "right_title": "[IR 분석] HD현대마린솔루션, 해상 데이터센터 '검토→초기 설계'로 진전",
       "same_event": false
     },
+    "002d3649af0a1238--11b5fa9fa013ea4b": {
+      "embedding_similarity": 0.8441,
+      "left_title": "정부, 반도체 산단 전력망·용수 공급 가속화 및 AI 데이터센터 전력 지원",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 전력 지원 정책과 한은 분석은 별개",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국은행, AI 반도체 호황 금융시장 여건 악화로 둔화 가능성 분석",
+      "same_event": false
+    },
+    "002d3649af0a1238--2be807fbbc1109a4": {
+      "embedding_similarity": 0.8498,
+      "left_title": "현대경제연구원, 미국 AI 투자 2028년 조정 가능성 경고",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기관의 별개 분석 보고서",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국은행, AI 반도체 호황 금융시장 여건 악화로 둔화 가능성 분석",
+      "same_event": false
+    },
     "00309a69cf3ffa62--2dbbc57aa8e00e0c": {
       "embedding_similarity": 0.8914,
       "left_title": "정부, 내년 3월 AI 데이터센터 특별법 시행 맞춰 전력계통영향평가 면제",
@@ -7222,6 +7242,16 @@
       "right_title": "정부, 텍사스 가스발전·원전 8기 건설 등 대미 투자 계획 보고",
       "same_event": true
     },
+    "0432be3e2c725e34--f4edb4c8085aa888": {
+      "embedding_similarity": 0.9157,
+      "left_title": "경주시, 2027년 예산 2조2,200억 편성…SMR·방사선 로봇센터 등 반영",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "경주시 예산안의 SMR 사업 반영 보도",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "경주시장, 내년 예산안에 i-SMR 유치 및 SMR 산업 기반 강화 포함",
+      "same_event": true
+    },
     "0434dbe225238ff8--856eb8cc7601585b": {
       "embedding_similarity": 0.8894,
       "left_title": "한미 외교안보 갈등 속 핵추진잠수함 및 핵연료주기 후속 협의 난항",
@@ -7801,6 +7831,16 @@
       "reviewed_at": "2026-11-17T05:13:05.499876+00:00",
       "right_title": "경남도, 2035년까지 SMR 전 주기 산업 체계 구축 추진",
       "same_event": true
+    },
+    "046200e09fe5386b--f763d0e4ff0f8534": {
+      "embedding_similarity": 0.8483,
+      "left_title": "경남도, 글로벌 SMR 제조시장 점유율 60% 목표로 국제협력 강화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "경남도 정책과 수출입은행 지원은 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
+      "same_event": false
     },
     "046200e09fe5386b--f9d95d3bd84c16c2": {
       "embedding_similarity": 0.9012,
@@ -23722,6 +23762,16 @@
       "right_title": "체코 원전사업, '팀 코리아' 균열 후 현지 건설업계 시공 지분 확대 요구",
       "same_event": false
     },
+    "0b9766ca2b9a7199--4826656cec14468c": {
+      "embedding_similarity": 0.8868,
+      "left_title": "한수원, 대우건설·두산에너빌리티와 체코 두코바니 원전사업 시공 협약 종료",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
     "0b9766ca2b9a7199--4f5682f044848dca": {
       "embedding_similarity": 0.8715,
       "left_title": "한수원, 대우건설·두산에너빌리티와 체코 두코바니 원전사업 시공 협약 종료",
@@ -24742,6 +24792,16 @@
       "right_title": "체코관광청, 내년 프라하 직항 주 10회 증편…두코바니 원전 건설 영향",
       "same_event": false
     },
+    "0bf21d2504f9cd0e--26c5bd01e22db5dc": {
+      "embedding_similarity": 0.8869,
+      "left_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
     "0bf21d2504f9cd0e--2714318dcc236647": {
       "embedding_similarity": 0.8756,
       "left_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
@@ -24920,6 +24980,16 @@
       "reason": "미래포럼 논의와 기업의 기자재 협력 다름",
       "reviewed_at": "2026-11-11T07:02:25.084422+00:00",
       "right_title": "두산에너빌리티, 체코 원전 기자재 분야 현지 기업과 협력 확대",
+      "same_event": false
+    },
+    "0bf21d2504f9cd0e--4826656cec14468c": {
+      "embedding_similarity": 0.8697,
+      "left_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
       "same_event": false
     },
     "0bf21d2504f9cd0e--4934cb0edc9a069d": {
@@ -29321,6 +29391,16 @@
       "reviewed_at": "2026-11-06T18:58:44.536330+00:00",
       "right_title": "X-에너지, 두 번째 Xe-100 SMR 프로젝트에 플루어(Fluor) 선정",
       "same_event": true
+    },
+    "0e6195eeab072a78--f763d0e4ff0f8534": {
+      "embedding_similarity": 0.8403,
+      "left_title": "현대IFC, 미국 원자력 소재 품질인증 획득…SMR 공급망 진입 발판",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "현대IFC 인증과 두산 지원은 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
+      "same_event": false
     },
     "0e6195eeab072a78--fc74dca09a44c312": {
       "embedding_similarity": 0.8673,
@@ -59262,6 +59342,16 @@
       "right_title": "한국수력원자력, 체코 두코바니 원전 시공 협상 결렬로 경쟁 입찰 전환",
       "same_event": false
     },
+    "1ca6341a330daf35--26c5bd01e22db5dc": {
+      "embedding_similarity": 0.8624,
+      "left_title": "체코 원전 사업 산업부 장·차관 직접 관리체계 가동",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
     "1ca6341a330daf35--289b48d7b199af1e": {
       "embedding_similarity": 0.8988,
       "left_title": "체코 원전 사업 산업부 장·차관 직접 관리체계 가동",
@@ -59490,6 +59580,16 @@
       "reason": "정부 관리체계와 현지업계 요구",
       "reviewed_at": "2026-11-05T01:40:10.350727+00:00",
       "right_title": "체코 원전사업, '팀 코리아' 균열 후 현지 건설업계 시공 지분 확대 요구",
+      "same_event": false
+    },
+    "1ca6341a330daf35--4826656cec14468c": {
+      "embedding_similarity": 0.8887,
+      "left_title": "체코 원전 사업 산업부 장·차관 직접 관리체계 가동",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
       "same_event": false
     },
     "1ca6341a330daf35--4d978425501eebe5": {
@@ -66562,6 +66662,16 @@
       "right_title": "창원시, 내년 예산 4.6조 편성…SMR 제작지원센터 조성 등 포함",
       "same_event": false
     },
+    "1fea6315c257215d--ad7ad1e785a19c56": {
+      "embedding_similarity": 0.8626,
+      "left_title": "대만 지방선거와 함께 원자력 발전 재개 국민투표 실시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 사건과 사설의 의견 보도",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "사설, 대만 탈원전 폐기 국민투표 사례로 한국 신규 원전 확충 촉구",
+      "same_event": false
+    },
     "1ff08f33d795a82b--2a456dc6a2cf23f3": {
       "embedding_similarity": 0.9034,
       "left_title": "경상남도, 지역 원전기업 5곳의 SMR 산업 진출 지원 발표",
@@ -68420,6 +68530,16 @@
       "reason": "서로 다른 기업의 실적 발표",
       "reviewed_at": "2026-10-24T16:28:59.103737+00:00",
       "right_title": "LS에코에너지, 3분기 역대 최대 실적…AI 데이터센터·전력망 투자 확대 영향",
+      "same_event": false
+    },
+    "21918a1235179b77--fbe704edbf03e77f": {
+      "embedding_similarity": 0.8453,
+      "left_title": "미국 중간선거 '블루웨이브' 후 AI 데이터센터 규제·전력망 확충 영향 분석",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 선거 영향과 대중 통제 영향은 별개",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "미국의 對中 통제 ‘칩→연산’ 확대… 규제 제외 韓 반사이익 기대",
       "same_event": false
     },
     "2194666f792a92bb--6c45486159c0bbbc": {
@@ -76632,6 +76752,116 @@
       "right_title": "한빛원전 사용후핵연료 저장 포화 임박…주민 반발",
       "same_event": false
     },
+    "26c5bd01e22db5dc--67356821492f5a39": {
+      "embedding_similarity": 0.903,
+      "left_title": "한수원, 체코 두코바니 원전 새 시공사 내년 7월 공개경쟁 선출",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--71ccdebe11108c37": {
+      "embedding_similarity": 0.8904,
+      "left_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 절차 본격화…내년 상반기 계약 목표",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--9de163ee2d166b73": {
+      "embedding_similarity": 0.8483,
+      "left_title": "국회 산자중기위, 한수원 주도 팀코리아의 체코 원전 시공 협상 결렬 경위 청문회 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "청문회 추진과 건설소 개소는 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--adc1b7fb0d1e5785": {
+      "embedding_similarity": 0.8981,
+      "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--bf21df13ebc30c1d": {
+      "embedding_similarity": 0.8998,
+      "left_title": "팀코리아, 체코 두코바니 원전 공동성명 발표…시공사 재선정 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--c443c9a03011e082": {
+      "embedding_similarity": 0.8414,
+      "left_title": "김정관 산업부 장관, 체코 원전 시공사 교체 관련해 '생즉사 사즉생' 각오 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "장관 발언과 건설소 개소는 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--c52893d390e16828": {
+      "embedding_similarity": 0.8837,
+      "left_title": "산업부 장관, 체코와 두코바니 원전사업 정상추진 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--ccfd15345d1b5f7b": {
+      "embedding_similarity": 0.9005,
+      "left_title": "산업부·한수원, 팀코리아 2차 점검회의 개최… 체코 두코바니 원전 신규 시공사 선정 및 일정 사수 총력",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--d59971dc5ad69759": {
+      "embedding_similarity": 0.8929,
+      "left_title": "체코 원전 규제기관, 한국 두코바니 원전 품질관리 현장 첫 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--d8531177505bee02": {
+      "embedding_similarity": 0.8703,
+      "left_title": "산업통상부, 체코 원전 팀코리아 파열 수습 위해 점검회의 주재",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--f46b26a312497faa": {
+      "embedding_similarity": 0.9156,
+      "left_title": "한수원, 체코 두코바니 원전 냉각탑 유럽 잠재공급사 대상 현장설명회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
     "26c8bdb43c8a5b9f--2dbbc57aa8e00e0c": {
       "embedding_similarity": 0.8641,
       "left_title": "정부, 내년 3월 AI 데이터센터 특별법 시행 맞춰 전력계통영향평가 면제",
@@ -80710,6 +80940,16 @@
       "reason": "협약 체결과 포럼 개최의 차이",
       "reviewed_at": "2026-11-22T11:04:34.097308+00:00",
       "right_title": "국립창원대 SMR² 플랫폼 국가연구소, SMR² INSIGHT FORUM 개최",
+      "same_event": false
+    },
+    "2914d2e765ef8fb7--f763d0e4ff0f8534": {
+      "embedding_similarity": 0.8412,
+      "left_title": "국립창원대-SNT에너지, 차세대 SMR 핵심 기자재 기술개발 산학협력 협약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산학협력 체결과 기업 금융지원은 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
       "same_event": false
     },
     "291f6e29d79a43b7--c342f4726771d9c9": {
@@ -99670,6 +99910,16 @@
       "reason": "개별 제품과 업계 동향",
       "reviewed_at": "2026-09-14T11:28:24.032708+00:00",
       "right_title": "HD현대·한화오션·삼성重, 가스텍서 AI·무탄소 기술 경쟁",
+      "same_event": false
+    },
+    "354557dd4fd445c2--d173305d3d785a1b": {
+      "embedding_similarity": 0.8489,
+      "left_title": "정부, 2030년까지 ESS 13.6GW 확보 목표…15조 원 투입",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 정책 목표와 특정 기업 수주는 별개",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국동서발전, ESS 중앙계약시장서 672㎿ 확보해 국내 누적 용량 1위",
       "same_event": false
     },
     "3549857d908983c4--36e8b772580c819d": {
@@ -130682,6 +130932,66 @@
       "right_title": "체코 원전사업, '팀 코리아' 균열 후 현지 건설업계 시공 지분 확대 요구",
       "same_event": true
     },
+    "4826656cec14468c--67356821492f5a39": {
+      "embedding_similarity": 0.8978,
+      "left_title": "한수원, 체코 두코바니 원전 새 시공사 내년 7월 공개경쟁 선출",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
+    "4826656cec14468c--71ccdebe11108c37": {
+      "embedding_similarity": 0.8524,
+      "left_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 절차 본격화…내년 상반기 계약 목표",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
+    "4826656cec14468c--c443c9a03011e082": {
+      "embedding_similarity": 0.8781,
+      "left_title": "김정관 산업부 장관, 체코 원전 시공사 교체 관련해 '생즉사 사즉생' 각오 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
+    "4826656cec14468c--c52893d390e16828": {
+      "embedding_similarity": 0.8797,
+      "left_title": "산업부 장관, 체코와 두코바니 원전사업 정상추진 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
+    "4826656cec14468c--d59971dc5ad69759": {
+      "embedding_similarity": 0.8741,
+      "left_title": "체코 원전 규제기관, 한국 두코바니 원전 품질관리 현장 첫 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
+    "4826656cec14468c--f46b26a312497faa": {
+      "embedding_similarity": 0.8661,
+      "left_title": "한수원, 체코 두코바니 원전 냉각탑 유럽 잠재공급사 대상 현장설명회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 사안이 다름",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
     "482ee7f6cf5358c4--e444b60ea50d9446": {
       "embedding_similarity": 0.8938,
       "left_title": "한화오션, '바다 위 데이터센터' 첫 공개…60MW급 FDC 선봬",
@@ -140342,6 +140652,16 @@
       "right_title": "창원시, 2027년 예산안 4조 6259억원 편성…SMR 연구개발특구 조성 추진",
       "same_event": false
     },
+    "5128dc790229e4d7--f763d0e4ff0f8534": {
+      "embedding_similarity": 0.8488,
+      "left_title": "창원시, 2027년 예산안 4조 6259억원 편성…SMR 연구개발특구 조성 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "창원시 예산과 수출입은행 지원은 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
+      "same_event": false
+    },
     "512eab0d49085003--cad7ad5a754410fe": {
       "embedding_similarity": 0.8983,
       "left_title": "과기정통부, SMR 선박 포함 'K-문샷 프로그램' 12대 미션 추진",
@@ -143680,6 +144000,16 @@
       "reason": "경남도 예산과 경주시 예산으로 별개",
       "reviewed_at": "2026-11-22T19:08:27.310291+00:00",
       "right_title": "경주시, 2027년 예산 2조2,200억 편성…SMR·방사선 로봇센터 등 반영",
+      "same_event": false
+    },
+    "528ddf6fd62b0113--f763d0e4ff0f8534": {
+      "embedding_similarity": 0.8595,
+      "left_title": "경남도, 내년도 예산안에 SMR 제조·검사 거점 구축 31억원 편성",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "경남도 예산과 수출입은행 지원은 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
       "same_event": false
     },
     "528ddf6fd62b0113--f9d95d3bd84c16c2": {
@@ -161910,6 +162240,16 @@
       "reason": "엑스에너지 부품 발주와 뉴스케일 초도기 계약",
       "reviewed_at": "2026-11-13T10:32:01.476122+00:00",
       "right_title": "두산에너빌리티, 미국 뉴스케일파워 SMR 상부 원자로 초도기 제작 계약 체결",
+      "same_event": false
+    },
+    "61018b5fd3f993cc--f763d0e4ff0f8534": {
+      "embedding_similarity": 0.8612,
+      "left_title": "두산에너빌리티, 미국 엑스에너지 Xe-100 원자로용 증기발생기 튜브 첫 발주 확보",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "해외 수주와 국내 금융지원으로 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
       "same_event": false
     },
     "6104dfb2f381bf57--935394b9c4acb5e0": {
@@ -207452,6 +207792,16 @@
       "right_title": "美 AI 인프라 투자 부담 증가…국내 전력기기 시장 영향 주목",
       "same_event": true
     },
+    "84715f9c97f8405c--ac2a53ef70108d72": {
+      "embedding_similarity": 0.8412,
+      "left_title": "미국, AI 데이터센터 전력·용수 규제 강화 움직임에 K-전력기기 수주 영향 우려",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 데이터센터 규제와 LNG 사업은 별개",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국, 70조원 알래스카 LNG 사업 참여 검토…AI 데이터센터 활용 수익성 모색",
+      "same_event": false
+    },
     "84715f9c97f8405c--ae812e63c20ab2f7": {
       "embedding_similarity": 0.8463,
       "left_title": "미국, AI 데이터센터 전력·용수 규제 강화 움직임에 K-전력기기 수주 영향 우려",
@@ -226642,6 +226992,16 @@
       "right_title": "글로벌 SMR 기업들, 경남 SMR 국제 콘퍼런스에 집결",
       "same_event": false
     },
+    "96f5ffe936b32272--f763d0e4ff0f8534": {
+      "embedding_similarity": 0.8489,
+      "left_title": "경남도, 창업도시추진단 출범…SMR 분야 창업생태계 강화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "경남도 창업 추진과 기업 금융지원은 별개",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
+      "same_event": false
+    },
     "970e64f526cb5ffd--9a8d6a579add6678": {
       "embedding_similarity": 0.844,
       "left_title": "가온전선, 미국 현지 가공선 생산 추진으로 송전망 시장 공략",
@@ -234671,6 +235031,26 @@
       "reviewed_at": "2026-09-27T23:54:16.527368+00:00",
       "right_title": "474GW 허수 신청에 전력망 닫아 건 텍사스…빅테크 '현금 직투자'만 뚫는...",
       "same_event": true
+    },
+    "9ebfe69254b43705--ac2a53ef70108d72": {
+      "embedding_similarity": 0.8537,
+      "left_title": "미국 대미 투자 패키지 속 알래스카 LNG 사업의 경제성과 인프라 과제",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "사업 과제 분석과 한국 참여 검토는 별개",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국, 70조원 알래스카 LNG 사업 참여 검토…AI 데이터센터 활용 수익성 모색",
+      "same_event": false
+    },
+    "9ebfe69254b43705--d994efb611b98e60": {
+      "embedding_similarity": 0.8732,
+      "left_title": "미국 대미 투자 패키지 속 알래스카 LNG 사업의 경제성과 인프라 과제",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "사업 분석과 트럼프 발언은 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "트럼프 “한국 투자 덕에 알래스카 사업 승인” 기정사실화",
+      "same_event": false
     },
     "9ec58b3cd56483f7--e8378f575fa9c98d": {
       "embedding_similarity": 0.8572,
@@ -246521,6 +246901,16 @@
       "reviewed_at": "2026-08-23T09:38:27.026732+00:00",
       "right_title": "루마니아, 다뉴브강 저수위로 체르나보다 원전 냉각수 확보 비상",
       "same_event": true
+    },
+    "ac2a53ef70108d72--bddea2df764af4e1": {
+      "embedding_similarity": 0.8504,
+      "left_title": "미국 AI 데이터센터 확산에 따른 전기요금 인상 반발 및 인수합병 제동",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 데이터센터 규제와 한국 LNG검토는 별개",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국, 70조원 알래스카 LNG 사업 참여 검토…AI 데이터센터 활용 수익성 모색",
+      "same_event": false
     },
     "ac2ca5bbc5e881e2--ca69ce47dc1e639d": {
       "embedding_similarity": 0.8595,
@@ -278910,6 +279300,16 @@
       "reason": "서로 다른 지자체의 예산 편성 사안",
       "reviewed_at": "2026-11-22T19:08:27.310291+00:00",
       "right_title": "경주시, 2027년 예산 2조2,200억 편성…SMR·방사선 로봇센터 등 반영",
+      "same_event": false
+    },
+    "ee211b6e4a6ffe26--f763d0e4ff0f8534": {
+      "embedding_similarity": 0.8512,
+      "left_title": "부산시, 내년 예산 19.3조 편성…SMR 보조기기 제작지원센터 구축",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "부산시 예산과 수출입은행 지원은 별개 사안",
+      "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
       "same_event": false
     },
     "ee2ec350331c7591--ff2e3b01deddf64e": {
