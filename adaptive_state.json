@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 5,
-    "date": "2026-11-30"
+    "count": 2,
+    "date": "2026-12-01"
   },
   "retired": {
     "apr1000": {
@@ -1398,8 +1398,8 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-11-30"
+    "count": 3,
+    "date": "2026-12-01"
   },
   "terms": {
     "genai": {
@@ -1433,6 +1433,86 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 2
+    },
+    "kepic": {
+      "articles": 3,
+      "created_at": "2026-11-30T15:39:02.503647+00:00",
+      "domains": [
+        "electimes.com",
+        "energy-news.co.kr",
+        "ikld.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "electimes.com",
+          "hash": "3ae0a4b5aa54f47b",
+          "importance": "nice_to_know",
+          "title": "전기연합회, 튀르키예에 K-원전 표준 KEPIC 노하우 전수"
+        },
+        {
+          "domain": "energy-news.co.kr",
+          "hash": "2d8e268fa7306d31",
+          "importance": "nice_to_know",
+          "title": "튀르키예 원전 실무진, 한국 전력산업기술기준(KEPIC) 운영 현황 시찰"
+        },
+        {
+          "domain": "ikld.kr",
+          "hash": "b170bf88c050912c",
+          "importance": "nice_to_know",
+          "title": "전기산업연합회, KEPIC 원전 기술표준 국제교류 확대 추진"
+        }
+      ],
+      "expires_at": "2026-12-02T15:39:02.503647+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-11-30T15:39:04.774280+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-11-30T15:39:02.503647+00:00",
+      "queries_run": 1,
+      "query": "KEPIC 원자력",
+      "score": 4.6,
+      "status": "tracking",
+      "term": "KEPIC",
+      "ttl_hours": 48,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "공법대비": {
+      "articles": 1,
+      "created_at": "2026-11-30T15:39:02.503647+00:00",
+      "domains": [
+        "khnp.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "khnp.co.kr",
+          "hash": "943d2cc14c6b92d4",
+          "importance": "must_read",
+          "title": "한국수력원자력, '강판콘크리트 구조'로 원전 구조물 공정 최대 40% 단축 실증"
+        }
+      ],
+      "expires_at": "2026-12-01T15:39:04.774280+00:00",
+      "importance": "must_read",
+      "last_result_count": 4,
+      "last_run": "2026-11-30T15:39:04.774280+00:00",
+      "new_articles": 4,
+      "origin": "auto",
+      "planned_at": "2026-11-30T15:39:02.503647+00:00",
+      "queries_run": 1,
+      "query": "공법 대비 원전",
+      "score": 3.6,
+      "status": "extended",
+      "term": "공법 대비",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [
+        "2026-12-01"
+      ],
+      "yields": 1,
+      "zero_streak": 0
     },
     "급증대비": {
       "articles": 1,
@@ -1572,11 +1652,11 @@
       "expires_at": "2026-12-01T00:32:27.226438+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-11-30T00:32:28.763490+00:00",
+      "last_run": "2026-11-30T15:39:04.774280+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-11-30T00:32:27.226438+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-11-30T15:39:02.503647+00:00",
+      "queries_run": 2,
       "query": "중인 모든 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1585,7 +1665,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     }
   },
   "version": 1
