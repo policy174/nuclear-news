@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 2,
-    "date": "2026-12-01"
+    "count": 3,
+    "date": "2026-12-02"
   },
   "retired": {
     "apr1000": {
@@ -251,6 +251,14 @@
       "term": "공동대응기구",
       "type": "org",
       "until": "2026-10-18T15:39:27.510570+00:00"
+    },
+    "공법대비": {
+      "new_articles": 4,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-01T15:54:05.304131+00:00",
+      "term": "공법 대비",
+      "type": "plant",
+      "until": "2026-12-15T15:54:05.304131+00:00"
     },
     "관세청": {
       "new_articles": 0,
@@ -572,14 +580,6 @@
       "type": "plant",
       "until": "2026-10-17T15:36:26.030613+00:00"
     },
-    "보르셀레": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-02T15:39:34.939053+00:00",
-      "term": "보르셀레",
-      "type": "plant",
-      "until": "2026-10-16T15:39:34.939053+00:00"
-    },
     "보후니체": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -875,14 +875,6 @@
       "term": "영광군 등",
       "type": "plant",
       "until": "2026-11-05T15:39:19.413881+00:00"
-    },
-    "영덕군은": {
-      "new_articles": 1,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-02T15:39:34.939053+00:00",
-      "term": "영덕군은",
-      "type": "plant",
-      "until": "2026-10-16T15:39:34.939053+00:00"
     },
     "영덕군이": {
       "new_articles": 1,
@@ -1260,14 +1252,6 @@
       "type": "org",
       "until": "2026-12-01T09:02:37.046156+00:00"
     },
-    "테네시밸리전력청": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-02T15:39:34.939053+00:00",
-      "term": "테네시밸리전력청",
-      "type": "org",
-      "until": "2026-10-16T15:39:34.939053+00:00"
-    },
     "텍사스가스발전미국": {
       "new_articles": 47,
       "reason": "질의 횟수 소진",
@@ -1422,8 +1406,8 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-01"
+    "count": 3,
+    "date": "2026-12-02"
   },
   "terms": {
     "kepic": {
@@ -1472,38 +1456,52 @@
       "yields": 0,
       "zero_streak": 2
     },
-    "공법대비": {
-      "articles": 1,
-      "created_at": "2026-11-30T15:39:02.503647+00:00",
+    "금융위원회": {
+      "articles": 5,
+      "created_at": "2026-12-01T15:54:05.304131+00:00",
       "domains": [
-        "khnp.co.kr"
+        "sbs.co.kr",
+        "gametoc.co.kr",
+        "ddaily.co.kr",
+        "iminju.net",
+        "businesspost.co.kr"
       ],
       "evidence": [
         {
-          "domain": "khnp.co.kr",
-          "hash": "943d2cc14c6b92d4",
-          "importance": "must_read",
-          "title": "한국수력원자력, '강판콘크리트 구조'로 원전 구조물 공정 최대 40% 단축 실증"
+          "domain": "sbs.co.kr",
+          "hash": "a9b42b2d58f8bbb8",
+          "importance": "nice_to_know",
+          "title": "금융위원회, AI 산업에 매년 10조원 이상 지원 및 망분리 규제 완화"
+        },
+        {
+          "domain": "gametoc.co.kr",
+          "hash": "d17764689787dc73",
+          "importance": "noise",
+          "title": "금융위원회, AI 산업 생태계에 연간 10조원 집중 지원"
+        },
+        {
+          "domain": "ddaily.co.kr",
+          "hash": "8801376c8444bc57",
+          "importance": "nice_to_know",
+          "title": "금융위원회, 내년 AI 산업과 전력·용수 등 인프라에 10조원 이상 자금 공급"
         }
       ],
-      "expires_at": "2026-12-01T15:39:04.774280+00:00",
-      "importance": "must_read",
+      "expires_at": "2026-12-02T15:54:05.304131+00:00",
+      "importance": "nice_to_know",
       "last_result_count": 0,
-      "last_run": "2026-11-30T21:39:06.673590+00:00",
-      "new_articles": 4,
+      "last_run": "2026-12-01T15:54:07.575340+00:00",
+      "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-11-30T21:39:04.137840+00:00",
-      "queries_run": 2,
-      "query": "공법 대비 원전",
-      "score": 3.6,
-      "status": "extended",
-      "term": "공법 대비",
+      "planned_at": "2026-12-01T15:54:05.304131+00:00",
+      "queries_run": 1,
+      "query": "금융위원회 원자력",
+      "score": 3.32,
+      "status": "tracking",
+      "term": "금융위원회",
       "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-01"
-      ],
-      "yields": 1,
+      "type": "org",
+      "yield_days": [],
+      "yields": 0,
       "zero_streak": 1
     },
     "급증대비": {
@@ -1588,6 +1586,93 @@
         "2026-12-01"
       ],
       "yields": 4,
+      "zero_streak": 0
+    },
+    "실증완료로": {
+      "articles": 3,
+      "created_at": "2026-12-01T15:54:05.304131+00:00",
+      "domains": [
+        "srtimes.kr",
+        "nocutnews.co.kr",
+        "epj.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "srtimes.kr",
+          "hash": "f37fbcef78aab8fb",
+          "importance": "nice_to_know",
+          "title": "한수원, 강판콘크리트 공법 실증 완료로 원전 공정 40% 단축 입증"
+        },
+        {
+          "domain": "nocutnews.co.kr",
+          "hash": "5a266db8a105b15c",
+          "importance": "nice_to_know",
+          "title": "한수원, 강판콘크리트 기술 실증 완료로 원전 시공기간 40% 단축"
+        },
+        {
+          "domain": "epj.co.kr",
+          "hash": "1a6002ef7cbc2e86",
+          "importance": "nice_to_know",
+          "title": "한수원, 강판콘크리트 구조 실증 완료로 원전 공정 최대 40% 단축 확인"
+        }
+      ],
+      "expires_at": "2026-12-03T15:54:05.304131+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-01T15:54:07.575340+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-01T15:54:05.304131+00:00",
+      "queries_run": 1,
+      "query": "실증 완료로 원전",
+      "score": 4.6,
+      "status": "tracking",
+      "term": "실증 완료로",
+      "ttl_hours": 48,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "운영위원회": {
+      "articles": 2,
+      "created_at": "2026-12-01T15:54:05.304131+00:00",
+      "domains": [
+        "esgeconomy.com",
+        "newstnt.com"
+      ],
+      "evidence": [
+        {
+          "domain": "esgeconomy.com",
+          "hash": "a016dadbe1ed065b",
+          "importance": "must_read",
+          "title": "정부, 한수원 등 39개 공공기관에 내년 R&D 1조8899억원 투자 권고"
+        },
+        {
+          "domain": "newstnt.com",
+          "hash": "f9b7c89f5c72a243",
+          "importance": "noise",
+          "title": "대전시의회 운영위, 원자력안전 특위 위원 수 7명으로 증원 결의안 처리"
+        }
+      ],
+      "expires_at": "2026-12-02T15:54:07.575340+00:00",
+      "importance": "must_read",
+      "last_result_count": 3,
+      "last_run": "2026-12-01T15:54:07.575340+00:00",
+      "new_articles": 3,
+      "origin": "auto",
+      "planned_at": "2026-12-01T15:54:05.304131+00:00",
+      "queries_run": 1,
+      "query": "운영위원회 원자력",
+      "score": 3.38,
+      "status": "extended",
+      "term": "운영위원회",
+      "ttl_hours": 24,
+      "type": "org",
+      "yield_days": [
+        "2026-12-02"
+      ],
+      "yields": 1,
       "zero_streak": 0
     }
   },
