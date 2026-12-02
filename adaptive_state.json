@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 2,
+    "count": 3,
     "date": "2026-12-03"
   },
   "retired": {
@@ -1268,6 +1268,14 @@
       "type": "plant",
       "until": "2026-11-28T19:08:52.307273+00:00"
     },
+    "팔리세이드": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-02T22:08:46.579316+00:00",
+      "term": "팔리세이드",
+      "type": "plant",
+      "until": "2026-12-16T22:08:46.579316+00:00"
+    },
     "펜실베이니아오하이오": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1299,6 +1307,14 @@
       "term": "프로젝트에 한국형",
       "type": "plant",
       "until": "2026-10-21T04:54:23.515636+00:00"
+    },
+    "프로젝트인팔리세이드": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-02T22:08:46.579316+00:00",
+      "term": "프로젝트인 팔리세이드",
+      "type": "plant",
+      "until": "2026-12-16T22:08:46.579316+00:00"
     },
     "프로토타입마이크로": {
       "new_articles": 0,
@@ -1406,7 +1422,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 9,
     "date": "2026-12-03"
   },
   "terms": {
@@ -1427,11 +1443,11 @@
       "expires_at": "2026-12-03T00:58:16.606226+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-02T00:58:17.628158+00:00",
+      "last_run": "2026-12-02T22:08:48.692226+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-02T00:58:16.606226+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-02T22:08:46.579316+00:00",
+      "queries_run": 2,
       "query": "격상되어 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1440,7 +1456,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "금융위원회": {
       "articles": 5,
@@ -1474,12 +1490,12 @@
       ],
       "expires_at": "2026-12-02T22:51:09.019365+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 1,
-      "last_run": "2026-12-01T22:51:09.019365+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-02T22:08:48.692226+00:00",
       "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-01T22:51:06.878975+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-02T22:08:46.579316+00:00",
+      "queries_run": 3,
       "query": "금융위원회 원자력",
       "score": 3.32,
       "status": "extended",
@@ -1490,7 +1506,7 @@
         "2026-12-02"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "급증대비": {
       "articles": 1,
@@ -1554,6 +1570,45 @@
       "status": "tracking",
       "term": "기후에너지환경부가 3개월간",
       "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "라자스탄": {
+      "articles": 2,
+      "created_at": "2026-12-02T22:08:46.579316+00:00",
+      "domains": [
+        "world-nuclear-news.org",
+        "indiatimes.com"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "375669858c2a8c20",
+          "importance": "nice_to_know",
+          "title": "인도 라자스탄 원전 8호기 최초 임계 달성"
+        },
+        {
+          "domain": "indiatimes.com",
+          "hash": "ca9885b37977a654",
+          "importance": "must_read",
+          "title": "인도 라자스탄 원전 8호기, 최초 임계 달성 성공"
+        }
+      ],
+      "expires_at": "2026-12-04T22:08:46.579316+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-02T22:08:48.692226+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-02T22:08:46.579316+00:00",
+      "queries_run": 1,
+      "query": "라자스탄 원전",
+      "score": 5.3,
+      "status": "tracking",
+      "term": "라자스탄",
+      "ttl_hours": 48,
       "type": "plant",
       "yield_days": [],
       "yields": 0,
@@ -1655,70 +1710,6 @@
       ],
       "yields": 1,
       "zero_streak": 0
-    },
-    "팔리세이드": {
-      "articles": 1,
-      "created_at": "2026-12-01T21:54:05.420962+00:00",
-      "domains": [
-        "holtecinternational.com"
-      ],
-      "evidence": [
-        {
-          "domain": "holtecinternational.com",
-          "hash": "5373a025fdde0ef5",
-          "importance": "must_read",
-          "title": "홀텍, 팔리세이드 원전 연료 장전 및 원자로 헤드 재조립 완료"
-        }
-      ],
-      "expires_at": "2026-12-02T21:54:05.420962+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T19:09:12.487614+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-02T19:09:10.302819+00:00",
-      "queries_run": 2,
-      "query": "팔리세이드 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "팔리세이드",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
-    "프로젝트인팔리세이드": {
-      "articles": 1,
-      "created_at": "2026-12-01T21:54:05.420962+00:00",
-      "domains": [
-        "holtecinternational.com"
-      ],
-      "evidence": [
-        {
-          "domain": "holtecinternational.com",
-          "hash": "5373a025fdde0ef5",
-          "importance": "must_read",
-          "title": "홀텍, 팔리세이드 원전 연료 장전 및 원자로 헤드 재조립 완료"
-        }
-      ],
-      "expires_at": "2026-12-02T21:54:05.420962+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-01T21:54:07.580693+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-01T21:54:05.420962+00:00",
-      "queries_run": 1,
-      "query": "프로젝트인 팔리세이드 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "프로젝트인 팔리세이드",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
     }
   },
   "version": 1
