@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 6,
-    "date": "2026-12-02"
+    "count": 1,
+    "date": "2026-12-03"
   },
   "retired": {
     "apr1000": {
@@ -444,14 +444,6 @@
       "type": "plant",
       "until": "2026-11-10T09:02:43.591845+00:00"
     },
-    "닌투언2": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-03T15:36:26.030613+00:00",
-      "term": "닌투언2",
-      "type": "plant",
-      "until": "2026-10-17T15:36:26.030613+00:00"
-    },
     "두와이힌": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -483,14 +475,6 @@
       "term": "로빈슨",
       "type": "plant",
       "until": "2026-12-12T22:18:19.153182+00:00"
-    },
-    "만나닌투언2": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-03T15:36:26.030613+00:00",
-      "term": "만나 닌투언2",
-      "type": "plant",
-      "until": "2026-10-17T15:36:26.030613+00:00"
     },
     "명이참여하": {
       "new_articles": 0,
@@ -579,14 +563,6 @@
       "term": "방위사업추진위원회",
       "type": "org",
       "until": "2026-11-21T16:53:48.057158+00:00"
-    },
-    "보령신복합": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-03T15:36:26.030613+00:00",
-      "term": "보령신복합",
-      "type": "plant",
-      "until": "2026-10-17T15:36:26.030613+00:00"
     },
     "보후니체": {
       "new_articles": 0,
@@ -915,6 +891,14 @@
       "term": "용접부",
       "type": "org",
       "until": "2026-11-25T21:43:21.601666+00:00"
+    },
+    "운영위원회": {
+      "new_articles": 3,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-02T16:08:58.011945+00:00",
+      "term": "운영위원회",
+      "type": "org",
+      "until": "2026-12-16T16:08:58.011945+00:00"
     },
     "원자력공동조정위원회": {
       "new_articles": 0,
@@ -1414,8 +1398,8 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-02"
+    "count": 3,
+    "date": "2026-12-03"
   },
   "terms": {
     "격상되어": {
@@ -1517,11 +1501,11 @@
       "expires_at": "2026-12-02T05:25:16.360701+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-01T18:54:11.511018+00:00",
+      "last_run": "2026-12-02T16:09:00.101788+00:00",
       "new_articles": 9,
       "origin": "auto",
-      "planned_at": "2026-12-01T18:54:08.957291+00:00",
-      "queries_run": 5,
+      "planned_at": "2026-12-02T16:08:58.011945+00:00",
+      "queries_run": 6,
       "query": "급증 대비 원전",
       "score": 3.6,
       "status": "promote_candidate",
@@ -1533,6 +1517,38 @@
         "2026-12-01"
       ],
       "yields": 3,
+      "zero_streak": 2
+    },
+    "기후에너지환경부가3개월간": {
+      "articles": 1,
+      "created_at": "2026-12-02T16:08:58.011945+00:00",
+      "domains": [
+        "seoul.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "seoul.co.kr",
+          "hash": "adcb04ebd5867d56",
+          "importance": "must_read",
+          "title": "기후에너지환경부, 제12차 전력수급기본계획 수립 위한 원전 공론화 추진계획 국무회의 보고"
+        }
+      ],
+      "expires_at": "2026-12-03T16:08:58.011945+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-02T16:09:00.101788+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-02T16:08:58.011945+00:00",
+      "queries_run": 1,
+      "query": "기후에너지환경부가 3개월간 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "기후에너지환경부가 3개월간",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
       "zero_streak": 1
     },
     "문무대왕과학연구소": {
@@ -1566,11 +1582,11 @@
       "expires_at": "2026-12-02T05:25:16.360701+00:00",
       "importance": "nice_to_know",
       "last_result_count": 0,
-      "last_run": "2026-12-01T18:54:11.511018+00:00",
+      "last_run": "2026-12-02T16:09:00.101788+00:00",
       "new_articles": 8,
       "origin": "auto",
-      "planned_at": "2026-12-01T18:54:08.957291+00:00",
-      "queries_run": 6,
+      "planned_at": "2026-12-02T16:08:58.011945+00:00",
+      "queries_run": 7,
       "query": "문무대왕과학연구소 원자력",
       "score": 3.7,
       "status": "promote_candidate",
@@ -1582,7 +1598,7 @@
         "2026-12-01"
       ],
       "yields": 4,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "실증완료로": {
       "articles": 3,
@@ -1629,47 +1645,6 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 2
-    },
-    "운영위원회": {
-      "articles": 2,
-      "created_at": "2026-12-01T15:54:05.304131+00:00",
-      "domains": [
-        "esgeconomy.com",
-        "newstnt.com"
-      ],
-      "evidence": [
-        {
-          "domain": "esgeconomy.com",
-          "hash": "a016dadbe1ed065b",
-          "importance": "must_read",
-          "title": "정부, 한수원 등 39개 공공기관에 내년 R&D 1조8899억원 투자 권고"
-        },
-        {
-          "domain": "newstnt.com",
-          "hash": "f9b7c89f5c72a243",
-          "importance": "noise",
-          "title": "대전시의회 운영위, 원자력안전 특위 위원 수 7명으로 증원 결의안 처리"
-        }
-      ],
-      "expires_at": "2026-12-02T15:54:07.575340+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-01T22:51:09.019365+00:00",
-      "new_articles": 3,
-      "origin": "auto",
-      "planned_at": "2026-12-01T22:51:06.878975+00:00",
-      "queries_run": 2,
-      "query": "운영위원회 원자력",
-      "score": 3.38,
-      "status": "extended",
-      "term": "운영위원회",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [
-        "2026-12-02"
-      ],
-      "yields": 1,
-      "zero_streak": 1
     },
     "팔리세이드": {
       "articles": 1,
