@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 1,
+    "count": 2,
     "date": "2026-12-03"
   },
   "retired": {
@@ -772,6 +772,14 @@
       "type": "plant",
       "until": "2026-12-11T22:17:50.392501+00:00"
     },
+    "실증완료로": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-02T19:09:12.487707+00:00",
+      "term": "실증 완료로",
+      "type": "plant",
+      "until": "2026-12-16T19:09:12.487707+00:00"
+    },
     "심사중단": {
       "new_articles": 3,
       "reason": "기간 만료",
@@ -1398,7 +1406,7 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-03"
   },
   "terms": {
@@ -1600,51 +1608,53 @@
       "yields": 4,
       "zero_streak": 2
     },
-    "실증완료로": {
+    "선출전국": {
       "articles": 3,
-      "created_at": "2026-12-01T15:54:05.304131+00:00",
+      "created_at": "2026-12-02T19:09:10.302819+00:00",
       "domains": [
-        "srtimes.kr",
-        "nocutnews.co.kr",
-        "epj.co.kr"
+        "ajunews.com",
+        "domin.co.kr",
+        "sjbnews.com"
       ],
       "evidence": [
         {
-          "domain": "srtimes.kr",
-          "hash": "f37fbcef78aab8fb",
+          "domain": "ajunews.com",
+          "hash": "8225048aed1cade7",
           "importance": "nice_to_know",
-          "title": "한수원, 강판콘크리트 공법 실증 완료로 원전 공정 40% 단축 입증"
+          "title": "전국원전동맹, 권익현 부안군수 이임 및 제5대 해운대구 회장 선출"
         },
         {
-          "domain": "nocutnews.co.kr",
-          "hash": "5a266db8a105b15c",
+          "domain": "domin.co.kr",
+          "hash": "fd2a4dd33b24ac6a",
           "importance": "nice_to_know",
-          "title": "한수원, 강판콘크리트 기술 실증 완료로 원전 시공기간 40% 단축"
+          "title": "전국원전인근지역동맹, 2026년 정례회 개최 및 제5대 회장 선출"
         },
         {
-          "domain": "epj.co.kr",
-          "hash": "1a6002ef7cbc2e86",
+          "domain": "sjbnews.com",
+          "hash": "cfc092f271d4ae8c",
           "importance": "nice_to_know",
-          "title": "한수원, 강판콘크리트 구조 실증 완료로 원전 공정 최대 40% 단축 확인"
+          "title": "전국원전동맹, 2026년 정례회 개최 및 제5대 임원진 선출"
         }
       ],
-      "expires_at": "2026-12-03T15:54:05.304131+00:00",
+      "expires_at": "2026-12-04T19:09:10.302819+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-01T21:54:07.580693+00:00",
-      "new_articles": 0,
+      "last_result_count": 1,
+      "last_run": "2026-12-02T19:09:12.487614+00:00",
+      "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-01T21:54:05.420962+00:00",
-      "queries_run": 2,
-      "query": "실증 완료로 원전",
+      "planned_at": "2026-12-02T19:09:10.302819+00:00",
+      "queries_run": 1,
+      "query": "선출 전국 원전",
       "score": 4.6,
-      "status": "tracking",
-      "term": "실증 완료로",
+      "status": "extended",
+      "term": "선출 전국",
       "ttl_hours": 48,
       "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
+      "yield_days": [
+        "2026-12-03"
+      ],
+      "yields": 1,
+      "zero_streak": 0
     },
     "팔리세이드": {
       "articles": 1,
@@ -1663,11 +1673,11 @@
       "expires_at": "2026-12-02T21:54:05.420962+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-01T21:54:07.580693+00:00",
+      "last_run": "2026-12-02T19:09:12.487614+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-01T21:54:05.420962+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-02T19:09:10.302819+00:00",
+      "queries_run": 2,
       "query": "팔리세이드 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1676,7 +1686,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "프로젝트인팔리세이드": {
       "articles": 1,
