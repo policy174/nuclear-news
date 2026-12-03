@@ -5022,6 +5022,16 @@
       "right_title": "부산시의원, 원전 밀집지역 전기요금 차등제 적용 재검토 촉구",
       "same_event": false
     },
+    "02de27c1c6426a5b--55576dbc01b7dcad": {
+      "embedding_similarity": 0.9192,
+      "left_title": "제주도, 추자해상풍력 1.79GW 사업자 연내 재공모 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "제주도 추자해상풍력 재공모 동일 사건",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "제주도, 추자해상풍력 발전단지 조성사업 연내 재공모 추진",
+      "same_event": true
+    },
     "02e1bb4b9e238254--08cc25cd258ff60b": {
       "embedding_similarity": 0.8645,
       "left_title": "산업통상부, 지역 산업위기 대응 특별법 개정안 국회 본회의 통과 발표",
@@ -14512,6 +14522,16 @@
       "right_title": "빌 게이츠 방한, 최태원·정기선과 SMR 협력 확대 논의",
       "same_event": false
     },
+    "06d7dba1224df111--9bcef25714ee203e": {
+      "embedding_similarity": 0.9139,
+      "left_title": "美 에너지 인허가 개편안 통과, 태양광·ESS 프로젝트 확대 및 기자재 수요 증가 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 인허가 단축 법안 통과 동일 사건",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "美 인프라 건설 인허가 단축 법안 통과…한국 기업 수혜 기대",
+      "same_event": true
+    },
     "06da7b36600ea5a7--8ecdb984a75a4463": {
       "embedding_similarity": 0.8608,
       "left_title": "경남도, SMR 특구 전략기획 자문회의 개최",
@@ -18990,6 +19010,16 @@
       "reason": "같은 지원사업 공모",
       "reviewed_at": "2026-08-11T00:57:03.317305+00:00",
       "right_title": "월성본부 '2027년도 한수원 지원사업 공모' 실시",
+      "same_event": true
+    },
+    "08735faf865b1f1e--f9d7c95eb05160c0": {
+      "embedding_similarity": 0.9136,
+      "left_title": "한국, UAE 바라카 원전 추가 핵연료 공급 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "UAE 바라카 원전 핵연료 공급 확정/연장",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "한국, 아랍에미리트와 핵연료 공급 계약 연장",
       "same_event": true
     },
     "087cdf4defd752ad--cb38eed27ac4ccd4": {
@@ -74552,6 +74582,16 @@
       "right_title": "웨스팅하우스, 미국·폴란드서 AP1000 사업 확장…국내 기업 영향 주목",
       "same_event": false
     },
+    "2508179209c1c961--f80b3128615f0b4e": {
+      "embedding_similarity": 0.8499,
+      "left_title": "SpaceX, 텍사스 슈퍼컴퓨팅 센터 전력 공급 위해 연료전지 공기 배출 허가 신청",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "텍사스 허가 신청과 우주 데이터센터는 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "스페이스X, 우주 데이터센터 추진에 HBM 4억 8000만 개 소요 전망",
+      "same_event": false
+    },
     "251225ecbe559ea9--3baed88320762d8b": {
       "embedding_similarity": 0.8517,
       "left_title": "한수원, 운영허가 만료된 한빛 2호기 가동 중단…계속운전 심사 지연",
@@ -77762,6 +77802,16 @@
       "right_title": "국회, 한수원 체코 원전 시공사 협상 결렬 관련 청문회 개최 요구",
       "same_event": false
     },
+    "26c5bd01e22db5dc--3c6ca0376a02c2e8": {
+      "embedding_similarity": 0.8406,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 시공계약 파행 공방은 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "한수원-대우건설, 26조 체코 원전 시공계약 파행 책임 공방",
+      "same_event": false
+    },
     "26c5bd01e22db5dc--3cfe3369edbf4cc2": {
       "embedding_similarity": 0.8682,
       "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
@@ -78250,6 +78300,16 @@
       "reason": "개소식과 청문회 요구로 사안 다름",
       "reviewed_at": "2026-12-01T08:01:19.871437+00:00",
       "right_title": "국회, 한수원 체코 원전 시공사 교체 논란 관련 청문회 개최 요구",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--dd11c8abfab3c92c": {
+      "embedding_similarity": 0.8405,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 노조의 주장은 별개 사안",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "대우건설 노조, 한수원 체코 원전 시공계약 협상 결렬 관련 '갑질' 주장",
       "same_event": false
     },
     "26c5bd01e22db5dc--dd6c44f9639e99b1": {
@@ -98892,6 +98952,16 @@
       "right_title": "한수원·정부, 체코 원전 프로젝트 '납기 준수' 재정비 착수",
       "same_event": false
     },
+    "33c00540548c9021--4f67cbb8bb0db5ad": {
+      "embedding_similarity": 0.8427,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "현장사무소 개소와 시공계약 협상 결렬은 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공계약 협상 결렬로 사업관리 역량 시험대",
+      "same_event": false
+    },
     "33c00540548c9021--50ce36f41ede3361": {
       "embedding_similarity": 0.8558,
       "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
@@ -98940,6 +99010,16 @@
       "reason": "현장사무소 개소와 시공 계약 협상 결렬은 별개 사안",
       "reviewed_at": "2026-11-30T02:45:15.986767+00:00",
       "right_title": "한수원-대우건설, 26조 체코 원전 시공 계약 협상 결렬",
+      "same_event": false
+    },
+    "33c00540548c9021--6b3cc4b2057c3f12": {
+      "embedding_similarity": 0.8403,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "현장사무소 개소와 노조의 반박은 별개 사안",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "체코 원전 협상 논란: 대우건설 노조, 한수원 해명 반박하며 단가 인하 요구 주장",
       "same_event": false
     },
     "33c00540548c9021--71ccdebe11108c37": {
@@ -99190,6 +99270,16 @@
       "reason": "현장사무소 개소와 국회 청문회 요구는 별개 사안",
       "reviewed_at": "2026-11-30T02:45:15.986767+00:00",
       "right_title": "국회, 한수원 체코 원전 시공사 교체 논란 관련 청문회 개최 요구",
+      "same_event": false
+    },
+    "33c00540548c9021--dd00be43a4447d87": {
+      "embedding_similarity": 0.8416,
+      "left_title": "김정관 장관, 체코 원전 사업 관련 하블리첵 장관과 화상 면담",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "장관 면담과 현장사무소 개소는 별개 사안",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
       "same_event": false
     },
     "33c00540548c9021--dd11c8abfab3c92c": {
@@ -137392,6 +137482,16 @@
       "right_title": "미국 상원, 대형 데이터센터 전력망 확충 비용 부담 법안 통과",
       "same_event": false
     },
+    "4cb70f2b8d7cb977--979b8274b81b23c0": {
+      "embedding_similarity": 0.8722,
+      "left_title": "미국 상원, 대형 데이터센터 전력망 확충 비용 부담 법안 통과",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 법안 통과와 국내 주가 동향은 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "미국 에너지 인허가 법안 통과 기대감에 국내 전력주 강세",
+      "same_event": false
+    },
     "4cb70f2b8d7cb977--bddea2df764af4e1": {
       "embedding_similarity": 0.8723,
       "left_title": "미국 상원, 대형 데이터센터 전력망 확충 비용 부담 법안 통과",
@@ -153561,6 +153661,16 @@
       "reviewed_at": "2026-11-27T10:08:54.617699+00:00",
       "right_title": "스페이스X, 우주 데이터센터 구축 허가 획득…AI 인프라 확장",
       "same_event": true
+    },
+    "57e543629df161eb--f80b3128615f0b4e": {
+      "embedding_similarity": 0.894,
+      "left_title": "미국 FCC, 스페이스X '스타마인드' 우주 AI 위성 100만 기 조건부 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "위성 승인과 우주 데이터센터 수요는 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "스페이스X, 우주 데이터센터 추진에 HBM 4억 8000만 개 소요 전망",
+      "same_event": false
     },
     "57ee20c3364aad4a--84013b70c3462a79": {
       "embedding_similarity": 0.855,
@@ -187512,6 +187622,16 @@
       "right_title": "중국, 글로벌 전력망 배터리 에너지 저장 시스템(BESS) 시장 95% 독식",
       "same_event": false
     },
+    "718829706f520b18--d838f7db3d728bd6": {
+      "embedding_similarity": 0.9134,
+      "left_title": "정부, 겨울철 전력수급 대책회의 개최…역대 최대 111.6GW 공급능력 확보",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 겨울철 전력수급 대책 발표 동일 사건",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "기후에너지환경부, 겨울철 최대전력수요 96GW 전망 및 수급 대책 발표",
+      "same_event": true
+    },
     "718b616c76cf302c--970e64f526cb5ffd": {
       "embedding_similarity": 0.8754,
       "left_title": "가온전선, 미국 현지 가공선 생산 추진으로 송전망 시장 공략",
@@ -212002,6 +212122,16 @@
       "right_title": "경북도지사, 경북권 전기요금 30% 인하 주장",
       "same_event": true
     },
+    "85961a4d8af8365a--d838f7db3d728bd6": {
+      "embedding_similarity": 0.9132,
+      "left_title": "정부, 겨울철 전력수급 대책회의 개최…역대 최대 111.6GW 공급능력 확보",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 겨울철 전력수급 대책회의 개최 보도",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "기후에너지환경부, 겨울철 전력수급 대책회의 개최 및 대응 점검",
+      "same_event": true
+    },
     "859a0fb89fe6b22a--e009af115f0ba074": {
       "embedding_similarity": 0.9021,
       "left_title": "미국 에너지부, 아이오와주 드웨인 아놀드 원전 재가동에 19억 달러 대출 종결",
@@ -215750,6 +215880,16 @@
       "reason": "미국 내 원전 8기 건설",
       "reviewed_at": "2026-10-02T07:25:44.100194+00:00",
       "right_title": "산업통상부, 163조 원 규모 '한미 원전 프레임워크' 체결 및 미국 본토 원전 8기 건설 확정",
+      "same_event": true
+    },
+    "89377f5b74e13f62--e7dd126f11ed5117": {
+      "embedding_similarity": 0.9184,
+      "left_title": "대만, 탈원전 정책 폐기 국민투표 가결…여야 후속 조치 논의 착수",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대만 탈원전 정책 폐지안 가결 동일 사건",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "대만 입법원, 비핵 정책 폐지안 가결…원전 재가동은 별도 심사",
       "same_event": true
     },
     "893f3ef1b26940d3--b19fd0094bb30156": {
@@ -222880,6 +223020,16 @@
       "reason": "정부 예산과 경남 전략",
       "reviewed_at": "2026-09-10T18:18:06.808564+00:00",
       "right_title": "경남도, 4.7조원 투입 'SMR 글로벌 육성전략 2.0' 발표, 2035년 시장 60% 목표",
+      "same_event": false
+    },
+    "9079be3919723cdf--b4a936d94bf21a9b": {
+      "embedding_similarity": 0.9147,
+      "left_title": "울산시, SMR 산업 육성 및 생태계 구축 위한 자문회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "자문회의 개최와 학술토론회 개최는 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "울산시, '2026 울산 원자력산업 전주기 학술토론회' 개최…SMR 및 SFR 기술 동향 논의",
       "same_event": false
     },
     "909b0e296db8e9c4--b445f28b575da231": {
@@ -230782,6 +230932,46 @@
       "right_title": "피케톤 확장 위한 첫 원심분리기 설치",
       "same_event": true
     },
+    "979b8274b81b23c0--b47c1f1256ee4333": {
+      "embedding_similarity": 0.857,
+      "left_title": "미국, 발전소·송전망 인허가 단축 및 데이터센터 전력 비용 부담 법안 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 법안 추진과 국내 주가 동향은 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "미국 에너지 인허가 법안 통과 기대감에 국내 전력주 강세",
+      "same_event": false
+    },
+    "979b8274b81b23c0--cd3c47ebe16b3507": {
+      "embedding_similarity": 0.8426,
+      "left_title": "미국 민주당 장악 6개 주, AI 데이터센터 전력·용수 사용 규제 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주 정부 규제 추진과 국내 주가 동향은 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "미국 에너지 인허가 법안 통과 기대감에 국내 전력주 강세",
+      "same_event": false
+    },
+    "979b8274b81b23c0--e80f2115f548f738": {
+      "embedding_similarity": 0.8563,
+      "left_title": "미국 중간선거 후 민주당, 데이터센터 신규 인허가 제한 시사",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "민주당 입장의 보도와 국내 주가 동향은 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "미국 에너지 인허가 법안 통과 기대감에 국내 전력주 강세",
+      "same_event": false
+    },
+    "979b8274b81b23c0--fbe704edbf03e77f": {
+      "embedding_similarity": 0.8568,
+      "left_title": "미국 중간선거 '블루웨이브' 후 AI 데이터센터 규제·전력망 확충 영향 분석",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미 중간선거 분석과 국내 주가 동향은 별개",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "미국 에너지 인허가 법안 통과 기대감에 국내 전력주 강세",
+      "same_event": false
+    },
     "97a1e76a14cf466c--fbd3322d6a137c46": {
       "embedding_similarity": 0.8487,
       "left_title": "12차 전기본, 반도체·AI 메가프로젝트 위해 원전 19기 추가 필요성 제기",
@@ -230890,6 +231080,16 @@
       "reason": "한경협의 인프라 건의",
       "reviewed_at": "2026-09-21T11:31:44.224992+00:00",
       "right_title": "용인 반도체 클러스터 인프라 부족 우려…한경협, 정부에 개선 건의",
+      "same_event": true
+    },
+    "97ce5322769c9a8a--bea107bc92c7e58c": {
+      "embedding_similarity": 0.9164,
+      "left_title": "한·대만 경제계, AI 공급망 협력 강화…반도체·데이터센터·에너지 공",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한·대만 경제계 AI 및 에너지 협력 회의",
+      "reviewed_at": "2026-12-03T16:37:19.559815+00:00",
+      "right_title": "한-대만 경제계, AI 밸류체인 및 에너지 인프라 협력 논의",
       "same_event": true
     },
     "97d7ccf69b1d259d--9a94d3be8028be9e": {
