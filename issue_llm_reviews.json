@@ -7392,6 +7392,16 @@
       "right_title": "정부, 텍사스 가스발전·원전 8기 건설 등 대미 투자 계획 보고",
       "same_event": true
     },
+    "042fc0e7413798cc--2016ee2de10741b8": {
+      "embedding_similarity": 0.8941,
+      "left_title": "과학기술정보통신부, 2027년 예산 29.7조 원 확정… SMR·핵융합 등 첨단기술 R&D 본격화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "과기정통부 예산과 정부 전체 R&D 예산",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "국회 본회의, 내년 정부 R&D 예산 39.4조 원 확정…SMR 등 투자",
+      "same_event": false
+    },
     "0432be3e2c725e34--f4edb4c8085aa888": {
       "embedding_similarity": 0.9157,
       "left_title": "경주시, 2027년 예산 2조2,200억 편성…SMR·방사선 로봇센터 등 반영",
@@ -14522,6 +14532,16 @@
       "right_title": "빌 게이츠 방한, 최태원·정기선과 SMR 협력 확대 논의",
       "same_event": false
     },
+    "06d7dba1224df111--087aeab3d1bb2544": {
+      "embedding_similarity": 0.9048,
+      "left_title": "美 인프라 건설 인허가 단축 법안 통과…한국 기업 수혜 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 인프라 인허가 개혁 법안 통과 동일 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "미국 하원, 전력 인프라법 통과…송배전망 인허가 간소화",
+      "same_event": true
+    },
     "06d7dba1224df111--9bcef25714ee203e": {
       "embedding_similarity": 0.9139,
       "left_title": "美 에너지 인허가 개편안 통과, 태양광·ESS 프로젝트 확대 및 기자재 수요 증가 기대",
@@ -19010,6 +19030,26 @@
       "reason": "같은 지원사업 공모",
       "reviewed_at": "2026-08-11T00:57:03.317305+00:00",
       "right_title": "월성본부 '2027년도 한수원 지원사업 공모' 실시",
+      "same_event": true
+    },
+    "08735faf865b1f1e--7fcf7aed17bbe294": {
+      "embedding_similarity": 0.9118,
+      "left_title": "한전원자력연료, UAE 바라카 원전 6개 주기 추가 연료 공급 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "UAE 바라카 원전 핵연료 공급 연장 동일 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "한국, 아랍에미리트와 핵연료 공급 계약 연장",
+      "same_event": true
+    },
+    "08735faf865b1f1e--de3cff0963eb2263": {
+      "embedding_similarity": 0.9192,
+      "left_title": "한국, 아랍에미리트와 핵연료 공급 계약 연장",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "UAE 바라카 원전 핵연료 공급 연장 동일 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "한전원자력연료, UAE 바라카 원전에 국산 원자력연료 추가 6개 주기 공급 확정",
       "same_event": true
     },
     "08735faf865b1f1e--f9d7c95eb05160c0": {
@@ -67662,6 +67702,66 @@
       "right_title": "호남권 출력제어 심화, 반도체 클러스터 전력망 확충 시급",
       "same_event": false
     },
+    "2016ee2de10741b8--5c74ef1936ab4bac": {
+      "embedding_similarity": 0.9085,
+      "left_title": "정부, 40조원 역대 최대 R&D 예산안 국회 심사…SMR 등 7대 SEED 포함",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전체 R&D 예산 심사와 과기정통부 예산 확정",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "과학기술정보통신부, 2027년 예산 29.7조 원 확정… SMR·핵융합 등 첨단기술 R&D 본격화",
+      "same_event": false
+    },
+    "2016ee2de10741b8--74a3b2ec6416d173": {
+      "embedding_similarity": 0.9072,
+      "left_title": "과학기술정보통신부, 2027년 예산 29.7조 원 확정… SMR·핵융합 등 첨단기술 R&D 본격화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "과기정통부 예산과 원안위 예산으로 주체 상이",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "정부, 2027년 원안위 예산 3079억 확정…비경수형 SMR 규제체계 80억 반영",
+      "same_event": false
+    },
+    "2016ee2de10741b8--86113fe8be311953": {
+      "embedding_similarity": 0.8891,
+      "left_title": "정부, 2027년 R&D 예산 39.5조원 확정…SMR 등 7대 SEED 분야 3.7조원 배정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 전체 R&D 예산과 과기정통부 예산",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "과학기술정보통신부, 2027년 예산 29.7조 원 확정… SMR·핵융합 등 첨단기술 R&D 본격화",
+      "same_event": false
+    },
+    "2016ee2de10741b8--a47410848a2e12d0": {
+      "embedding_similarity": 0.8853,
+      "left_title": "과학기술정보통신부, 2027년 예산 29.7조 원 확정… SMR·핵융합 등 첨단기술 R&D 본격화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "과기정통부 예산 확정과 출연연 프로젝트 추진",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "정부, 출연연 7대 SEED 프로젝트 본격화…SMR 조기 상용화 R&D 추진",
+      "same_event": false
+    },
+    "2016ee2de10741b8--e8e21395e8af0730": {
+      "embedding_similarity": 0.8862,
+      "left_title": "과학기술정보통신부, 2027년 예산 29.7조 원 확정… SMR·핵융합 등 첨단기술 R&D 본격화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "과기정통부 예산 확정과 대통령 지시 사항",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "이재명 대통령, SMR 포함 '7대 시드 프로젝트' 가속화 지시",
+      "same_event": false
+    },
+    "2016ee2de10741b8--f84c3fcd21fce8d6": {
+      "embedding_similarity": 0.89,
+      "left_title": "과학기술정보통신부, 2027년 예산 29.7조 원 확정… SMR·핵융합 등 첨단기술 R&D 본격화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "과기정통부 예산 확정과 공공기관 R&D 권고",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "과기정통부, 2027년 공공기관 R&D 투자 1조8899억원 권고",
+      "same_event": false
+    },
     "204873db08ba43bd--4f584ad61783a988": {
       "embedding_similarity": 0.8512,
       "left_title": "SK이노베이션 E&S, 호주 바로사 가스전서 연 130만t LNG 장기 도입",
@@ -103772,6 +103872,16 @@
       "right_title": "HD현대중공업 등 12개 기관, 'SMR 해양 기술 실증센터' 출범",
       "same_event": false
     },
+    "3653b92270b9896c--5128dc790229e4d7": {
+      "embedding_similarity": 0.8983,
+      "left_title": "창원시, 2027년 예산안 4조 6259억원 편성…SMR 연구개발특구 조성 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "창원시 예산안 편성과 국비 확보로 상이",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "창원특례시, 역대 최대 국비 2조 3289억 원 확보…SMR 국가연구소 사업 포함",
+      "same_event": false
+    },
     "3663a7da51eee3fe--8223afcb92f21518": {
       "embedding_similarity": 0.8989,
       "left_title": "유럽 원전 냉각수 리스크 부각, 한수원 두코바니 냉각탑 방식 주목",
@@ -107001,6 +107111,26 @@
       "reviewed_at": "2026-08-27T00:40:47.781000+00:00",
       "right_title": "빌 게이츠, 1년 만에 방한하여 정·재계와 SMR 협력 논의 예정",
       "same_event": false
+    },
+    "375f0acbdabf98e1--b47c1f1256ee4333": {
+      "embedding_similarity": 0.8853,
+      "left_title": "미국, 발전소·송전망 인허가 단축 및 데이터센터 전력 비용 부담 법안 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 에너지 인허가 법안 추진 및 통과 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
+      "same_event": true
+    },
+    "375f0acbdabf98e1--bd2308c188fc1b7a": {
+      "embedding_similarity": 0.9007,
+      "left_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 에너지 인허가 개혁 법안 통과 동일 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "미국 하원, 에너지 허가 절차 개혁 법안 본회의 통과",
+      "same_event": true
     },
     "376190e8a90ecfa1--565a77d9ffdd8577": {
       "embedding_similarity": 0.8661,
@@ -139442,6 +139572,26 @@
       "right_title": "이재명 대통령, 트럼프와 회동…대미 투자 및 원자력 협정 개정 논의",
       "same_event": true
     },
+    "4e3c159142fb5233--bf6bf88b2be50fea": {
+      "embedding_similarity": 0.9026,
+      "left_title": "국회 재경위, SMR 국가전략기술 지정 근거 담은 세법개정안 의결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "SMR 세제지원 법안 입법 진행단계의 차이",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "국회 본회의, 첨단산업 생산세액공제법 및 SMR 세액공제법 대안 통과",
+      "same_event": true
+    },
+    "4e3c159142fb5233--fb7ac047c1c11774": {
+      "embedding_similarity": 0.9024,
+      "left_title": "SMR, 국가전략기술 격상…원전 산업 세제 지원 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "SMR 세법 통과 및 국가전략기술 지정 동일 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "국회 본회의, 첨단산업 생산세액공제법 및 SMR 세액공제법 대안 통과",
+      "same_event": true
+    },
     "4e5a7621c0abfa9f--5b4719f3dee43bf2": {
       "embedding_similarity": 0.8933,
       "left_title": "러시아 점령 자포리자 원전, 외부 전력 공급 상실",
@@ -155260,6 +155410,16 @@
       "reason": "원전 소재 지자체 공동 요구 발표",
       "reviewed_at": "2026-10-28T11:28:31.441134+00:00",
       "right_title": "원전 소재 5개 지자체, 사용후핵연료 저장시설 지원대책 촉구",
+      "same_event": true
+    },
+    "586161ce66891b02--ca9885b37977a654": {
+      "embedding_similarity": 0.9007,
+      "left_title": "인도 원자력규제위원회, RAPP 8호기 최초 임계 도달 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인도 라자스탄 8호기 최초 임계 달성 동일 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "인도 라자스탄 원전 8호기, 최초 임계 달성 성공",
       "same_event": true
     },
     "587615fd6c57e1f2--6a1c8f8ffdf59be2": {
@@ -182242,6 +182402,16 @@
       "right_title": "산업통상부, 대미투자 수익배분 구조 미확정 보도에 신중 당부",
       "same_event": true
     },
+    "6be0b700176a4778--9fc232b2c7077122": {
+      "embedding_similarity": 0.8853,
+      "left_title": "베트남 정부, 2035 원전 종합계획 승인… 보조설비 30% 현지화 목표",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "베트남 자체 원전계획과 한-베트남 협력",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "한-베트남, 철강·조선·원전 등 산업협력 강화 및 중장기 계획 수립",
+      "same_event": false
+    },
     "6bee641b4cdfbc54--71c02da6768281e3": {
       "embedding_similarity": 0.8796,
       "left_title": "한미, 미국 내 원전 8기 건설 후보지로 윌리엄 리·터키포인트 검토",
@@ -189871,6 +190041,16 @@
       "reviewed_at": "2026-09-20T09:22:43.660302+00:00",
       "right_title": "두산에너빌리티, 태국서 SMR 사업 현황 발표하며 시장 진출 모색",
       "same_event": false
+    },
+    "7257dd80a1738f16--cc884e9bf6ee6d53": {
+      "embedding_similarity": 0.9101,
+      "left_title": "미국 듀크 에너지, 브런즈윅 원전 2기 80년 장기운전 신청",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "듀크 에너지 브런즈윅 원전 연장 신청 동일 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "미국 듀크 에너지, 노스캐롤라이나주 원전 2기 계속운전 20년 연장 추진",
+      "same_event": true
     },
     "726b745095ca5246--8ccbba2a3e6f3bd8": {
       "embedding_similarity": 0.8412,
@@ -198851,6 +199031,16 @@
       "reviewed_at": "2026-08-22T18:29:58.951431+00:00",
       "right_title": "국내 전력 기기 3사, 상반기 수주 잔고 36조원 돌파하며 고속 성장",
       "same_event": false
+    },
+    "78996240047c411f--a0165dfcfe1635f0": {
+      "embedding_similarity": 0.8822,
+      "left_title": "국회 본회의 통과한 2027년 산업부 예산, 역대 최대 13조 4,281억 원 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업부 2027년 예산 확정 동일 사안",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "산업통상부, 2027년 예산 13조4281억원 확정…자원안보기금 신설",
+      "same_event": true
     },
     "78a01bfeb71e2516--94c5d5ca40f4f818": {
       "embedding_similarity": 0.8579,
@@ -212470,6 +212660,16 @@
       "reason": "서로 다른 정부 R&D 안건",
       "reviewed_at": "2026-11-20T23:56:33.606499+00:00",
       "right_title": "정부, 핵융합·해양용 MSR 등 2.2조원 규모 R&D 사업 3건 시행 확정",
+      "same_event": false
+    },
+    "86113fe8be311953--e9eff81524fd1dd5": {
+      "embedding_similarity": 0.8913,
+      "left_title": "정부, 2027년 R&D 예산 39.5조원 확정…SMR 등 7대 SEED 분야 3.7조원 배정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 전체 R&D 예산과 원안위 예산으로 상이",
+      "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
+      "right_title": "원자력안전위원회, 2027년 예산 3079억 원 확정 및 비경수형 SMR 규제체계 구축",
       "same_event": false
     },
     "86113fe8be311953--ee211b6e4a6ffe26": {
