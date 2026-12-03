@@ -236,6 +236,14 @@
       "type": "org",
       "until": "2026-11-06T03:00:33.493433+00:00"
     },
+    "격상되어": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-03T01:29:22.631561+00:00",
+      "term": "격상되어",
+      "type": "plant",
+      "until": "2026-12-17T01:29:22.631561+00:00"
+    },
     "경북연구원": {
       "new_articles": 2,
       "reason": "기간 만료",
@@ -364,6 +372,14 @@
       "type": "plant",
       "until": "2026-10-21T16:20:52.639477+00:00"
     },
+    "금융위원회": {
+      "new_articles": 1,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-03T01:29:22.631561+00:00",
+      "term": "금융위원회",
+      "type": "org",
+      "until": "2026-12-17T01:29:22.631561+00:00"
+    },
     "기계학회": {
       "new_articles": 4,
       "reason": "기간 만료",
@@ -491,6 +507,14 @@
       "term": "무역대표부",
       "type": "org",
       "until": "2026-12-12T22:18:17.285613+00:00"
+    },
+    "문무대왕과학연구소": {
+      "new_articles": 8,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-03T01:29:25.190834+00:00",
+      "term": "문무대왕과학연구소",
+      "type": "org",
+      "until": "2026-12-17T01:29:25.190834+00:00"
     },
     "미국기계학회": {
       "new_articles": 18,
@@ -1422,92 +1446,10 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 12,
     "date": "2026-12-03"
   },
   "terms": {
-    "격상되어": {
-      "articles": 1,
-      "created_at": "2026-12-02T00:58:16.606226+00:00",
-      "domains": [
-        "todayenergy.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "todayenergy.kr",
-          "hash": "fb7ac047c1c11774",
-          "importance": "must_read",
-          "title": "SMR, 국가전략기술 격상…원전 산업 세제 지원 확대"
-        }
-      ],
-      "expires_at": "2026-12-03T00:58:16.606226+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T22:08:48.692226+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-02T22:08:46.579316+00:00",
-      "queries_run": 2,
-      "query": "격상되어 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "격상되어",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
-    "금융위원회": {
-      "articles": 5,
-      "created_at": "2026-12-01T15:54:05.304131+00:00",
-      "domains": [
-        "sbs.co.kr",
-        "gametoc.co.kr",
-        "ddaily.co.kr",
-        "iminju.net",
-        "businesspost.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "sbs.co.kr",
-          "hash": "a9b42b2d58f8bbb8",
-          "importance": "nice_to_know",
-          "title": "금융위원회, AI 산업에 매년 10조원 이상 지원 및 망분리 규제 완화"
-        },
-        {
-          "domain": "gametoc.co.kr",
-          "hash": "d17764689787dc73",
-          "importance": "noise",
-          "title": "금융위원회, AI 산업 생태계에 연간 10조원 집중 지원"
-        },
-        {
-          "domain": "ddaily.co.kr",
-          "hash": "8801376c8444bc57",
-          "importance": "nice_to_know",
-          "title": "금융위원회, 내년 AI 산업과 전력·용수 등 인프라에 10조원 이상 자금 공급"
-        }
-      ],
-      "expires_at": "2026-12-02T22:51:09.019365+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T22:08:48.692226+00:00",
-      "new_articles": 1,
-      "origin": "auto",
-      "planned_at": "2026-12-02T22:08:46.579316+00:00",
-      "queries_run": 3,
-      "query": "금융위원회 원자력",
-      "score": 3.32,
-      "status": "extended",
-      "term": "금융위원회",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [
-        "2026-12-02"
-      ],
-      "yields": 1,
-      "zero_streak": 1
-    },
     "급증대비": {
       "articles": 1,
       "created_at": "2026-11-29T22:47:51.778527+00:00",
@@ -1522,14 +1464,14 @@
           "title": "이재명 대통령, 전력 수요 급증 대비 원전 추가 건설 검토 시사"
         }
       ],
-      "expires_at": "2026-12-02T05:25:16.360701+00:00",
+      "expires_at": "2026-12-04T01:29:25.190732+00:00",
       "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T16:09:00.101788+00:00",
-      "new_articles": 9,
+      "last_result_count": 3,
+      "last_run": "2026-12-03T01:29:25.190732+00:00",
+      "new_articles": 12,
       "origin": "auto",
-      "planned_at": "2026-12-02T16:08:58.011945+00:00",
-      "queries_run": 6,
+      "planned_at": "2026-12-03T01:29:22.631561+00:00",
+      "queries_run": 7,
       "query": "급증 대비 원전",
       "score": 3.6,
       "status": "promote_candidate",
@@ -1538,10 +1480,11 @@
       "type": "plant",
       "yield_days": [
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-03"
       ],
-      "yields": 3,
-      "zero_streak": 2
+      "yields": 4,
+      "zero_streak": 0
     },
     "기후에너지환경부가3개월간": {
       "articles": 1,
@@ -1560,11 +1503,11 @@
       "expires_at": "2026-12-03T16:08:58.011945+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-02T16:09:00.101788+00:00",
+      "last_run": "2026-12-03T01:29:25.190732+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-02T16:08:58.011945+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-03T01:29:22.631561+00:00",
+      "queries_run": 2,
       "query": "기후에너지환경부가 3개월간 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1573,7 +1516,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "라자스탄": {
       "articles": 2,
@@ -1613,55 +1556,6 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
-    },
-    "문무대왕과학연구소": {
-      "articles": 3,
-      "created_at": "2026-11-29T16:09:06.228493+00:00",
-      "domains": [
-        "shinailbo.co.kr",
-        "donga.com",
-        "ekn.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "shinailbo.co.kr",
-          "hash": "f39d5e7627904d1c",
-          "importance": "nice_to_know",
-          "title": "경주시, 2027년 예산안 2조2200억원 편성…i-SMR·SMR 산단 연계"
-        },
-        {
-          "domain": "donga.com",
-          "hash": "fb9a40c5446477ed",
-          "importance": "nice_to_know",
-          "title": "경주시, 2조2200억원 규모 내년 예산안 편성…i-SMR 유치 추진"
-        },
-        {
-          "domain": "ekn.kr",
-          "hash": "0432be3e2c725e34",
-          "importance": "nice_to_know",
-          "title": "경주시장, 내년 예산안에 i-SMR 유치 및 SMR 산업 기반 강화 포함"
-        }
-      ],
-      "expires_at": "2026-12-02T05:25:16.360701+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T16:09:00.101788+00:00",
-      "new_articles": 8,
-      "origin": "auto",
-      "planned_at": "2026-12-02T16:08:58.011945+00:00",
-      "queries_run": 7,
-      "query": "문무대왕과학연구소 원자력",
-      "score": 3.7,
-      "status": "promote_candidate",
-      "term": "문무대왕과학연구소",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [
-        "2026-11-30",
-        "2026-12-01"
-      ],
-      "yields": 4,
-      "zero_streak": 2
     },
     "선출전국": {
       "articles": 3,
