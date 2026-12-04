@@ -10342,6 +10342,36 @@
       "right_title": "현대건설, 美 SMR 개발사 FANCO와 5년 기본계약",
       "same_event": false
     },
+    "0525aad958f0c8b9--06d7dba1224df111": {
+      "embedding_similarity": 0.9023,
+      "left_title": "美 인프라 건설 인허가 단축 법안 통과…한국 기업 수혜 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미 BAAJA/인허가 단축 법안 통과",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미국 하원, 에너지 인프라 허가 절차 간소화하는 BAAJA 법안 통과",
+      "same_event": true
+    },
+    "0525aad958f0c8b9--0b6028cb94f2d3f2": {
+      "embedding_similarity": 0.9013,
+      "left_title": "미국 하원, 에너지 인프라 허가 절차 간소화하는 BAAJA 법안 통과",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "하원 통과 법안과 별개 조항 검토 단계",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미 의회, 신규 송전망 건설 촉진 법안에 원전 인허가 가속화 조항 포함 검토",
+      "same_event": false
+    },
+    "0525aad958f0c8b9--6bc5e4a79aad9084": {
+      "embedding_similarity": 0.9179,
+      "left_title": "미국 하원, 에너지 인프라 허가 절차 간소화하는 BAAJA 법안 통과",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미 하원의 BAAJA 법안 통과 보도",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미 하원, 원전 인허가 개혁 포함한 BAAJA 법안 가결",
+      "same_event": true
+    },
     "0525d2da283c2b95--369a47d7e35bf003": {
       "embedding_similarity": 0.918,
       "left_title": "도널드 트럼프 미국 대통령, 한국의 2000억 달러 대미 투자 계획 발표",
@@ -14550,6 +14580,16 @@
       "reason": "미국 인프라 인허가 개혁 법안 통과 동일 사안",
       "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
       "right_title": "미국 하원, 전력 인프라법 통과…송배전망 인허가 간소화",
+      "same_event": true
+    },
+    "06d7dba1224df111--375f0acbdabf98e1": {
+      "embedding_similarity": 0.9109,
+      "left_title": "美 인프라 건설 인허가 단축 법안 통과…한국 기업 수혜 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미 의회 인프라 인허가 개혁법 통과",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
       "same_event": true
     },
     "06d7dba1224df111--9bcef25714ee203e": {
@@ -24662,6 +24702,16 @@
       "right_title": "대우건설 이탈 체코 원전, 현대건설·삼성물산 시공사 후보 부상",
       "same_event": true
     },
+    "0b9766ca2b9a7199--fb760a18f4d64219": {
+      "embedding_similarity": 0.92,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "체코 원전 시공 협약 종료 보도",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 대우건설·두산에너빌리티와 체코 두코바니 원전사업 시공 협약 종료",
+      "same_event": true
+    },
     "0b9766ca2b9a7199--fd348296675d2b65": {
       "embedding_similarity": 0.881,
       "left_title": "한수원, 대우건설·두산에너빌리티와 체코 두코바니 원전사업 시공 협약 종료",
@@ -24912,6 +24962,16 @@
       "right_title": "한수원, 체코 원전사업 이행 가속...현지 협력 강화",
       "same_event": false
     },
+    "0bf19e4047258c11--18c0c740a02e4b3b": {
+      "embedding_similarity": 0.8434,
+      "left_title": "한수원-대우건설 컨소시엄, 체코 원전 시공 협상 공사 물량 이견으로 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 체코 원전사업 이행 가속...현지 협력 강화",
+      "same_event": false
+    },
     "0bf19e4047258c11--1ca6341a330daf35": {
       "embedding_similarity": 0.8552,
       "left_title": "체코 원전 사업 산업부 장·차관 직접 관리체계 가동",
@@ -24969,6 +25029,16 @@
       "prompt_version": 1,
       "reason": "개별 사건과 종합 동향 보도",
       "reviewed_at": "2026-11-27T10:08:54.617699+00:00",
+      "right_title": "한수원, 체코 원전사업 이행 가속...현지 협력 강화",
+      "same_event": false
+    },
+    "0bf19e4047258c11--a2a59a20cb58dbb9": {
+      "embedding_similarity": 0.8439,
+      "left_title": "체코 두코바니 원전 협상 결렬…공사비 증액 대비 물량 확대 요구 충돌",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
       "right_title": "한수원, 체코 원전사업 이행 가속...현지 협력 강화",
       "same_event": false
     },
@@ -46692,6 +46762,16 @@
       "right_title": "\"장기 임차 아니면 수익성 없다\"…은행권, 내년 국내 데이터센터 투자 ...",
       "same_event": false
     },
+    "165172beeef627db--23d06bcb2f3678e7": {
+      "embedding_similarity": 0.9076,
+      "left_title": "방위사업청, 한국형 핵추진잠수함 사업추진기본전략 의결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "방사청의 핵추진잠수함 사업 추진",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "방위사업청, 2030년대 후반 전력화 목표 8000톤급 핵잠수함 추진 검토",
+      "same_event": true
+    },
     "16560e87c4f74921--4288e4cee8658728": {
       "embedding_similarity": 0.8463,
       "left_title": "현대건설, 테라파워 나트륨 SMR EPC 우선권 확보",
@@ -50431,6 +50511,16 @@
       "reviewed_at": "2026-11-10T00:56:00.651567+00:00",
       "right_title": "대우건설, 한국수력원자력으로부터 체코 두코바니 신규원전 시공계약 협상 종료 통보 수령 공시",
       "same_event": true
+    },
+    "18c0c740a02e4b3b--916ac5a7e1852a53": {
+      "embedding_similarity": 0.8467,
+      "left_title": "한수원-대우건설 컨소시엄, 체코 원전 시공 협상 공사 물량 이견으로 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 사업 현지 사무소 개소 및 협력 강화",
+      "same_event": false
     },
     "18c0c740a02e4b3b--9238bd31d464ecb5": {
       "embedding_similarity": 0.8586,
@@ -72022,6 +72112,16 @@
       "right_title": "대우건설, 나이지리아 비료 플랜트 수주…체코 원전 협상 결렬엔 산업부 중재 요청",
       "same_event": true
     },
+    "234fe8a2f17b5bce--adc1b7fb0d1e5785": {
+      "embedding_similarity": 0.8571,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 시공 협상 결렬로 경쟁 입찰 전환",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
+      "same_event": false
+    },
     "234fe8a2f17b5bce--ae09c2ba2fd18513": {
       "embedding_similarity": 0.8766,
       "left_title": "한국수력원자력, 체코 두코바니 원전 시공 협상 결렬로 경쟁 입찰 전환",
@@ -72100,6 +72200,16 @@
       "reason": "체코 원전 시공사 협상 종료",
       "reviewed_at": "2026-11-15T18:43:30.687838+00:00",
       "right_title": "정부·한수원, 체코 두코바니 원전 시공사 협상 종료에도 사업 차질 없다고 진화",
+      "same_event": true
+    },
+    "234fe8a2f17b5bce--bf21df13ebc30c1d": {
+      "embedding_similarity": 0.8904,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 시공 협상 결렬로 경쟁 입찰 전환",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시공 협상 결렬 및 재선정 추진",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "팀코리아, 체코 두코바니 원전 공동성명 발표…시공사 재선정 추진",
       "same_event": true
     },
     "234fe8a2f17b5bce--bf254f79ce11da61": {
@@ -95692,6 +95802,16 @@
       "right_title": "K배터리, 북미 ESS 시장 공략 가속…삼성SDI·LG엔솔 대규모 수주",
       "same_event": false
     },
+    "3088e2c012b18410--c23c975d351c5517": {
+      "embedding_similarity": 0.9008,
+      "left_title": "LS일렉트릭, 美 빅테크와 1천300억 규모 AI 데이터센터 전력 시스템 공급 계약",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 공급계약 체결과 수출탑 수상",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "LS일렉트릭, 북미 데이터센터 전력기기 판매 호조로 10억불 수출탑 수상",
+      "same_event": false
+    },
     "3088e2c012b18410--c5e3bf4dcb23d205": {
       "embedding_similarity": 0.8449,
       "left_title": "LS일렉트릭, 美 빅테크와 1천300억 규모 AI 데이터센터 전력 시스템 공급 계약",
@@ -107632,6 +107752,26 @@
       "right_title": "빌 게이츠, 1년 만에 방한하여 정·재계와 SMR 협력 논의 예정",
       "same_event": false
     },
+    "375f0acbdabf98e1--86187e92a200835c": {
+      "embedding_similarity": 0.9192,
+      "left_title": "미국 상원, 원자력 에너지 개정안 포함 인허가 개혁 법안 통과",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미 인허가 개혁 법안 통과 보도",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
+      "same_event": true
+    },
+    "375f0acbdabf98e1--9bcef25714ee203e": {
+      "embedding_similarity": 0.9095,
+      "left_title": "美 에너지 인허가 개편안 통과, 태양광·ESS 프로젝트 확대 및 기자재 수요 증가 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미 인프라 인허가 개혁법 통과 관련 보도",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
+      "same_event": true
+    },
     "375f0acbdabf98e1--b47c1f1256ee4333": {
       "embedding_similarity": 0.8853,
       "left_title": "미국, 발전소·송전망 인허가 단축 및 데이터센터 전력 비용 부담 법안 추진",
@@ -107650,6 +107790,16 @@
       "reason": "미국 에너지 인허가 개혁 법안 통과 동일 사안",
       "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
       "right_title": "미국 하원, 에너지 허가 절차 개혁 법안 본회의 통과",
+      "same_event": true
+    },
+    "375f0acbdabf98e1--bd766c80e0b33efd": {
+      "embedding_similarity": 0.9086,
+      "left_title": "미 상원, 원전 인허가 간소화 담은 BAAJA 법안 가결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미 의회 BAAJA/인허가 개혁법안 통과",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
       "same_event": true
     },
     "376190e8a90ecfa1--565a77d9ffdd8577": {
@@ -139862,6 +140012,16 @@
       "right_title": "원안위, 운전원 실수로 정지된 새울3호기 재가동 승인",
       "same_event": true
     },
+    "4da7826efae9c9d0--e438a4fbf3544881": {
+      "embedding_similarity": 0.9029,
+      "left_title": "미국, 데이터센터 전력망 비용 부담 및 송전망 인허가 간소화 입법 논의 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "데이터센터 전력망 부담 법안 논의 및 통과",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미국 하원, AI 데이터센터·채굴장에 전력망 구축 비용 부담 법안 통과",
+      "same_event": true
+    },
     "4dca1816006298b0--d1e4243667e5f719": {
       "embedding_similarity": 0.9078,
       "left_title": "국회 한미전략투자공사 국감서 엔시날 발전소 등 대미투자 부실 검증 질타",
@@ -140181,6 +140341,16 @@
       "reviewed_at": "2026-12-03T22:17:57.343231+00:00",
       "right_title": "국회 본회의, 첨단산업 생산세액공제법 및 SMR 세액공제법 대안 통과",
       "same_event": true
+    },
+    "4e3c159142fb5233--e7416a1dd32aaed3": {
+      "embedding_similarity": 0.9141,
+      "left_title": "국회 본회의, 첨단산업 생산세액공제법 및 SMR 세액공제법 대안 통과",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국회 법안 통과와 경남도의 대응·착공",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "경남도, SMR 국가전략기술 세액공제 법안 통과 환영 및 제작지원센터 착공",
+      "same_event": false
     },
     "4e3c159142fb5233--fb7ac047c1c11774": {
       "embedding_similarity": 0.9024,
@@ -147431,6 +147601,16 @@
       "reviewed_at": "2026-11-13T10:32:01.476122+00:00",
       "right_title": "경상남도, 원전 및 SMR 기업 5곳에 330억원 투자해 산업 진출 지원",
       "same_event": false
+    },
+    "528ddf6fd62b0113--fa680f29efdc872f": {
+      "embedding_similarity": 0.9102,
+      "left_title": "경남도, 내년도 예산안에 SMR 제조·검사 거점 구축 31억원 편성",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "경남도 SMR 검사·제조 지원 예산 확보",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "경남도, 2027년 국비 12조원 확보… SMR 제조부품 시험검사 지원센터 예산 증액",
+      "same_event": true
     },
     "52a290304fefba37--f33f228a288946ee": {
       "embedding_similarity": 0.857,
@@ -162372,6 +162552,16 @@
       "right_title": "루마니아, 다뉴브강 수위 하락으로 원자로 가동 중단 가능성",
       "same_event": true
     },
+    "5c74ef1936ab4bac--720083057959a39a": {
+      "embedding_similarity": 0.9118,
+      "left_title": "정부, 40조원 역대 최대 R&D 예산안 국회 심사…SMR 등 7대 SEED 포함",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 R&D 예산 심사 및 국회 확정",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "국회, 2027년도 정부 R&D 예산 39.4조원 및 과기부 예산 확정",
+      "same_event": true
+    },
     "5c74ef1936ab4bac--86113fe8be311953": {
       "embedding_similarity": 0.9122,
       "left_title": "정부, 40조원 역대 최대 R&D 예산안 국회 심사…SMR 등 7대 SEED 포함",
@@ -171912,6 +172102,16 @@
       "right_title": "정부, 지역별 산업용 전기요금제 추진…비수도권 민간 발전사 수익 6600억 원 감소 전망",
       "same_event": false
     },
+    "65c81247253851f5--cc884e9bf6ee6d53": {
+      "embedding_similarity": 0.9073,
+      "left_title": "미국 원자력규제위원회 규제개혁 이후 원전 계속운전 80년 승인 본격화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "업계 전반 동향과 특정 원전 신청 사건",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미국 듀크 에너지, 브런즈윅 원전 2기 80년 장기운전 신청",
+      "same_event": false
+    },
     "65caf3d8dda584e8--831a6f9d89a400e6": {
       "embedding_similarity": 0.9157,
       "left_title": "한미일, SMR 배치 가속화 협력각서 이행 추진 합의",
@@ -176050,6 +176250,16 @@
       "reason": "점검회의 개최와 체코대사 발언은 별개",
       "reviewed_at": "2026-11-15T22:14:00.983408+00:00",
       "right_title": "주한 체코대사, 두코바니 사업은 원전 2기 아닌 산업협력 플랜트 강조",
+      "same_event": false
+    },
+    "67692ca9625c6f16--fb760a18f4d64219": {
+      "embedding_similarity": 0.8938,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 체코 두코바니 원전사업 발주사와 합동 점검회의 개최",
       "same_event": false
     },
     "67692ca9625c6f16--fd348296675d2b65": {
@@ -189402,6 +189612,16 @@
       "right_title": "대우건설 이탈 체코 원전, 현대건설·삼성물산 시공사 후보 부상",
       "same_event": false
     },
+    "71ccdebe11108c37--fb760a18f4d64219": {
+      "embedding_similarity": 0.8878,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 절차 본격화…내년 상반기 계약 목표",
+      "same_event": false
+    },
     "71ccdebe11108c37--fd348296675d2b65": {
       "embedding_similarity": 0.8562,
       "left_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 절차 본격화…내년 상반기 계약 목표",
@@ -189580,6 +189800,16 @@
       "reason": "반도체 클러스터와 태양광 발전",
       "reviewed_at": "2026-08-20T22:13:02.298844+00:00",
       "right_title": "전남광주통합특별시, 해남 400MW 태양광발전사업 착공…SK하이닉스에 전력 공급",
+      "same_event": false
+    },
+    "720083057959a39a--d6d8f6be558434bb": {
+      "embedding_similarity": 0.9032,
+      "left_title": "국회, 2027년도 정부 R&D 예산 39.4조원 및 과기부 예산 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 연도가 다름 (2027년 vs 2026년)",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "정부, 2026년 R&D 예산 39.4조원 확정…SMR·핵융합 등 첨단기술 투자 확대",
       "same_event": false
     },
     "72163a7758d29118--78d84e4164f7c883": {
@@ -191592,6 +191822,26 @@
       "right_title": "\"원전 대신 AI 데이터센터\"…건설주, 체질 개선 본격화",
       "same_event": false
     },
+    "73656c5ced4ba697--848872228091f519": {
+      "embedding_similarity": 0.8999,
+      "left_title": "영국 정부, 센트리카·엑스에너지의 하틀풀 고온가스형원전 프로젝트 공식 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "영국 정부의 하틀풀 고온가스로 프로젝트 승인",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "영국 정부, 하틀풀 960MW 고온가스기로 첫 첨단원전 파이프라인 승인",
+      "same_event": true
+    },
+    "73656c5ced4ba697--e0d8b1cc1043b7a8": {
+      "embedding_similarity": 0.9009,
+      "left_title": "영국 정부, 센트리카·엑스에너지의 하틀풀 고온가스형원전 프로젝트 공식 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "영국 정부의 하틀풀 SMR 프로젝트 승인",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "엑스에너지, 영국 센트리카와 공동 추진하는 하틀풀 SMR 프로젝트 정부 지원 사업 선정",
+      "same_event": true
+    },
     "7366b7dd796ece95--a82bd590bd7de6b8": {
       "embedding_similarity": 0.8647,
       "left_title": "HD현대, SMR·AI 데이터센터 전력 인프라에 1조722억원 투자",
@@ -193301,6 +193551,16 @@
       "reviewed_at": "2026-09-20T03:18:03.425766+00:00",
       "right_title": "정부, 2040년 탈석탄 추진…재생E 확대 속 전력망 확충이 관건",
       "same_event": false
+    },
+    "74a3b2ec6416d173--e9eff81524fd1dd5": {
+      "embedding_similarity": 0.9128,
+      "left_title": "원자력안전위원회, 2027년 예산 3079억 원 확정 및 비경수형 SMR 규제체계 구축",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원안위 2027년 예산 3079억 확정",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "정부, 2027년 원안위 예산 3079억 확정…비경수형 SMR 규제체계 80억 반영",
+      "same_event": true
     },
     "74adca975ed53a84--8d1b7bb762b72266": {
       "embedding_similarity": 0.8438,
@@ -217592,6 +217852,16 @@
       "right_title": "주한 체코대사, 두코바니 사업은 원전 2기 아닌 산업협력 플랜트 강조",
       "same_event": false
     },
+    "897daa4d4b4804c4--fb760a18f4d64219": {
+      "embedding_similarity": 0.8851,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 2027년 4월 건설허가 신청 일정 확인",
+      "same_event": false
+    },
     "897daa4d4b4804c4--fd348296675d2b65": {
       "embedding_similarity": 0.9025,
       "left_title": "한수원, 체코 두코바니 원전 2027년 4월 건설허가 신청 일정 확인",
@@ -224660,6 +224930,16 @@
       "reason": "신규 원전 신중론과 원전 추가 건설 국민 의견 수렴은 다른 사안",
       "reviewed_at": "2026-08-20T09:47:04.740800+00:00",
       "right_title": "김성환 장관, 12차 전기본에 원전 추가 건설 국민 의견 수렴 강조",
+      "same_event": false
+    },
+    "916ac5a7e1852a53--a2a59a20cb58dbb9": {
+      "embedding_similarity": 0.8419,
+      "left_title": "체코 두코바니 원전 협상 결렬…공사비 증액 대비 물량 확대 요구 충돌",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 사업 현지 사무소 개소 및 협력 강화",
       "same_event": false
     },
     "916ac5a7e1852a53--adc1b7fb0d1e5785": {
@@ -242672,6 +242952,16 @@
       "right_title": "체코 두코바니 원전 협상 결렬…공사비 증액 대비 물량 확대 요구 충돌",
       "same_event": false
     },
+    "a2a59a20cb58dbb9--cb395d91074a6f58": {
+      "embedding_similarity": 0.8459,
+      "left_title": "체코 두코바니 원전 협상 결렬…공사비 증액 대비 물량 확대 요구 충돌",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원·팀코리아, 체코 두코바니 원전 적기 준공 및 완수 의지 재확인",
+      "same_event": false
+    },
     "a2a59a20cb58dbb9--cc3662178008cb4b": {
       "embedding_similarity": 0.8405,
       "left_title": "체코 두코바니 원전 협상 결렬…공사비 증액 대비 물량 확대 요구 충돌",
@@ -242972,6 +243262,16 @@
       "right_title": "체코 원전 사업 시공사 교체, 한수원-대우건설 계약 해지 영향 주목",
       "same_event": true
     },
+    "a2a59a20cb58dbb9--ecb261b01d0df845": {
+      "embedding_similarity": 0.8446,
+      "left_title": "체코 두코바니 원전 협상 결렬…공사비 증액 대비 물량 확대 요구 충돌",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 체코 두코바니 현지화율 산정 방식 변경 논란에 60% 목표 유지 표명",
+      "same_event": false
+    },
     "a2a59a20cb58dbb9--ee8d849600c1e2fa": {
       "embedding_similarity": 0.8413,
       "left_title": "산업부, 체코 원전사업 비상관리체제 가동…매주 진행상황 점검",
@@ -242981,6 +243281,16 @@
       "reviewed_at": "2026-11-09T00:49:09.505834+00:00",
       "right_title": "체코 두코바니 원전 협상 결렬…공사비 증액 대비 물량 확대 요구 충돌",
       "same_event": false
+    },
+    "a2a59a20cb58dbb9--f009844b6736b372": {
+      "embedding_similarity": 0.8917,
+      "left_title": "체코 두코바니 원전 협상 결렬…공사비 증액 대비 물량 확대 요구 충돌",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "체코 원전 시공 협력협약 종료",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한국수력원자력, 대우건설·두산에너빌리티와 체코 원전 시공 협력협약 종료",
+      "same_event": true
     },
     "a2a59a20cb58dbb9--f1960562e9036b1b": {
       "embedding_similarity": 0.8965,
@@ -252690,6 +253000,16 @@
       "reason": "적기 준공 약속과 시공사 교체 다름",
       "reviewed_at": "2026-11-30T21:54:47.401745+00:00",
       "right_title": "대우건설 이탈 체코 원전, 현대건설·삼성물산 시공사 후보 부상",
+      "same_event": false
+    },
+    "adc1b7fb0d1e5785--fb760a18f4d64219": {
+      "embedding_similarity": 0.8671,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
       "same_event": false
     },
     "adc1b7fb0d1e5785--fbbe8c43d002d818": {
@@ -265222,6 +265542,16 @@
       "right_title": "팀코리아, 체코 두코바니 원전 공동성명 발표…시공사 재선정 추진",
       "same_event": false
     },
+    "bf21df13ebc30c1d--fb760a18f4d64219": {
+      "embedding_similarity": 0.8938,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시공 협상 결렬 후 재선정 발표",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "팀코리아, 체코 두코바니 원전 공동성명 발표…시공사 재선정 추진",
+      "same_event": true
+    },
     "bf21df13ebc30c1d--fbbe8c43d002d818": {
       "embedding_similarity": 0.8609,
       "left_title": "팀코리아, 체코 두코바니 원전 공동성명 발표…시공사 재선정 추진",
@@ -265590,6 +265920,16 @@
       "reason": "구체적 면담과 국가 정책 동향",
       "reviewed_at": "2026-09-12T02:55:21.580903+00:00",
       "right_title": "베트남 국회의장, 김민석 대표 만나 원자력발전 등 한국 투자 확대 요청",
+      "same_event": false
+    },
+    "bf6bf88b2be50fea--e7416a1dd32aaed3": {
+      "embedding_similarity": 0.9046,
+      "left_title": "국회 재경위, SMR 국가전략기술 지정 근거 담은 세법개정안 의결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국회 세법안 의결과 지자체 환영·착공",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "경남도, SMR 국가전략기술 세액공제 법안 통과 환영 및 제작지원센터 착공",
       "same_event": false
     },
     "bf6d688ab21e07ed--c1dc07ee6de3f998": {
@@ -270452,6 +270792,16 @@
       "right_title": "한수원, 체코 두코바니 원전 냉각탑 유럽 잠재공급사 대상 현장설명회 개최",
       "same_event": false
     },
+    "c52893d390e16828--fb760a18f4d64219": {
+      "embedding_similarity": 0.852,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "산업부 장관, 체코와 두코바니 원전사업 정상추진 협력 논의",
+      "same_event": false
+    },
     "c52893d390e16828--fd348296675d2b65": {
       "embedding_similarity": 0.9044,
       "left_title": "산업부 장관, 체코와 두코바니 원전사업 정상추진 협력 논의",
@@ -273802,6 +274152,16 @@
       "right_title": "두산에너빌리티, 페르미아메리카와 SMR 협력 MOU 체결",
       "same_event": true
     },
+    "cc884e9bf6ee6d53--ddb11f5156a7a1c5": {
+      "embedding_similarity": 0.9067,
+      "left_title": "미국 NRC, 드레스덴 원전 2·3호기 80년 후속 계속운전 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 원전이 다름 (드레스덴 vs 브런즈윅)",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "미국 듀크 에너지, 브런즈윅 원전 2기 80년 장기운전 신청",
+      "same_event": false
+    },
     "ccc2aaf8c8051305--d0bd0dc16cb5c176": {
       "embedding_similarity": 0.8784,
       "left_title": "AI 전력 수요 급증에 따른 전력망 비용 분담 논란 심화",
@@ -275662,6 +276022,16 @@
       "right_title": "주한 체코대사, 두코바니 사업은 원전 2기 아닌 산업협력 플랜트 강조",
       "same_event": false
     },
+    "cf40a6b56a06efb5--fb760a18f4d64219": {
+      "embedding_similarity": 0.8779,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 2027년 4월 건설허가 신청 추진",
+      "same_event": false
+    },
     "cf40a6b56a06efb5--fd348296675d2b65": {
       "embedding_similarity": 0.8945,
       "left_title": "한국수력원자력, 체코 두코바니 원전 2027년 4월 건설허가 신청 추진",
@@ -275931,6 +276301,16 @@
       "reviewed_at": "2026-10-26T09:28:11.823148+00:00",
       "right_title": "미국 데이터센터 47곳, 비용 부담·송전망 인허가 문제로 사업 제동",
       "same_event": false
+    },
+    "cfd5f5e69a7a28bd--e9eff81524fd1dd5": {
+      "embedding_similarity": 0.9023,
+      "left_title": "원자력안전위원회, 2027년 예산 3079억 원 확정 및 비경수형 SMR 규제체계 구축",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원안위 예산 3079억 원 확정 보도",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "원자력안전위원회, 3079억원 규모 내년 예산 확정… SMR 및 탄력운전 R&D 투입",
+      "same_event": true
     },
     "cfd9dfccabd94472--f914263797a62c95": {
       "embedding_similarity": 0.8667,
@@ -278210,6 +278590,16 @@
       "reason": "품질 점검과 시공사 후보 부상은 별개 사안",
       "reviewed_at": "2026-12-04T04:03:53.089768+00:00",
       "right_title": "대우건설 이탈 체코 원전, 현대건설·삼성물산 시공사 후보 부상",
+      "same_event": false
+    },
+    "d59971dc5ad69759--fb760a18f4d64219": {
+      "embedding_similarity": 0.8549,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "체코 원전 규제기관, 한국 두코바니 원전 품질관리 현장 첫 점검",
       "same_event": false
     },
     "d59971dc5ad69759--fd348296675d2b65": {
@@ -285210,6 +285600,16 @@
       "reason": "냉각탑 설명회와 시공사 후보 다름",
       "reviewed_at": "2026-11-30T21:54:47.401745+00:00",
       "right_title": "대우건설 이탈 체코 원전, 현대건설·삼성물산 시공사 후보 부상",
+      "same_event": false
+    },
+    "f46b26a312497faa--fb760a18f4d64219": {
+      "embedding_similarity": 0.8896,
+      "left_title": "한수원, 체코 두코바니 원전 건설 계약 협상 결렬",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안을 다룸",
+      "reviewed_at": "2026-12-04T11:40:14.327274+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 냉각탑 유럽 잠재공급사 대상 현장설명회 개최",
       "same_event": false
     },
     "f46b26a312497faa--fd348296675d2b65": {
