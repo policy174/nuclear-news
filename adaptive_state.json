@@ -36,6 +36,14 @@
       "type": "plant",
       "until": "2026-10-31T09:02:13.699700+00:00"
     },
+    "ccus": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-04T19:39:03.797298+00:00",
+      "term": "CCUS",
+      "type": "company",
+      "until": "2026-12-18T19:39:03.797298+00:00"
+    },
     "cez": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -484,6 +492,14 @@
       "type": "plant",
       "until": "2026-11-21T04:24:04.549485+00:00"
     },
+    "라자스탄": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-04T19:39:03.797298+00:00",
+      "term": "라자스탄",
+      "type": "plant",
+      "until": "2026-12-18T19:39:03.797298+00:00"
+    },
     "로빈슨": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -691,6 +707,14 @@
       "term": "선급협회",
       "type": "org",
       "until": "2026-10-29T04:24:34.286265+00:00"
+    },
+    "선출전국": {
+      "new_articles": 1,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-04T19:39:01.356068+00:00",
+      "term": "선출 전국",
+      "type": "plant",
+      "until": "2026-12-18T19:39:01.356068+00:00"
     },
     "세일럼": {
       "new_articles": 0,
@@ -1342,58 +1366,10 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-05"
   },
   "terms": {
-    "ccus": {
-      "articles": 5,
-      "created_at": "2026-12-03T16:24:15.060676+00:00",
-      "domains": [
-        "khnp.co.kr",
-        "sisaon.co.kr",
-        "nocutnews.co.kr",
-        "khan.co.kr",
-        "cnbizm.com"
-      ],
-      "evidence": [
-        {
-          "domain": "khnp.co.kr",
-          "hash": "f5e6269c47efdf35",
-          "importance": "nice_to_know",
-          "title": "한수원-현대제철, CCUS 및 저탄소 에너지 사업모델 개발 협력"
-        },
-        {
-          "domain": "sisaon.co.kr",
-          "hash": "9fae70aa79b4b83b",
-          "importance": "nice_to_know",
-          "title": "한국수력원자력, 현대제철과 CCUS 및 저탄소 에너지 사업 협력 MOU 체결"
-        },
-        {
-          "domain": "nocutnews.co.kr",
-          "hash": "022c1455600bde1b",
-          "importance": "nice_to_know",
-          "title": "현대제철·한국수력원자력, CCUS 및 청정수소 기술협력 업무협약 체결"
-        }
-      ],
-      "expires_at": "2026-12-06T16:24:15.060676+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-03T23:59:52.725974+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-03T23:59:50.396886+00:00",
-      "queries_run": 2,
-      "query": "CCUS 원자력",
-      "score": 7.22,
-      "status": "tracking",
-      "term": "CCUS",
-      "ttl_hours": 72,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "rapp8": {
       "articles": 1,
       "created_at": "2026-12-04T16:39:11.884669+00:00",
@@ -1426,45 +1402,6 @@
       "yields": 0,
       "zero_streak": 1
     },
-    "라자스탄": {
-      "articles": 2,
-      "created_at": "2026-12-02T22:08:46.579316+00:00",
-      "domains": [
-        "world-nuclear-news.org",
-        "indiatimes.com"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "375669858c2a8c20",
-          "importance": "nice_to_know",
-          "title": "인도 라자스탄 원전 8호기 최초 임계 달성"
-        },
-        {
-          "domain": "indiatimes.com",
-          "hash": "ca9885b37977a654",
-          "importance": "must_read",
-          "title": "인도 라자스탄 원전 8호기, 최초 임계 달성 성공"
-        }
-      ],
-      "expires_at": "2026-12-04T22:08:46.579316+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-03T22:23:58.032037+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-03T22:23:55.920186+00:00",
-      "queries_run": 2,
-      "query": "라자스탄 원전",
-      "score": 5.3,
-      "status": "tracking",
-      "term": "라자스탄",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "미래와도전": {
       "articles": 3,
       "created_at": "2026-12-03T16:24:15.060676+00:00",
@@ -1495,12 +1432,12 @@
       ],
       "expires_at": "2026-12-06T16:24:15.060676+00:00",
       "importance": "must_read",
-      "last_result_count": 2,
-      "last_run": "2026-12-03T23:59:52.725974+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-04T19:39:03.797224+00:00",
       "new_articles": 2,
       "origin": "auto",
-      "planned_at": "2026-12-03T23:59:50.396886+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-04T19:39:01.356068+00:00",
+      "queries_run": 3,
       "query": "미래와도전 원자력",
       "score": 9.1,
       "status": "extended",
@@ -1511,7 +1448,7 @@
         "2026-12-04"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "브런즈윅": {
       "articles": 4,
@@ -1558,54 +1495,6 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
-    },
-    "선출전국": {
-      "articles": 3,
-      "created_at": "2026-12-02T19:09:10.302819+00:00",
-      "domains": [
-        "ajunews.com",
-        "domin.co.kr",
-        "sjbnews.com"
-      ],
-      "evidence": [
-        {
-          "domain": "ajunews.com",
-          "hash": "8225048aed1cade7",
-          "importance": "nice_to_know",
-          "title": "전국원전동맹, 권익현 부안군수 이임 및 제5대 해운대구 회장 선출"
-        },
-        {
-          "domain": "domin.co.kr",
-          "hash": "fd2a4dd33b24ac6a",
-          "importance": "nice_to_know",
-          "title": "전국원전인근지역동맹, 2026년 정례회 개최 및 제5대 회장 선출"
-        },
-        {
-          "domain": "sjbnews.com",
-          "hash": "cfc092f271d4ae8c",
-          "importance": "nice_to_know",
-          "title": "전국원전동맹, 2026년 정례회 개최 및 제5대 임원진 선출"
-        }
-      ],
-      "expires_at": "2026-12-04T19:09:10.302819+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-03T22:23:58.032037+00:00",
-      "new_articles": 1,
-      "origin": "auto",
-      "planned_at": "2026-12-03T22:23:55.920186+00:00",
-      "queries_run": 2,
-      "query": "선출 전국 원전",
-      "score": 4.6,
-      "status": "extended",
-      "term": "선출 전국",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-03"
-      ],
-      "yields": 1,
       "zero_streak": 1
     },
     "요르단원자력위원회": {
