@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 6,
-    "date": "2026-12-04"
+    "count": 3,
+    "date": "2026-12-05"
   },
   "retired": {
     "apr1000": {
@@ -100,6 +100,14 @@
       "type": "company",
       "until": "2026-12-04T10:51:14.801266+00:00"
     },
+    "jrtr": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-04T16:39:11.884669+00:00",
+      "term": "JRTR",
+      "type": "company",
+      "until": "2026-12-18T16:39:11.884669+00:00"
+    },
     "kepic": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -123,6 +131,14 @@
       "term": "NRC가 팔리세이즈",
       "type": "plant",
       "until": "2026-10-31T17:43:57.848287+00:00"
+    },
+    "ntd": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-04T16:39:11.884669+00:00",
+      "term": "NTD",
+      "type": "company",
+      "until": "2026-12-18T16:39:11.884669+00:00"
     },
     "osart": {
       "new_articles": 3,
@@ -652,14 +668,6 @@
       "type": "plant",
       "until": "2026-10-23T09:02:04.091647+00:00"
     },
-    "산업통상부는한미": {
-      "new_articles": 5,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-05T15:39:56.401700+00:00",
-      "term": "산업통상부는 한미",
-      "type": "plant",
-      "until": "2026-10-19T15:39:56.401700+00:00"
-    },
     "상업운전을시작한": {
       "new_articles": 18,
       "reason": "기간 만료",
@@ -763,6 +771,14 @@
       "term": "심사 중단된",
       "type": "plant",
       "until": "2026-10-31T01:54:33.406937+00:00"
+    },
+    "싼아오": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-04T16:39:11.884669+00:00",
+      "term": "싼아오",
+      "type": "plant",
+      "until": "2026-12-18T16:39:11.884669+00:00"
     },
     "양수건설처": {
       "new_articles": 0,
@@ -915,14 +931,6 @@
       "term": "이노비즈협회",
       "type": "org",
       "until": "2026-11-17T04:59:32.432570+00:00"
-    },
-    "이행조치로": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-05T15:39:56.401700+00:00",
-      "term": "이행 조치로",
-      "type": "plant",
-      "until": "2026-10-19T15:39:56.401700+00:00"
     },
     "잃은": {
       "new_articles": 1,
@@ -1132,14 +1140,6 @@
       "type": "plant",
       "until": "2026-11-10T16:39:50.276067+00:00"
     },
-    "캘버트클리프스": {
-      "new_articles": 1,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-05T16:18:17.889961+00:00",
-      "term": "캘버트 클리프스",
-      "type": "plant",
-      "until": "2026-10-19T16:18:17.889961+00:00"
-    },
     "컨스텔레이션": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1342,8 +1342,8 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-04"
+    "count": 3,
+    "date": "2026-12-05"
   },
   "terms": {
     "ccus": {
@@ -1394,64 +1394,32 @@
       "yields": 0,
       "zero_streak": 2
     },
-    "jrtr": {
+    "rapp8": {
       "articles": 1,
-      "created_at": "2026-12-03T16:24:15.060676+00:00",
+      "created_at": "2026-12-04T16:39:11.884669+00:00",
       "domains": [
-        "kaeri.re.kr"
+        "neimagazine.com"
       ],
       "evidence": [
         {
-          "domain": "kaeri.re.kr",
-          "hash": "171e6bbc9c9e15db",
+          "domain": "neimagazine.com",
+          "hash": "67098c0f3a4adbd9",
           "importance": "must_read",
-          "title": "한국원자력연구원-미래와도전 컨소시엄, 요르단 연구용원자로 NTD 시설 구축 계약 체결"
+          "title": "인도 라자스탄 원전 8호기, 최초 임계 도달 달성"
         }
       ],
-      "expires_at": "2026-12-04T16:24:15.060676+00:00",
+      "expires_at": "2026-12-05T16:39:11.884669+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-03T19:24:03.822543+00:00",
+      "last_run": "2026-12-04T16:39:14.399016+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-03T19:24:01.467047+00:00",
+      "planned_at": "2026-12-04T16:39:11.884669+00:00",
       "queries_run": 1,
-      "query": "JRTR 원자력",
+      "query": "RAPP 8 원자력",
       "score": 3.6,
       "status": "tracking",
-      "term": "JRTR",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
-    },
-    "ntd": {
-      "articles": 1,
-      "created_at": "2026-12-03T16:24:15.060676+00:00",
-      "domains": [
-        "kaeri.re.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "kaeri.re.kr",
-          "hash": "171e6bbc9c9e15db",
-          "importance": "must_read",
-          "title": "한국원자력연구원-미래와도전 컨소시엄, 요르단 연구용원자로 NTD 시설 구축 계약 체결"
-        }
-      ],
-      "expires_at": "2026-12-04T16:24:15.060676+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-03T19:24:03.822543+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-03T19:24:01.467047+00:00",
-      "queries_run": 1,
-      "query": "NTD 원자력",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "NTD",
+      "term": "RAPP 8",
       "ttl_hours": 24,
       "type": "company",
       "yield_days": [],
@@ -1545,6 +1513,53 @@
       "yields": 1,
       "zero_streak": 0
     },
+    "브런즈윅": {
+      "articles": 4,
+      "created_at": "2026-12-04T16:39:11.884669+00:00",
+      "domains": [
+        "ainews1.co.kr",
+        "nucnet.org",
+        "prnewswire.com",
+        "newdaily.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "ainews1.co.kr",
+          "hash": "0b4396928d7485e8",
+          "importance": "nice_to_know",
+          "title": "미국 듀크에너지, 브런즈윅 원전 1·2호기 20년 추가 계속운전 신청"
+        },
+        {
+          "domain": "nucnet.org",
+          "hash": "cc884e9bf6ee6d53",
+          "importance": "nice_to_know",
+          "title": "미국 듀크 에너지, 브런즈윅 원전 2기 80년 장기운전 신청"
+        },
+        {
+          "domain": "prnewswire.com",
+          "hash": "942958c835ff5556",
+          "importance": "nice_to_know",
+          "title": "듀크 에너지, 노스캐롤라이나 브런즈윅 원전 계속운전 신청서 제출"
+        }
+      ],
+      "expires_at": "2026-12-07T16:39:11.884669+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-04T16:39:14.399016+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-04T16:39:11.884669+00:00",
+      "queries_run": 1,
+      "query": "브런즈윅 원전",
+      "score": 6.3,
+      "status": "tracking",
+      "term": "브런즈윅",
+      "ttl_hours": 72,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
     "선출전국": {
       "articles": 3,
       "created_at": "2026-12-02T19:09:10.302819+00:00",
@@ -1593,38 +1608,6 @@
       "yields": 1,
       "zero_streak": 1
     },
-    "싼아오": {
-      "articles": 1,
-      "created_at": "2026-12-03T16:24:15.060676+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "8e42b238724bb92e",
-          "importance": "must_read",
-          "title": "중국 싼아오 원전 2호기, 최초 임계 달성"
-        }
-      ],
-      "expires_at": "2026-12-04T16:24:15.060676+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-03T19:24:03.822543+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-03T19:24:01.467047+00:00",
-      "queries_run": 1,
-      "query": "싼아오 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "싼아오",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
-    },
     "요르단원자력위원회": {
       "articles": 2,
       "created_at": "2026-12-03T16:24:15.060676+00:00",
@@ -1663,6 +1646,38 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 2
+    },
+    "저장성싼아오": {
+      "articles": 1,
+      "created_at": "2026-12-04T16:39:11.884669+00:00",
+      "domains": [
+        "world-nuclear-news.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "8e42b238724bb92e",
+          "importance": "must_read",
+          "title": "중국 싼아오 원전 2호기, 최초 임계 달성"
+        }
+      ],
+      "expires_at": "2026-12-05T16:39:11.884669+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-04T16:39:14.399016+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-04T16:39:11.884669+00:00",
+      "queries_run": 1,
+      "query": "저장성 싼아오 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "저장성 싼아오",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     }
   },
   "version": 1
