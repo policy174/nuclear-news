@@ -72,10 +72,10 @@
       "same_event": true
     },
     "issue-01ab12c74b3350e2--2dc69057a8": {
-      "issue_title": "두산에너빌리티, 미국 엑스에너지 Xe-100 원자로용 증기발생기 튜브 첫 발주 확보",
+      "issue_title": "두산에너빌리티, 미국 엑스에너지 차세대 원전 핵심 부품 제작 착수",
       "keei_item": "미국 NuScale·두산에너빌리티, SMR 상부 원자로 모듈 제작계약 체결",
       "prompt_version": 1,
-      "reason": "주체는 같으나 대상 원자로 프로젝트가 다름",
+      "reason": "대상 프로젝트와 계약 내용이 다름",
       "same_event": false
     },
     "issue-02a4ae90b447d0fb--249f1333d0": {
@@ -3305,6 +3305,20 @@
       "reason": "주체·대상·단계가 다름",
       "same_event": false
     },
+    "issue-5d9206b36ec486b5--2be3925a06": {
+      "issue_title": "캐나다, 2050년 청정에너지 초강대국 목표 '탄소중립 행동 의제' 발표",
+      "keei_item": "캐나다 Saskatchewan 주, 2050년까지 최소 2,600MW 원전 확보 추진",
+      "prompt_version": 1,
+      "reason": "캐나다 연방 정부와 주 정부의 별개 계획",
+      "same_event": false
+    },
+    "issue-5d9206b36ec486b5--de0fd4314f": {
+      "issue_title": "캐나다, 2050년 청정에너지 초강대국 목표 '탄소중립 행동 의제' 발표",
+      "keei_item": "중국, 탄소배출 저감 행동계획 발표…2030년 원전 설비용량 110GW 목표 제시",
+      "prompt_version": 1,
+      "reason": "캐나다와 중국으로 국가가 다름",
+      "same_event": false
+    },
     "issue-5da600fef839df85--2f256ca9b0": {
       "issue_title": "산업부, 2028년 미국 내 대형 원전 8기 건설 추진 및 기술 사용료 상한 설정",
       "keei_item": "한미, 미국 내 대형원전 8기 건설 추진 프레임워크 합의",
@@ -4613,6 +4627,20 @@
       "prompt_version": 1,
       "reason": "폴란드 원전 프로그램 채택 및 개정",
       "same_event": true
+    },
+    "issue-83d87875700082b2--0b3993f90d": {
+      "issue_title": "캐나다 온타리오주, 영국 및 폴란드 SMR 협력 계약 체결",
+      "keei_item": "폴란드 SGE, 영국 내 BWRX-300 14기 건설 위한 신청서 제출",
+      "prompt_version": 1,
+      "reason": "캐나다-영국·폴란드 SMR 협력과 폴란드 SGE의 신청은 별개",
+      "same_event": false
+    },
+    "issue-83d87875700082b2--865a21630f": {
+      "issue_title": "캐나다 온타리오주, 영국 및 폴란드 SMR 협력 계약 체결",
+      "keei_item": "폴란드 정부·국영기업, 제2 대형 원전 건설 준비 위한 협약 체결",
+      "prompt_version": 1,
+      "reason": "온타리오주 협력과 폴란드 제2 대형원전 협약은 별개",
+      "same_event": false
     },
     "issue-83e930795b6984c2--77d959ece5": {
       "issue_title": "원안위, 국내 1호 SMR 표준설계인가 심사 착수",
@@ -7030,10 +7058,10 @@
       "same_event": false
     },
     "issue-cf2202c2b99d22f7--23abb7f7ab": {
-      "issue_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
+      "issue_title": "미국, 전력망·데이터센터 인허가 간소화하는 BAAJA법 발효",
       "keei_item": "폴란드 대통령, 원전 인허가 간소화 법 개정안 서명",
       "prompt_version": 1,
-      "reason": "국가와 법안 내용이 다름",
+      "reason": "미국과 폴란드로 국가가 다름",
       "same_event": false
     },
     "issue-cf2202c2b99d22f7--5ea831d148": {
@@ -8203,6 +8231,13 @@
       "keei_item": "미국 Urenco USA, New Mexico 우라늄 농축시설 증설사업 기공식 개최",
       "prompt_version": 1,
       "reason": "주체(유렌코·블리카야 vs 미국 Urenco USA) 및 내용(공급 계약 vs 시설 증설)이 다름",
+      "same_event": false
+    },
+    "issue-f435ce679335e983--0e615713ea": {
+      "issue_title": "유럽연합 집행위원회, 최초의 핵융합 에너지 전략 및 상용화 로드맵 발표",
+      "keei_item": "미 에너지부, 핵융합 기술 로드맵 최종본 발표",
+      "prompt_version": 1,
+      "reason": "EU 집행위와 미 에너지부로 주체가 다름",
       "same_event": false
     },
     "issue-f4d609dbcfc5655e--249f1333d0": {
