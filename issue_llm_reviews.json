@@ -14672,6 +14672,26 @@
       "right_title": "미국 하원, 전력 인프라법 통과…송배전망 인허가 간소화",
       "same_event": true
     },
+    "06d7dba1224df111--1507dfe0ab46e83a": {
+      "embedding_similarity": 0.8765,
+      "left_title": "美 인프라 건설 인허가 단축 법안 통과…한국 기업 수혜 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 법안 통과 보도",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국 연방의회, 인프라 인허가 단축 법안(BAAJA) 통과 및 트럼프 대통령 서명",
+      "same_event": true
+    },
+    "06d7dba1224df111--28a2e029eb0eb285": {
+      "embedding_similarity": 0.8979,
+      "left_title": "美 인프라 건설 인허가 단축 법안 통과…한국 기업 수혜 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 법안 통과 보도",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 에너지 인프라 인허가 간소화하는 BAAJA 법안 최종 승인",
+      "same_event": true
+    },
     "06d7dba1224df111--375f0acbdabf98e1": {
       "embedding_similarity": 0.9109,
       "left_title": "美 인프라 건설 인허가 단축 법안 통과…한국 기업 수혜 기대",
@@ -15219,6 +15239,16 @@
       "prompt_version": 1,
       "reason": "지자체 및 예산안이 다름",
       "reviewed_at": "2026-11-22T05:10:08.784167+00:00",
+      "right_title": "경주시, 2027년 예산 2조2200억원 편성…SMR·원전산업에 97억원 배정",
+      "same_event": false
+    },
+    "06f6d89299878470--5c7b0142bbf7bc01": {
+      "embedding_similarity": 0.863,
+      "left_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원안위와 경주시의 별개 예산안",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
       "right_title": "경주시, 2027년 예산 2조2200억원 편성…SMR·원전산업에 97억원 배정",
       "same_event": false
     },
@@ -36592,6 +36622,16 @@
       "right_title": "한국 정부, 핵추진잠수함 사업 추진 속도…한미 원자력협정 협상 지연",
       "same_event": true
     },
+    "114302977942356c--8c8031935e6a456b": {
+      "embedding_similarity": 0.8609,
+      "left_title": "한미, 핵잠·핵연료주기 협상 1년째 답보…대미투자 등 갈등 영향",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한미 핵잠·원자력 협상 사안",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "강경화 주미대사, 한미 원자력 및 핵잠수함 후속 논의 재개 전망",
+      "same_event": true
+    },
     "114302977942356c--90a3fb6869a6c171": {
       "embedding_similarity": 0.9018,
       "left_title": "한미, 핵잠·핵연료주기 협상 1년째 답보…대미투자 등 갈등 영향",
@@ -44832,6 +44872,36 @@
       "right_title": "고준위방폐물 관리시설 부적합지역 배제기준 확정…부지선정 본격화",
       "same_event": false
     },
+    "1507dfe0ab46e83a--375f0acbdabf98e1": {
+      "embedding_similarity": 0.9032,
+      "left_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 법안의 통과 및 서명",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국 연방의회, 인프라 인허가 단축 법안(BAAJA) 통과 및 트럼프 대통령 서명",
+      "same_event": true
+    },
+    "1507dfe0ab46e83a--9bcef25714ee203e": {
+      "embedding_similarity": 0.8612,
+      "left_title": "美 에너지 인허가 개편안 통과, 태양광·ESS 프로젝트 확대 및 기자재 수요 증가 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 인허가 개편 법안 통과 보도",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국 연방의회, 인프라 인허가 단축 법안(BAAJA) 통과 및 트럼프 대통령 서명",
+      "same_event": true
+    },
+    "1507dfe0ab46e83a--bf3f02bb888c786a": {
+      "embedding_similarity": 0.8986,
+      "left_title": "미국, 전력망·데이터센터 인허가 간소화하는 BAAJA법 발효",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 법안의 통과 및 발효",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국 연방의회, 인프라 인허가 단축 법안(BAAJA) 통과 및 트럼프 대통령 서명",
+      "same_event": true
+    },
     "150fc96cb29ea3e7--756c2e6e80bbd36e": {
       "embedding_similarity": 0.8422,
       "left_title": "고리 3·4호기 올해, 한빛 1·2호기 내년 계속운전 심사 상정 예정",
@@ -48080,6 +48150,16 @@
       "reason": "건설 승인과 부품 발주는 별개 사건",
       "reviewed_at": "2026-11-21T21:54:38.159432+00:00",
       "right_title": "두산에너빌리티, 美 엑스에너지 SMR 핵심 소재 발주 받아",
+      "same_event": false
+    },
+    "16bbdb58d69d03b2--49f294e694aba447": {
+      "embedding_similarity": 0.8603,
+      "left_title": "미 NRC, 다우케미칼 텍사스 화학단지 Xe-100 SMR 건설 허가 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "NRC 건설허가와 두산 부품제작 차이",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "두산에너빌리티, 미국 엑스에너지 차세대 원전 핵심 부품 제작 착수",
       "same_event": false
     },
     "16bbdb58d69d03b2--5b8f0f306362165c": {
@@ -83132,6 +83212,56 @@
       "right_title": "한수원, 체코 신규 원전사업 컨소시엄 구성 난항…수익성 확보 과제",
       "same_event": false
     },
+    "28a2e029eb0eb285--375f0acbdabf98e1": {
+      "embedding_similarity": 0.8695,
+      "left_title": "미국 의회, 연방 에너지 인프라 인허가 개혁법안 통과…트럼프 대통령 서명 대기",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 법안 서명 대기 및 승인",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 에너지 인프라 인허가 간소화하는 BAAJA 법안 최종 승인",
+      "same_event": true
+    },
+    "28a2e029eb0eb285--4601273053d2e580": {
+      "embedding_similarity": 0.8634,
+      "left_title": "미국 FERC, 데이터센터 전력망 업그레이드 비용 분담 규제 개혁 지시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "FERC 지시와 BAAJA 승인은 별개",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 에너지 인프라 인허가 간소화하는 BAAJA 법안 최종 승인",
+      "same_event": false
+    },
+    "28a2e029eb0eb285--9bcef25714ee203e": {
+      "embedding_similarity": 0.8749,
+      "left_title": "美 에너지 인허가 개편안 통과, 태양광·ESS 프로젝트 확대 및 기자재 수요 증가 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 인허가 개편안 승인",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 에너지 인프라 인허가 간소화하는 BAAJA 법안 최종 승인",
+      "same_event": true
+    },
+    "28a2e029eb0eb285--b47c1f1256ee4333": {
+      "embedding_similarity": 0.8818,
+      "left_title": "미국, 발전소·송전망 인허가 단축 및 데이터센터 전력 비용 부담 법안 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 법안의 추진 및 승인",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 에너지 인프라 인허가 간소화하는 BAAJA 법안 최종 승인",
+      "same_event": true
+    },
+    "28a2e029eb0eb285--bf3f02bb888c786a": {
+      "embedding_similarity": 0.9012,
+      "left_title": "미국, 전력망·데이터센터 인허가 간소화하는 BAAJA법 발효",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 법안의 승인 및 발효",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 에너지 인프라 인허가 간소화하는 BAAJA 법안 최종 승인",
+      "same_event": true
+    },
     "28ac0f04c86fd094--9153dd7eaf6c0ed5": {
       "embedding_similarity": 0.8659,
       "left_title": "미국 주정부, 데이터센터 전력 수요 증가에 따른 계통 비용 분담 규제 강화",
@@ -91522,6 +91652,16 @@
       "right_title": "여수시, AI 데이터센터 유치 지원 조례 제정",
       "same_event": false
     },
+    "2dbbc57aa8e00e0c--bf3f02bb888c786a": {
+      "embedding_similarity": 0.8602,
+      "left_title": "정부, 내년 3월 AI 데이터센터 특별법 시행 맞춰 전력계통영향평가 면제",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한국 정책과 미국 법안 차이",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 전력망·데이터센터 인허가 간소화하는 BAAJA법 발효",
+      "same_event": false
+    },
     "2dbbc57aa8e00e0c--c6631f6fa8860ed4": {
       "embedding_similarity": 0.8872,
       "left_title": "정부, 내년 3월 AI 데이터센터 특별법 시행 맞춰 전력계통영향평가 면제",
@@ -94392,6 +94532,16 @@
       "right_title": "LG전자 등, 체코 두코바니 원전 공급사 심사 참여",
       "same_event": false
     },
+    "2ebe0353a614cefe--bf3f02bb888c786a": {
+      "embedding_similarity": 0.8672,
+      "left_title": "미국, 전력망·데이터센터 인허가 간소화하는 BAAJA법 발효",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 BAAJA 법안의 서명 및 발효",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 20MW 이상 신규 데이터센터에 발전·송전망 비용 부과 법안 최종 서명",
+      "same_event": true
+    },
     "2ec21b910f25dc89--e08619177e7c3326": {
       "embedding_similarity": 0.8425,
       "left_title": "한울원전 4호기, 49일 만에 발전 재개…안전성 강화 조치 완료",
@@ -96230,6 +96380,16 @@
       "reason": "주체 및 수주 건이 다름",
       "reviewed_at": "2026-11-19T16:14:14.849859+00:00",
       "right_title": "美 데이터센터 가스터빈 12기 따낸 두산에너빌리티, '고효율 연료 예열...",
+      "same_event": false
+    },
+    "302dc14670936d74--7c978bfc187df2dd": {
+      "embedding_similarity": 0.8626,
+      "left_title": "LS일렉트릭, 미국 블룸에너지와 5억 달러 규모 전력기기 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 계약 및 특허",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "두산에너빌리티, 美 가스터빈 연료 예열 기술 특허 확보…북미 데이터센터 시장 공략",
       "same_event": false
     },
     "302efc1d05fea600--b896c9c4fcc9790a": {
@@ -126352,6 +126512,16 @@
       "right_title": "독일 비블리스 폐쇄 원전 부지, 핵융합 발전소로 재탄생 추진",
       "same_event": false
     },
+    "4181262bf12709af--f6e74a4f86b089b7": {
+      "embedding_similarity": 0.8666,
+      "left_title": "과학기술정보통신부, 50MW 이하 지방 AI 데이터센터 전력계통영향평가 면제 시행령 입법예고",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 입법예고와 기업 사업차질로 별개",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "마이크로소프트, 부산 데이터센터 전력계통영향평가 미통과 시 차질 우려",
+      "same_event": false
+    },
     "418311187c457349--970e64f526cb5ffd": {
       "embedding_similarity": 0.8927,
       "left_title": "가온전선, 미국 현지 가공선 생산 추진으로 송전망 시장 공략",
@@ -132502,6 +132672,16 @@
       "right_title": "미국 FERC, 데이터센터 전력망 업그레이드 비용 분담 규제 개혁 지시",
       "same_event": false
     },
+    "4601273053d2e580--bf3f02bb888c786a": {
+      "embedding_similarity": 0.8614,
+      "left_title": "미국 FERC, 데이터센터 전력망 업그레이드 비용 분담 규제 개혁 지시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 제반 규정 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 전력망·데이터센터 인허가 간소화하는 BAAJA법 발효",
+      "same_event": false
+    },
     "4601273053d2e580--e438a4fbf3544881": {
       "embedding_similarity": 0.8537,
       "left_title": "미국, 데이터센터 전력망 비용 부담 및 송전망 인허가 간소화 입법 논의 확대",
@@ -136822,6 +137002,16 @@
       "right_title": "두산에너빌리티, 미국 엑스에너지 차세대 원전 핵심 부품 제작 착수",
       "same_event": false
     },
+    "49f294e694aba447--58b88786bf82968b": {
+      "embedding_similarity": 0.8628,
+      "left_title": "두산에너빌리티, 미국 엑스에너지 차세대 원전 핵심 부품 제작 착수",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "부품 제작 착수와 금융지원은 별개",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "한국수출입은행, 두산에너빌리티 SMR 전용공장 신설에 7000억 금융지원",
+      "same_event": false
+    },
     "49f294e694aba447--62eac35b9ddf247c": {
       "embedding_similarity": 0.8652,
       "left_title": "두산에너빌리티, 미국 엑스에너지 차세대 원전 핵심 부품 제작 착수",
@@ -136850,6 +137040,16 @@
       "reason": "두산과 DL의 엑스에너지 관련 별개 계약",
       "reviewed_at": "2026-12-05T04:21:25.594093+00:00",
       "right_title": "DL그룹, 미국 엑스에너지와 4세대 SMR 표준화 설계 계약 체결",
+      "same_event": false
+    },
+    "49f294e694aba447--c6accd0a113329d6": {
+      "embedding_similarity": 0.8602,
+      "left_title": "미국 NRC, Dow-X-energy 텍사스 첨단 원전 건설 허가 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "NRC 건설허가와 두산 부품제작 차이",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "두산에너빌리티, 미국 엑스에너지 차세대 원전 핵심 부품 제작 착수",
       "same_event": false
     },
     "49f294e694aba447--c9724af49891a7ef": {
@@ -141152,6 +141352,16 @@
       "right_title": "미국 하원, AI 데이터센터·채굴장에 전력망 구축 비용 부담 법안 통과",
       "same_event": false
     },
+    "4da7826efae9c9d0--bf3f02bb888c786a": {
+      "embedding_similarity": 0.8617,
+      "left_title": "미국 하원, AI 데이터센터·채굴장에 전력망 구축 비용 부담 법안 통과",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 법안 내용",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 전력망·데이터센터 인허가 간소화하는 BAAJA법 발효",
+      "same_event": false
+    },
     "4da7826efae9c9d0--cf767f1af89e2a08": {
       "embedding_similarity": 0.8923,
       "left_title": "미국 상원, AI 데이터센터 전력망 비용 부담·인허가 개편안 다음 주 표결",
@@ -143781,6 +143991,16 @@
       "reviewed_at": "2026-11-20T23:56:33.606499+00:00",
       "right_title": "기후에너지환경부, 원전 차액계약 2027년 1월 1일 시행 확정",
       "same_event": true
+    },
+    "503310af843bce65--b4c2c47895018d7c": {
+      "embedding_similarity": 0.8606,
+      "left_title": "기후에너지환경부, 원전 차액계약 2027년 1월 1일 시행 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전 제도 시행과 부처 예산 차이",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "국회 본회의 의결 2027년도 기후에너지환경부 예산 25조 1,986억 원 확정",
+      "same_event": false
     },
     "503310af843bce65--b72aa8719628c268": {
       "embedding_similarity": 0.8956,
@@ -151330,6 +151550,16 @@
       "reason": "12차 전기본 수립 관련 보도",
       "reviewed_at": "2026-08-23T01:11:34.388801+00:00",
       "right_title": "삼성전자 대규모 투자로 변화하는 국가 전력 대계",
+      "same_event": true
+    },
+    "548ebc1dd6a1fb06--bf3f02bb888c786a": {
+      "embedding_similarity": 0.8597,
+      "left_title": "미국, 전력망·데이터센터 인허가 간소화하는 BAAJA법 발효",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 인허가 법안(BAAJA) 서명·발효",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "트럼프 미국 대통령, 목요일 에너지 인허가 법안 서명 예정",
       "same_event": true
     },
     "54926bf5f41a0ad5--5949227f174d59e7": {
@@ -163352,6 +163582,16 @@
       "right_title": "12차 전기본, AI 데이터센터 전력수요 20GW 전망 잠정안 공개",
       "same_event": false
     },
+    "5c270c48a4707a52--82fa72437b595fcf": {
+      "embedding_similarity": 0.8598,
+      "left_title": "주베트남 한국대사, 베트남 현지 매체 인터뷰서 원전 등 장기 에너지 사업 결정 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 수행 활동 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "산업부 장관, 베트남 중앙정책전략위원장과 만나 첨단산업 및 원전 협력 논의",
+      "same_event": false
+    },
     "5c2b038f3e954d25--7705150454a9540b": {
       "embedding_similarity": 0.9022,
       "left_title": "한수원, 신한울 3·4호기 현장에서 강판콘크리트(SC) 구조 실증 완료",
@@ -163982,6 +164222,26 @@
       "right_title": "경북 동해안 지자체, SMR 제작지원센터 설립 등 원전산업 강화 투자",
       "same_event": false
     },
+    "5c7b0142bbf7bc01--9001ebbce1a997f9": {
+      "embedding_similarity": 0.8627,
+      "left_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원안위와 경주시의 별개 예산안",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "경주시, 2027년 예산 2조2200억 원 편성…i-SMR 유치 및 원자력 생태계 구축 주력",
+      "same_event": false
+    },
+    "5c7b0142bbf7bc01--9ad7eb2efdca8e65": {
+      "embedding_similarity": 0.861,
+      "left_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원안위 예산과 정부 R&D 예산 차이",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "내년 정부 R&D 예산 39조 4천억 확정…SMR 등 미래 에너지 기술 집중 투자",
+      "same_event": false
+    },
     "5c7b0142bbf7bc01--a03458374be93959": {
       "embedding_similarity": 0.8806,
       "left_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
@@ -164000,6 +164260,16 @@
       "reason": "예산 확정과 제도 시행의 다른 안건",
       "reviewed_at": "2026-12-05T00:48:44.931959+00:00",
       "right_title": "SMR 등 차세대 원자로 사전검토제 본격 시행…인허가 절차 간소화 기대",
+      "same_event": false
+    },
+    "5c7b0142bbf7bc01--ac3928b72e6c143c": {
+      "embedding_similarity": 0.8614,
+      "left_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 예산안 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "경주시, 2027년 예산안 2조 2,200억 편성…i-SMR 유치 등 미래산업 집중",
       "same_event": false
     },
     "5c7b0142bbf7bc01--bf6bf88b2be50fea": {
@@ -164040,6 +164310,16 @@
       "reason": "서로 다른 기관의 연도별 예산안 사안",
       "reviewed_at": "2026-12-05T04:21:25.594093+00:00",
       "right_title": "기후에너지환경부, 2026년 원전 R&D에 4711억원 배정…탈원전 우려 불식",
+      "same_event": false
+    },
+    "5c7b0142bbf7bc01--d6d3d031628274c7": {
+      "embedding_similarity": 0.8601,
+      "left_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 예산안 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "경주시, 내년 예산 2조2200억 원 편성…i-SMR 및 원자력산업 기반 구축 집중",
       "same_event": false
     },
     "5c7b0142bbf7bc01--d6d8f6be558434bb": {
@@ -164090,6 +164370,16 @@
       "reason": "서로 다른 주체의 예산 발표",
       "reviewed_at": "2026-12-05T04:21:25.594093+00:00",
       "right_title": "경남도, 2027년 국비 12조원 확보… SMR 제조부품 시험검사 지원센터 예산 증액",
+      "same_event": false
+    },
+    "5c7b0142bbf7bc01--fb9a40c5446477ed": {
+      "embedding_similarity": 0.8605,
+      "left_title": "경주시, 2조2200억원 규모 내년 예산안 편성…i-SMR 유치 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 예산안 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
       "same_event": false
     },
     "5c87f37d62e385a1--c1c8d0603e949e14": {
@@ -169042,6 +169332,16 @@
       "right_title": "이재명 대통령, 칸다 마사토 ADB 총재 접견…핵심광물·AI·원전 협력 논의",
       "same_event": false
     },
+    "6224079f8919a445--a3d75840f669aa21": {
+      "embedding_similarity": 0.8606,
+      "left_title": "원자력안전기술원, 2026년 국내 방사능분석 네트워크 워크숍 부산서 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 워크숍 행사",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "원자력안전기술원, 제23회 원전 운전경험반영 워크숍 개최",
+      "same_event": false
+    },
     "622e98d8d7c56df6--77a6705d575be156": {
       "embedding_similarity": 0.848,
       "left_title": "美 NRC, 웨스팅하우스 AP1000 설계 인증 갱신 및 개정 승인",
@@ -172291,6 +172591,16 @@
       "reviewed_at": "2026-09-26T08:55:25.115917+00:00",
       "right_title": "DL이앤씨, 하반기 플랜트 대형 수주 대기 속 SMR·데이터센터 신사업 가속",
       "same_event": false
+    },
+    "6538b68e2fade4fa--878d629a00dd5151": {
+      "embedding_similarity": 0.8771,
+      "left_title": "경남도, SMR 조세특례제한법 국회 본회의 통과 환영",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 SMR 조세특례법 개정안 통과",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "국회 본회의, SMR 포함 미래형 에너지 국가전략기술 개정안 통과",
+      "same_event": true
     },
     "6543ddbbaeb4bc81--742c43e9aa3d49dd": {
       "embedding_similarity": 0.8481,
@@ -206512,6 +206822,16 @@
       "right_title": "나노, 북미 AI 데이터센터 발전설비용 촉매필터 830만 달러 수주",
       "same_event": false
     },
+    "7c978bfc187df2dd--8f60ef458b12a591": {
+      "embedding_similarity": 0.8628,
+      "left_title": "LS일렉트릭, 미국 블룸에너지와 5억 달러 규모 전력기기 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 수주 계약",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "LS전선, 美 7000억 규모 초고압 케이블 공급…역대 최대 수출",
+      "same_event": false
+    },
     "7c978bfc187df2dd--962a5814f1a6256c": {
       "embedding_similarity": 0.9058,
       "left_title": "LS일렉트릭, 미국 블룸에너지와 5억 달러 규모 전력기기 공급 계약 체결",
@@ -206520,6 +206840,36 @@
       "reason": "개별 계약과 미국 법안 통과 보도",
       "reviewed_at": "2026-12-04T23:00:07.131256+00:00",
       "right_title": "미국, 에너지인프라개혁법 통과…데이터센터 전력망 투자 비용 부담 강화",
+      "same_event": false
+    },
+    "7c978bfc187df2dd--9ce353cfe6d5549b": {
+      "embedding_similarity": 0.8617,
+      "left_title": "삼성SDI, 미국 주피터파워에 3년간 16GWh 규모 LFP 배터리 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업 및 계약 대상 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "LS일렉트릭, 미국 블룸에너지와 5억 달러 규모 전력기기 공급 계약 체결",
+      "same_event": false
+    },
+    "7c978bfc187df2dd--9f5004141b09cb72": {
+      "embedding_similarity": 0.8633,
+      "left_title": "LS일렉트릭, 미국 블룸에너지와 5억 달러 규모 전력기기 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 공급 계약",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "HD건설기계, 美 PSI와 1,600억 원 규모 발전용 엔진 공급 계약",
+      "same_event": false
+    },
+    "7c978bfc187df2dd--a0bc20bb6f9ad3e9": {
+      "embedding_similarity": 0.8608,
+      "left_title": "LS일렉트릭, 미국 블룸에너지와 5억 달러 규모 전력기기 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업 및 공급 계약 내용 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "LS전선, 뉴욕 전력망에 7000억 규모 초고압 케이블 공급 시공 승인",
       "same_event": false
     },
     "7c978bfc187df2dd--b9d0d55f143a9dfd": {
@@ -206560,6 +206910,16 @@
       "reason": "개별 계약과 주가 상승 동향 보도",
       "reviewed_at": "2026-12-04T23:00:07.131256+00:00",
       "right_title": "AI 투자 우려에 눌렸던 전력기기주 '급반등'…LS일렉트릭 10%↑",
+      "same_event": false
+    },
+    "7c978bfc187df2dd--d0008a31c4af15ce": {
+      "embedding_similarity": 0.8621,
+      "left_title": "LS일렉트릭, 미국 블룸에너지와 5억 달러 규모 전력기기 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 공급 계약",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "가온전선 미국 법인 LSCUS, 구글과 1.3조원 규모 AI 데이터센터 전력 설비 추가 공급 협의",
       "same_event": false
     },
     "7c978bfc187df2dd--d934940399bf36d6": {
@@ -212112,6 +212472,16 @@
       "right_title": "한국, 베트남 닌투언 2 원전 수주 외교 본격화",
       "same_event": false
     },
+    "82fa72437b595fcf--b88790f907ae6322": {
+      "embedding_similarity": 0.8601,
+      "left_title": "주베트남 한국대사, 베트남 현지 매체 인터뷰서 원전 등 장기 에너지 사업 결정 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 수행 활동 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "산업통상부 장관, 베트남 고위급 면담서 원전 협력 확대 지원 요청",
+      "same_event": false
+    },
     "830b450c9bbca363--b6c9950ca8668eda": {
       "embedding_similarity": 0.8732,
       "left_title": "한미 양국, 미국 내 대형 원전 8기 건설 '한미 원전 프레임워크' 추진",
@@ -214192,6 +214562,16 @@
       "right_title": "영국, 센트리카·엑스에너지와 하틀풀 SMR 도입 추진",
       "same_event": true
     },
+    "848872228091f519--b9b4b07b4de99e85": {
+      "embedding_similarity": 0.8633,
+      "left_title": "미국 에너지부(DOE), Oklo 시험용 원자로 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국과 영국의 별개 원자로 승인",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "영국 정부, 하틀풀 960MW 고온가스기로 첫 첨단원전 파이프라인 승인",
+      "same_event": false
+    },
     "848872228091f519--c6accd0a113329d6": {
       "embedding_similarity": 0.8682,
       "left_title": "미국 NRC, Dow-X-energy 텍사스 첨단 원전 건설 허가 승인",
@@ -214200,6 +214580,16 @@
       "reason": "미국과 영국 각각의 승인 사안",
       "reviewed_at": "2026-12-05T04:21:25.594093+00:00",
       "right_title": "영국 정부, 하틀풀 960MW 고온가스기로 첫 첨단원전 파이프라인 승인",
+      "same_event": false
+    },
+    "848872228091f519--c9a2771f137f81fe": {
+      "embedding_similarity": 0.8611,
+      "left_title": "영국 정부, 하틀풀 960MW 고온가스기로 첫 첨단원전 파이프라인 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국가 및 대상 사업 다름",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국 엑스에너지, 영국 차세대 SMR 육성사업 참여",
       "same_event": false
     },
     "848872228091f519--e0d8b1cc1043b7a8": {
@@ -249001,6 +249391,16 @@
       "reviewed_at": "2026-08-23T21:29:32.250064+00:00",
       "right_title": "테라파워 첫 원전 상용화, 국내 기업 SMR 시장 진출 가속화 전망",
       "same_event": true
+    },
+    "a5a618d173d1c6a0--b01bc54ce29595eb": {
+      "embedding_similarity": 0.8596,
+      "left_title": "Natura Resources, BWXT와 MSR-1 원자로용 HALEU 연료 처리 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 공급망 계약",
+      "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국 마이크로원자로 기업 안타레스, 천연우라늄 공급망 확보",
+      "same_event": false
     },
     "a5a618d173d1c6a0--f3a5030352061307": {
       "embedding_similarity": 0.8719,
