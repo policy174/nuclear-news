@@ -1,5 +1,5 @@
 {
-"as_of": "2026.12.5.",
+"as_of": "2026.12.6.",
 "signal_note": "첫 조회를 기준으로 삼았습니다. 다음 조회부터 달라진 답변과 공식 자료 변경을 여기에 표시합니다.",
 "signals": [
 {
@@ -455,30 +455,34 @@
 }
 ],
 "news": {
-"as_of": "2026.12.5.",
+"as_of": "2026.12.6.",
 "rows": [
 {
 "name": "입지·지역 부담",
-"count": 91,
+"count": 92,
 "top": [
 {
-"t": "고리원자력본부, 지역 취약계층 동절기 난방 지원",
-"u": "http://www.ikld.kr/news/articleView.html?idxno=345490"
+"t": "미국 해상 SMR 스타트업 오션 아토믹스, 7500만달러 투자 유치",
+"u": "https://www.newsis.com/view/NISX20261205_0003897152"
 },
 {
-"t": "울진군·한울원자력본부, 농기계 임대료 50% 지원 사업 규모 확대",
-"u": "https://www.eroun.net/news/articleView.html?idxno=97682"
+"t": "울진군·한울원전, 지역 농업인 대상 농기계 임대료 반값 지원 지속",
+"u": "https://www.hidomin.com/news/articleView.html?idxno=732380"
 },
 {
-"t": "한국수력원자력 고리원자력본부, 기장군 에너지 취약계층에 온열매트 지원",
-"u": "https://www.mt.co.kr/policy/2026/12/04/2026120417135698157"
+"t": "원안위, 경주 '월성 원자력안전정보공유센터' 개소 및 방폐물 라운드테이블 개최",
+"u": "https://www.dongascience.com/news/view/81264"
 }
 ]
 },
 {
 "name": "전력수요",
-"count": 53,
+"count": 51,
 "top": [
+{
+"t": "프랑스 정부, AI 시대 전력수요 대응해 신규 원전 8기 추가 건설 추진",
+"u": "https://www.ainews1.co.kr/news/articleView.html?idxno=39467"
+},
 {
 "t": "한국무역협회, 수출 1조 달러 달성 및 시스템반도체·원전 육성 강조",
 "u": "https://www.sedaily.com/article/20122993"
@@ -486,19 +490,15 @@
 {
 "t": "닛케이 칼럼, 한국의 경제적 약진과 반도체·원전 등 주요 산업 경쟁력 조명",
 "u": "https://www.etnews.com/20261204000310"
-},
-{
-"t": "테크엠, 11차 전기본에 따른 재생에너지 확대와 전력망 과제 보도",
-"u": "https://www.techm.kr/news/articleView.html?idxno=158084"
 }
 ]
 },
 {
 "name": "안전",
-"count": 49,
+"count": 50,
 "top": [
 {
-"t": "[사이언스게시판] 원안위, 월성 원자력안전정보공유센터 개소 外",
+"t": "원안위, 경주 '월성 원자력안전정보공유센터' 개소 및 방폐물 라운드테이블 개최",
 "u": "https://www.dongascience.com/news/view/81264"
 },
 {
@@ -520,18 +520,18 @@
 "u": "https://h21.hani.co.kr/arti/society/environment/60271.html"
 },
 {
-"t": "고려대학교 신창환 교수, AI 시대 데이터센터 전력 확보와 원전 공론화 필요성 제언",
-"u": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01213606645675240"
+"t": "미국 앨라배마대학교·샤인 테크놀로지스, 사용후핵연료 우라늄 추출 공정 공동 개발 착수",
+"u": "https://www.ans.org/news/2026-12-04/article-8635/shine-joins-curie-project-to-explore-novel-fuel-reprocessing-technique"
 },
 {
-"t": "제12차 전기본 수립 위한 원전 공론화 과정 속 신규원전 건설 필요성 제기",
-"u": "https://www.fnnews.com/news/202612031835047833"
+"t": "고려대학교 신창환 교수, AI 시대 데이터센터 전력 확보와 원전 공론화 필요성 제언",
+"u": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01213606645675240"
 }
 ]
 },
 {
 "name": "대안 비교",
-"count": 22,
+"count": 20,
 "top": [
 {
 "t": "테크엠, 11차 전기본에 따른 재생에너지 확대와 전력망 과제 보도",
@@ -549,25 +549,25 @@
 },
 {
 "name": "사용후핵연료",
-"count": 16,
+"count": 18,
 "top": [
+{
+"t": "Oklo 등 기업, 오클라호마 실증서 신개념 사용후핵연료 처리 방식 공개",
+"u": "https://markets.ft.com/data/announce/detail?dockey=600-202612041600BIZWIRE_USPRX____20261204_BW477597-1"
+},
 {
 "t": "원안위, 한국원자력환경공단서 방사성폐기물 처분 라운드테이블 개최",
 "u": "https://www.yna.co.kr/view/AKR20261204132000017?input=1195m"
 },
 {
-"t": "대우건설, 상용원전·사용후핵연료 포함 원자력 전주기 역량 강화 추진",
-"u": "https://www.hankyung.com/article/202612038095O"
-},
-{
-"t": "시민사회, 원전 밀집 지역 사용후핵연료 포화 문제 제기하며 확대 정책 비판",
-"u": "http://www.breaknews.com/1256217"
+"t": "미국 앨라배마대학교·샤인 테크놀로지스, 사용후핵연료 우라늄 추출 공정 공동 개발 착수",
+"u": "https://www.ans.org/news/2026-12-04/article-8635/shine-joins-curie-project-to-explore-novel-fuel-reprocessing-technique"
 }
 ]
 },
 {
 "name": "전기요금·비용",
-"count": 3,
+"count": 2,
 "top": [
 {
 "t": "세종시, 원전 1기 설비용량 맞먹는 총 1230MW 규모 AI 데이터센터 유치 추진",
@@ -576,10 +576,6 @@
 {
 "t": "한수원, 체코 원전 26조원 사업 시공계약 협상 결렬로 경제성 논란 증폭",
 "u": "https://realty.chosun.com/site/data/html_dir/2026/11/27/2026112700701.html"
-},
-{
-"t": "독립신문, 독일 탈원전 이후 전력비용 상승 및 제조업 위축 보도",
-"u": "https://www.ainews1.co.kr/news/articleView.html?idxno=39239"
 }
 ]
 },
