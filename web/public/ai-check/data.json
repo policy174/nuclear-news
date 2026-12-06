@@ -1,5 +1,5 @@
 {
-"as_of": "2026.12.6.",
+"as_of": "2026.12.7.",
 "signal_note": "첫 조회를 기준으로 삼았습니다. 다음 조회부터 달라진 답변과 공식 자료 변경을 여기에 표시합니다.",
 "signals": [
 {
@@ -455,19 +455,37 @@
 }
 ],
 "news": {
-"as_of": "2026.12.6.",
+"as_of": "2026.12.7.",
 "rows": [
 {
 "name": "입지·지역 부담",
-"count": 92,
+"count": 79,
 "top": [
 {
-"t": "미국 해상 SMR 스타트업 오션 아토믹스, 7500만달러 투자 유치",
-"u": "https://www.newsis.com/view/NISX20261205_0003897152"
+"t": "울진군·한울원자력본부, 농기계 임대료 반값 지원 사업 지속 추진",
+"u": "https://www.dkilbo.com/news/articleView.html?idxno=563407"
 },
 {
-"t": "울진군·한울원전, 지역 농업인 대상 농기계 임대료 반값 지원 지속",
-"u": "https://www.hidomin.com/news/articleView.html?idxno=732380"
+"t": "원자력안전기술원, 원자력시설 구조부지 안전성 증진 심포지엄 개최",
+"u": "http://www.e-platform.net/news/articleView.html?idxno=107630"
+},
+{
+"t": "월성원자력안전정보공유센터 개소…주민 소통 강화",
+"u": "https://www.hidomin.com/news/articleView.html?idxno=732473"
+}
+]
+},
+{
+"name": "안전",
+"count": 51,
+"top": [
+{
+"t": "원자력안전기술원, 원자력시설 구조부지 안전성 증진 심포지엄 개최",
+"u": "http://www.e-platform.net/news/articleView.html?idxno=107630"
+},
+{
+"t": "월성원자력안전정보공유센터 개소…주민 소통 강화",
+"u": "https://www.hidomin.com/news/articleView.html?idxno=732473"
 },
 {
 "t": "원안위, 경주 '월성 원자력안전정보공유센터' 개소 및 방폐물 라운드테이블 개최",
@@ -477,44 +495,30 @@
 },
 {
 "name": "전력수요",
-"count": 51,
+"count": 42,
 "top": [
+{
+"t": "전규열의 경제포커스, 반도체 집중 성장에서 조선·방산·원전으로 확장 제언",
+"u": "https://www.polinews.co.kr/news/articleView.html?idxno=750110"
+},
+{
+"t": "러시아 부유식 원전 사례 주목 속 AI 데이터센터 해상 이전 대두",
+"u": "https://view.asiae.co.kr/article/2026120608321641527"
+},
 {
 "t": "프랑스 정부, AI 시대 전력수요 대응해 신규 원전 8기 추가 건설 추진",
 "u": "https://www.ainews1.co.kr/news/articleView.html?idxno=39467"
-},
-{
-"t": "한국무역협회, 수출 1조 달러 달성 및 시스템반도체·원전 육성 강조",
-"u": "https://www.sedaily.com/article/20122993"
-},
-{
-"t": "닛케이 칼럼, 한국의 경제적 약진과 반도체·원전 등 주요 산업 경쟁력 조명",
-"u": "https://www.etnews.com/20261204000310"
-}
-]
-},
-{
-"name": "안전",
-"count": 50,
-"top": [
-{
-"t": "원안위, 경주 '월성 원자력안전정보공유센터' 개소 및 방폐물 라운드테이블 개최",
-"u": "https://www.dongascience.com/news/view/81264"
-},
-{
-"t": "한국원자력안전기술원, 2026년 국내 방사능분석 네트워크 워크숍 개최",
-"u": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924989"
-},
-{
-"t": "원자력안전기술원, 2026년 국내 방사능분석 네트워크 워크숍 부산서 개최",
-"u": "http://www.e-platform.net/news/articleView.html?idxno=107619"
 }
 ]
 },
 {
 "name": "정보·절차 신뢰",
-"count": 28,
+"count": 24,
 "top": [
+{
+"t": "신재생에너지 중심 전력 정책과 원전 공론화위원회를 둘러싼 논란",
+"u": "https://www.ngonews.kr/news/articleView.html?idxno=245254"
+},
 {
 "t": "한겨레, 전력수급 전망과 원전 공론화 파행 문제 조명",
 "u": "https://h21.hani.co.kr/arti/society/environment/60271.html"
@@ -522,10 +526,6 @@
 {
 "t": "미국 앨라배마대학교·샤인 테크놀로지스, 사용후핵연료 우라늄 추출 공정 공동 개발 착수",
 "u": "https://www.ans.org/news/2026-12-04/article-8635/shine-joins-curie-project-to-explore-novel-fuel-reprocessing-technique"
-},
-{
-"t": "고려대학교 신창환 교수, AI 시대 데이터센터 전력 확보와 원전 공론화 필요성 제언",
-"u": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01213606645675240"
 }
 ]
 },
@@ -534,16 +534,16 @@
 "count": 20,
 "top": [
 {
+"t": "신재생에너지 중심 전력 정책과 원전 공론화위원회를 둘러싼 논란",
+"u": "https://www.ngonews.kr/news/articleView.html?idxno=245254"
+},
+{
 "t": "테크엠, 11차 전기본에 따른 재생에너지 확대와 전력망 과제 보도",
 "u": "https://www.techm.kr/news/articleView.html?idxno=158084"
 },
 {
 "t": "국회 확정 2027년 예산안: 재생에너지 금융 감액 속 SMR·전력기기 증액",
 "u": "https://biz.chosun.com/industry/company/2026/12/04/VFHWQUTUHNGIRFVQ6BUJSMJ4Y4"
-},
-{
-"t": "미국 대통령, 인프라 인허가 단축 법안(BAAJA) 서명 및 송전망·원전 승인 절차 간소화",
-"u": "https://www.yna.co.kr/view/AKR20261204016300071?input=1195m"
 }
 ]
 },
@@ -552,16 +552,16 @@
 "count": 18,
 "top": [
 {
+"t": "부울경 지역, 2050년대까지 사용후핵연료 임시저장 대책 논의",
+"u": "https://www.sisain.co.kr/news/articleView.html?idxno=58850"
+},
+{
 "t": "Oklo 등 기업, 오클라호마 실증서 신개념 사용후핵연료 처리 방식 공개",
 "u": "https://markets.ft.com/data/announce/detail?dockey=600-202612041600BIZWIRE_USPRX____20261204_BW477597-1"
 },
 {
 "t": "원안위, 한국원자력환경공단서 방사성폐기물 처분 라운드테이블 개최",
 "u": "https://www.yna.co.kr/view/AKR20261204132000017?input=1195m"
-},
-{
-"t": "미국 앨라배마대학교·샤인 테크놀로지스, 사용후핵연료 우라늄 추출 공정 공동 개발 착수",
-"u": "https://www.ans.org/news/2026-12-04/article-8635/shine-joins-curie-project-to-explore-novel-fuel-reprocessing-technique"
 }
 ]
 },
