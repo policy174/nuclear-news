@@ -224827,5 +224827,570 @@
     "feed": "정책",
     "domain": "hankyung.com",
     "matched": "데이터센터 전력"
+  },
+  "298b4fd5e7ada42c": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 1,
+      "market_materiality": 2,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "US",
+      "KR"
+    ],
+    "article_type": "analysis",
+    "title_kr": "NH투자증권, FOMC 결과 및 브로드컴 실적 발표 앞둔 코스피 5500선 전망",
+    "summary": "금리 상승에 따른 자금조달 부담이 데이터센터 등 AI 인프라 투자에 영향을 줄 수 있다는 분석이 제기됐다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#증시전망",
+      "#FOMC",
+      "#브로드컴"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "[주간 증시 전망대] 코스피 5500선 회복 시험대…美 FOMC·브로드컴 실적...",
+    "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732836",
+    "feed": "정책",
+    "domain": "the-biz.co.kr",
+    "matched": "데이터센터 전력"
+  },
+  "fcb3ee64256231d4": {
+    "features": {
+      "event_type": "project_milestone",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "전남광주통합특별시, 군공항 부지 반도체 산단에 2028년 말까지 전력·용수 공급",
+    "summary": "광주 군공항 부지 반도체 산단에 2028년 말까지 3.1GW의 전력과 하루 15만t의 용수 공급 기반이 마련된다.",
+    "detail": "광주 군공항 부지 반도체 클러스터 조성을 위해 신장성~신광주 송전망을 연결해 전력을 공급하고, 산단 내 변전소는 내년 1월, 송전선로는 6월 착공을 목표로 한다. 2028년 말까지 초기 3.1GW 공급 후 6.3GW로 확대하며, 용수는 덕남정수장 개량 및 하수처리수 재이용시설을 통해 하루 최대 65만t을 공급할 계획이다. 정부는 내년 1월 삼성전자 및 SK하이닉스와 입주 협약식을 체결할 예정이다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#반도체클러스터",
+      "#전력공급",
+      "#송전망"
+    ],
+    "related_reports": [],
+    "event_date": "2026-01-01",
+    "event_date_type": "scheduled",
+    "event_date_precision": "month",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "광주 반도체 산업 밑그림 구체화···삼성·SK 입주협약 가시권",
+    "link": "http://www.mdilbo.com/detail/0kIA7d/761162",
+    "feed": "정책",
+    "domain": "mdilbo.com",
+    "matched": "송전망 건설"
+  },
+  "fa103645926d7c05": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 1,
+      "market_materiality": 2,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "규제",
+    "topics": [
+      "power_market",
+      "regulation"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "미국, 에너지 인프라 인허가 규제 대폭 완화로 송전망 투자 촉진",
+    "summary": "미국이 에너지 인프라 건설을 가로막던 인허가 규제를 대폭 완화하면서 송전망 투자 확대가 기대된다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#미국전력망",
+      "#인허가규제",
+      "#송전망투자"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "美 전력망 투자 빗장 풀렸다…구자균 '10년 승부수' 빛 본다",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002250",
+    "feed": "정책",
+    "domain": "asiatoday.co.kr",
+    "matched": "송전망 건설"
+  },
+  "05239d93f5be3278": {
+    "features": {
+      "event_type": "contract_award",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "US",
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "LS일렉트릭, 블룸에너지로부터 5억 달러 규모 직류 전력기기 수주",
+    "summary": "IEA는 글로벌 데이터센터 전력 소비량이 2030년까지 약 두 배 증가할 것으로 전망했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#전력수요",
+      "#직류기술"
+    ],
+    "related_reports": [],
+    "event_date": "2030-01-01",
+    "event_date_type": "scheduled",
+    "event_date_precision": "year",
+    "event_date_source": "description",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "구자균의 직류 기술 승부수…블룸에너지서 5억달러 수주",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002229",
+    "feed": "정책",
+    "domain": "asiatoday.co.kr",
+    "matched": "데이터센터 전력"
+  },
+  "1d527fb149ae6a6a": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 3,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 3
+    },
+    "importance": "must_read",
+    "section": "smr",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "smr",
+      "regulation"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "국회 본회의, SMR 국가전략기술 지정 조세특례제한법 개정안 통과",
+    "summary": "소형모듈원자로(SMR)를 국가전략기술에 포함해 세제지원을 확대하는 조세특례제한법 개정안이 국회 본회의를 통과했다.",
+    "detail": "경남도는 SMR의 국가전략기술 지정 방안을 담은 조세특례제한법 개정안이 국회 본회의를 통과했다고 밝혔다. 이번 개정으로 SMR 분야 공제 대상 시설투자와 연구개발(R&D)에 대해 각각 최대 25%, 최대 50%의 세액공제 혜택을 적용할 수 있는 법적 근거가 마련됐다.",
+    "implication": "SMR 기술개발과 시설투자에 대한 파격적인 세제 혜택이 법적으로 확정되며 국내 SMR 산업의 사업화 기반이 공고해졌다.",
+    "why_important": "SMR이 국가전략기술로 공식 지정되어 시설투자 및 R&D 세액공제 혜택이 법제화됨에 따라 국내 SMR 생태계 조성이 가속화될 전망이다.",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "llm_null",
+    "watch_next": "",
+    "tags": [
+      "#SMR",
+      "#조세특례제한법",
+      "#국가전략기술"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "경남도, SMR 세제지원 확대 법안 국회 통과 환영",
+    "link": "http://www.gndomin.com/news/articleView.html?idxno=499788",
+    "feed": "SMR",
+    "domain": "gndomin.com",
+    "matched": "SMR"
+  },
+  "ef8d5130c7f26394": {
+    "features": {
+      "event_type": "opinion",
+      "korea_relevance": 1,
+      "market_materiality": 0,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "opinion",
+    "title_kr": "충북도, 공공기관 2차 이전의 공정한 지역 배치 촉구",
+    "summary": "충북도는 국가균형발전 정책 수혜 지역이나 대형 공공기관 이전 시 공정한 배치가 이루어져야 한다고 주장했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#공공기관이전",
+      "#충북도",
+      "#균형발전"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "\"공공기관 2차 이전 공정하게 배치해야\"",
+    "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115824",
+    "feed": "정책",
+    "domain": "ccdn.co.kr",
+    "matched": "원자력 정책"
+  },
+  "0cf5105ee0a84671": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 2,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "khnp",
+    "scope": "kr",
+    "category": "기술",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "딥아이, 한수원 정비 경력 바탕으로 이수화학 플랜트에 AI 비파괴검사 적용",
+    "summary": "한수원 발전소 기계정비 경력을 가진 딥아이 대표가 울산창조경제혁신센터 사업을 통해 석유화학 플랜트에 AI 비파괴검사 기술을 적용한다.",
+    "detail": "김기수 딥아이 대표는 한국수력원자력에서 약 10년간 발전소 기계정비 업무를 담당하며 쌓은 현장 경험을 바탕으로 AI 기술을 결합한 비파괴검사 제품을 개발했다. 울산창조경제혁신센터 지역 주도형 AI 대전환 사업을 통해 이수화학의 석유화학 플랜트 설비에 해당 기술을 적용하고 있다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#AI비파괴검사",
+      "#한수원",
+      "#설비유지보수"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "[울산창조경제혁신센터 지역 주도형 AI 대전환 사업] AI 기반 비파괴검...",
+    "link": "https://magazine.hankyung.com/job-joy/article/202612062457d",
+    "feed": "정책",
+    "domain": "hankyung.com",
+    "matched": "한국수력원자력"
+  },
+  "b1f0c169e15f6b6a": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 1,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "기술",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "백슬래시파트너스, GPU 인프라 전력 효율 관리 솔루션 실증 추진",
+    "summary": "백슬래시파트너스가 울산창조경제혁신센터 사업을 통해 GPU 사용률과 전력 소비의 상관관계를 반영한 인프라 최적화 솔루션을 실증한다.",
+    "detail": "송주현 백슬래시파트너스 대표는 AI 학습·추론 작업의 부하를 분석해 GPU 자원을 자동 배분하고 전력 사용량을 관리하는 솔루션을 개발했다. 울산의 트립빌더와 함께 관광 분야 특화형 AI 에이전트 운영을 위한 GPU 인프라 최적화 AIOps 실증 과제를 수행 중이며, 향후 데이터센터와 클러스터 환경으로 범용화를 추진한다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#GPU인프라",
+      "#전력효율",
+      "#AIOps"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "[울산창조경제혁신센터 지역 주도형 AI 대전환 사업] GPU 기반 AI 인프라...",
+    "link": "https://magazine.hankyung.com/job-joy/article/202612062465d",
+    "feed": "정책",
+    "domain": "hankyung.com",
+    "matched": "데이터센터 전력"
+  },
+  "b6250747fa0c13c6": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 2,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "안도걸 의원, 국산 AI반도체 설계부터 공공 판로 지원 법안 대표발의",
+    "summary": "안도걸 의원이 국산 AI반도체 기업의 양산과 초기 판로 확보를 지원하는 법안을 발의했다.",
+    "detail": "",
+    "implication": "AI 반도체 육성 정책이 전력 소비량 증가에 따른 고효율 칩 수요와 연계되어 추진되고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#AI반도체",
+      "#법안발의",
+      "#전력효율"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "안도걸, 국산 AI반도체 육성법 발의... 설계부터 공공 판로까지 지원",
+    "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518116",
+    "feed": "정책",
+    "domain": "newsworker.co.kr",
+    "matched": "반도체 클러스터 전력"
+  },
+  "1f460828f29363d3": {
+    "features": {
+      "event_type": "project_milestone",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "한전, 345kV 신고흥-신임실 송전선로 곡성군 사업설명회 개최",
+    "summary": "한국전력공사가 주민 반발 속에서 345kV 신고흥-신임실 송전선로 건설사업의 곡성군 사업설명회를 개최했다.",
+    "detail": "한전은 제10차 전력수급기본계획 및 장기 송변전설비계획에 따라 신고흥 개폐소에서 신임실 개폐소까지 74.5km 구간에 345kV 송전선로를 구축하는 사업을 추진하고 있다. 곡성군 11개 읍·면 전체가 검토 대상에 포함된 가운데, 주민들은 기존 송전선로와 설비 집중 가능성을 우려하며 반발했다.",
+    "implication": "호남지역 재생에너지 계통 연계 및 전력망 확충 과정에서 지역 수용성 갈등이 주요 리스크로 작용하고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#송전선로",
+      "#전력망",
+      "#주민수용성"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "[전매TV] 한전 345kV 송전선로 설명회 진통…곡성 주민 반발",
+    "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319459",
+    "feed": "정책",
+    "domain": "jeonmae.co.kr",
+    "matched": "전력수급기본계획"
+  },
+  "ddf266bd6c776447": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "SK하이닉스, 모바일 D램 공급 조정 속 AI 서버용 메모리 수요 확대",
+    "summary": "SK하이닉스가 24GB LPDDR5X 모바일 D램 생산을 중단하기로 한 가운데 메모리 공급 무게추가 AI 서버로 이동하고 있다.",
+    "detail": "SK하이닉스는 스마트폰 부품값 상승에 따른 고객사 수요 감소로 내년부터 24GB LPDDR5X 모바일 D램 생산을 멈춘다. 반면 엔비디아 AI 서버 모듈 등 데이터센터용 LPDDR5X 웨이퍼 수요는 폭발적으로 증가하고 있다. 메모리 부족 심화로 아마존 등 빅테크는 AI 가속기 설계를 변경하고 있으며, 국내 NPU 개발사들도 정부 차원의 지원을 호소하고 있다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#D램",
+      "#SK하이닉스",
+      "#AI서버"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "[서학개미 레이더] SK하이닉스, 24GB D램 접는다…폰 AI 제동",
+    "link": "http://coinreaders.com/276404",
+    "feed": "정책",
+    "domain": "coinreaders.com",
+    "matched": "데이터센터 전력"
+  },
+  "8934381e4eb5b7c9": {
+    "features": {
+      "event_type": "opinion",
+      "korea_relevance": 2,
+      "market_materiality": 0,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "opinion",
+    "title_kr": "전규열의 경제포커스, 반도체 집중 성장에서 조선·방산·원전으로 확장 제언",
+    "summary": "반도체와 IT에 집중된 성장 동력을 조선·방산·원전으로 확장해 양질의 일자리를 창출해야 한다는 제언이 나왔다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#원전",
+      "#경제성장",
+      "#산업정책"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-06T13:22:37.470080+00:00",
+    "title": "[전규열의 경제포커스] 상위 20%로 쏠린 성장의 ··· 드러낸 '복합 양...",
+    "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750110",
+    "feed": "정책",
+    "domain": "polinews.co.kr",
+    "matched": "원전 수출"
   }
 }
