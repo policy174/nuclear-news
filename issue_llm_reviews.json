@@ -1542,6 +1542,16 @@
       "right_title": "핵융합 스타트업 헬리온, 상무부로부터 1억 7500만 달러 규모 반도체 연구 자금 확보",
       "same_event": true
     },
+    "014d2a4211468ec0--720083057959a39a": {
+      "embedding_similarity": 0.8796,
+      "left_title": "국회, 2027년도 정부 R&D 예산 39.4조원 및 과기부 예산 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 예산안 및 법안 의결",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "국회, 소형모듈원자로(SMR) 국가전략기술 포함 조세특례제한법 개정안 본회의 의결",
+      "same_event": false
+    },
     "0156d86dd33ceb01--112be2ef35e4c363": {
       "embedding_similarity": 0.8807,
       "left_title": "미국 하원, 핵연료 재활용 인허가 간소화 목표 'Nuclear REFUEL Act' 통과",
@@ -4870,6 +4880,16 @@
       "reason": "공론화 토론회 개최 추진 및 무산 과정",
       "reviewed_at": "2026-11-29T07:26:34.615590+00:00",
       "right_title": "기후부, 12차 전기본 신규원전 공론화 착수…25일 공개토론회 개최",
+      "same_event": true
+    },
+    "02b2532e95daaf2c--4750b46dc809adde": {
+      "embedding_similarity": 0.8699,
+      "left_title": "원전공론화위원회, 첫 토론회 무산 속 원전 확대-감축 입장 설명회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화위 파행 및 복귀·토론회 개최 과정",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "원전 공론화위, 확대 측 전문위원 복귀로 11일 숙의토론회 정상 개최",
       "same_event": true
     },
     "02b2532e95daaf2c--479ed0cfd5810b02": {
@@ -14680,6 +14700,16 @@
       "reason": "실적 발표와 일반적인 시장 공략 전망",
       "reviewed_at": "2026-12-08T04:25:30.364347+00:00",
       "right_title": "현대건설, 원전·송전망·데이터센터 앞세워 북미 및 유럽 선진시장 공략",
+      "same_event": false
+    },
+    "06c8aee25207fb61--e356bc2dc29bdf43": {
+      "embedding_similarity": 0.8759,
+      "left_title": "현대건설, 1~3분기 해외수주 14조 원 돌파 및 미국 SMR·호주 전력망 협력 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 수주 및 실적 발표",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "현대엔지니어링, 총 2.3조 원 규모 대형 발전소 2곳 연달아 수주",
       "same_event": false
     },
     "06c90d9e61f1c4c8--46a046f4463404f9": {
@@ -26460,6 +26490,16 @@
       "reason": "시공 협상 결렬 보도와 포럼 논의는 별개",
       "reviewed_at": "2026-11-06T10:38:44.672532+00:00",
       "right_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
+      "same_event": false
+    },
+    "0bf21d2504f9cd0e--78bfba9b8bac088c": {
+      "embedding_similarity": 0.8617,
+      "left_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "포럼 논의와 주설비공사 입찰설명회 구분",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
       "same_event": false
     },
     "0bf21d2504f9cd0e--7ac40a5ebea46318": {
@@ -77052,6 +77092,16 @@
       "right_title": "원전 공론화 숙의토론회, 설명회 수준 그칠 위기",
       "same_event": false
     },
+    "252a567038857e7a--4750b46dc809adde": {
+      "embedding_similarity": 0.8644,
+      "left_title": "제12차 전기본 원전 공론화위 파행…3대 메가 프로젝트 전력 차질 우려",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화위 파행 후 복귀 및 정상화 과정",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "원전 공론화위, 확대 측 전문위원 복귀로 11일 숙의토론회 정상 개최",
+      "same_event": true
+    },
     "252a567038857e7a--479ed0cfd5810b02": {
       "embedding_similarity": 0.8678,
       "left_title": "12차 전기본 원전 공론화위, 원전 전문가 3인 논의 목적·범위 이견으로 활동 잠정 중단",
@@ -80430,6 +80480,16 @@
       "reason": "세부 사안이 다름",
       "reviewed_at": "2026-11-29T16:25:19.527764+00:00",
       "right_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "same_event": false
+    },
+    "26c5bd01e22db5dc--78bfba9b8bac088c": {
+      "embedding_similarity": 0.9008,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개소식과 입찰설명회는 서로 다른 행사",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
       "same_event": false
     },
     "26c5bd01e22db5dc--7ac40a5ebea46318": {
@@ -100382,6 +100442,16 @@
       "right_title": "한수원, 체코 두코바니 원전 시공계약 협상 종료 후 재선정 착수",
       "same_event": false
     },
+    "32bb6e02dc8c1277--78bfba9b8bac088c": {
+      "embedding_similarity": 0.8838,
+      "left_title": "한수원, 체코 두코바니 원전 시공계약 협상 종료 후 재선정 착수",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시공계획 재선정과 입찰설명회는 별개 안건",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "same_event": false
+    },
     "32bb6e02dc8c1277--7ac40a5ebea46318": {
       "embedding_similarity": 0.8481,
       "left_title": "한수원, 체코 두코바니 원전 시공계약 협상 종료 후 재선정 착수",
@@ -107780,6 +107850,26 @@
       "reason": "도심융합특구 선정과 국비 예산 확보는 별개",
       "reviewed_at": "2026-12-04T22:32:48.334661+00:00",
       "right_title": "창원특례시, 역대 최대 국비 2조 3289억 원 확보…SMR 국가연구소 사업 포함",
+      "same_event": false
+    },
+    "36572a6dcc4a7bdd--9865fb217378f0ff": {
+      "embedding_similarity": 0.8799,
+      "left_title": "한·체코 원전 공급망 협력 확대 속 유럽 원전 시장 진출 가속화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 국가 및 협력 주체가 다름",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "체코·스웨덴, 원전 협력 추진…국내 기업 수주 기대감↑",
+      "same_event": false
+    },
+    "36572a6dcc4a7bdd--adc1b7fb0d1e5785": {
+      "embedding_similarity": 0.877,
+      "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "준공 약속과 공급망 협력 동향 구분",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "한·체코 원전 공급망 협력 확대 속 유럽 원전 시장 진출 가속화",
       "same_event": false
     },
     "3663a7da51eee3fe--8223afcb92f21518": {
@@ -125142,6 +125232,16 @@
       "right_title": "한수원·팀코리아, 체코 두코바니 원전 적기 준공 및 완수 의지 재확인",
       "same_event": false
     },
+    "3e6f540d9bebb188--ce139e6dd82b66a5": {
+      "embedding_similarity": 0.8801,
+      "left_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한수원 재계약 계획과 대우건설 동향 구분",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "대우건설, 체코 원전 협상 종료 이후 국내외 원자력 사업 확대 추진",
+      "same_event": false
+    },
     "3e6f540d9bebb188--cf244e85e61f5be9": {
       "embedding_similarity": 0.8827,
       "left_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
@@ -137581,6 +137681,26 @@
       "reviewed_at": "2026-10-31T13:08:31.349356+00:00",
       "right_title": "김현권 고준위위원장 “사용후핵연료 55만 다발, 내년 방폐장 부지 공모 실시”",
       "same_event": true
+    },
+    "4750b46dc809adde--8b229d4b476f453d": {
+      "embedding_similarity": 0.8759,
+      "left_title": "원전 확대 측, 12차 전기본 공론화 참여 중단…2050년 비중 제외 반발",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화위 참여 중단 후 복귀 및 정상화 과정",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "원전 공론화위, 확대 측 전문위원 복귀로 11일 숙의토론회 정상 개최",
+      "same_event": true
+    },
+    "4750b46dc809adde--adcb04ebd5867d56": {
+      "embedding_similarity": 0.8434,
+      "left_title": "기후에너지환경부, 제12차 전력수급기본계획 수립 위한 원전 공론화 추진계획 국무회의 보고",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국무회의 보고와 공론화위 숙의토론회 구분",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "원전 공론화위, 확대 측 전문위원 복귀로 11일 숙의토론회 정상 개최",
+      "same_event": false
     },
     "475a063ac716cb65--bf3f02bb888c786a": {
       "embedding_similarity": 0.8988,
@@ -192112,6 +192232,16 @@
       "right_title": "한국원자력학회, APR1400 미국 진출 환영 및 협력 확대",
       "same_event": true
     },
+    "6e320f255320364a--fa103645926d7c05": {
+      "embedding_similarity": 0.8796,
+      "left_title": "미국, 에너지 인프라 인허가 규제 대폭 완화로 송전망 투자 촉진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 사건과 증권사의 시장 전망 분석",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "SK증권, 미국 전력망 인허가 개혁과 K-전력기기주 수혜 전망 분석",
+      "same_event": false
+    },
     "6e39c05bf372b624--d70dfe635c2bb671": {
       "embedding_similarity": 0.844,
       "left_title": "국회, 재생에너지 공동접속 허용 '전력망 3법' 본회의 통과",
@@ -206560,6 +206690,46 @@
       "reason": "특정 프로젝트 vs 일반 협력",
       "reviewed_at": "2026-08-04T22:25:38.778650+00:00",
       "right_title": "웨스팅하우스-아멘텀, AP1000/AP300 협력 계약 체결",
+      "same_event": false
+    },
+    "78bfba9b8bac088c--890dea90518bb5a9": {
+      "embedding_similarity": 0.8754,
+      "left_title": "산업통상부, 한수원 체코 원전 사업 추진현황 및 소통 점검 회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업부 점검회의와 한수원 입찰설명회 구분",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "same_event": false
+    },
+    "78bfba9b8bac088c--adc1b7fb0d1e5785": {
+      "embedding_similarity": 0.8771,
+      "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "일반적 선언과 세부 입찰설명회 구분",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "same_event": false
+    },
+    "78bfba9b8bac088c--c52893d390e16828": {
+      "embedding_similarity": 0.8624,
+      "left_title": "산업부 장관, 체코와 두코바니 원전사업 정상추진 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "장관급 협력 논의와 주설비 입찰설명회 구분",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "same_event": false
+    },
+    "78bfba9b8bac088c--d59971dc5ad69759": {
+      "embedding_similarity": 0.8587,
+      "left_title": "체코 원전 규제기관, 한국 두코바니 원전 품질관리 현장 첫 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "규제기관 현장점검과 입찰설명회 구분",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
       "same_event": false
     },
     "78d84e4164f7c883--7b30a86017aaa078": {
@@ -278212,6 +278382,16 @@
       "right_title": "아부다비 상공회의소 사절단 방한, AI 및 첨단제조 협력 논의",
       "same_event": false
     },
+    "c47b7cde7ec43dbe--e5232024b351ebde": {
+      "embedding_similarity": 0.8789,
+      "left_title": "도널드 트럼프 미국 대통령, 에너지 인허가 개혁법(BAAJA) 서명",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미 대통령의 인허가 개혁법 서명 동일 사건",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "미국 트럼프 대통령, 인프라 인허가 간축법에 최종 서명",
+      "same_event": true
+    },
     "c47b7cde7ec43dbe--fa103645926d7c05": {
       "embedding_similarity": 0.8951,
       "left_title": "미국, 에너지 인프라 인허가 규제 대폭 완화로 송전망 투자 촉진",
@@ -282352,6 +282532,16 @@
       "right_title": "미국, 사용후핵연료 재활용 'REDUCE' 프로젝트 개발 중",
       "same_event": false
     },
+    "cc5af2af74a0a196--fb9a40c5446477ed": {
+      "embedding_similarity": 0.8778,
+      "left_title": "경주시, 2조2200억원 규모 내년 예산안 편성…i-SMR 유치 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 예산안 및 사업 추진건",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "경주시, 2027년도 국·도비 1조 1420억 원 확보해 원자력 R&D 추진",
+      "same_event": false
+    },
     "cc5ef12e160a4ddf--cdf84543be54fcb1": {
       "embedding_similarity": 0.8435,
       "left_title": "한수원, 영덕 신규원전 2기 건설 9월 전략환경영향평가 초안 제출 예정",
@@ -285030,6 +285220,16 @@
       "reason": "전력난 전망과 증권사 보고서는 별개",
       "reviewed_at": "2026-11-09T16:19:14.694008+00:00",
       "right_title": "모건스탠리, 美 데이터센터 프로젝트 20% 일정 지연 추정…자본지출 전망 유지",
+      "same_event": false
+    },
+    "d15c2df849110107--fb9a40c5446477ed": {
+      "embedding_similarity": 0.9059,
+      "left_title": "경주시, 2조2200억원 규모 내년 예산안 편성…i-SMR 유치 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "경주시의 서로 다른 예산 및 사업 안건",
+      "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "경주시, 내년도 국·도비 1조 1420억 원 확보…문무대왕과학연구소 예산 증액",
       "same_event": false
     },
     "d1617fb4a600f00c--db08e16acafcc890": {
