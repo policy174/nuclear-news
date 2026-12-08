@@ -1542,6 +1542,36 @@
       "right_title": "핵융합 스타트업 헬리온, 상무부로부터 1억 7500만 달러 규모 반도체 연구 자금 확보",
       "same_event": true
     },
+    "014d2a4211468ec0--0e63216700d639fc": {
+      "embedding_similarity": 0.8747,
+      "left_title": "국회, 소형모듈원자로(SMR) 국가전략기술 포함 조세특례제한법 개정안 본회의 의결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "법안 본회의 의결과 입법 성과 강조는 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "황정아 의원, SMR 특별법 및 AI 인프라 입법 성과 강조",
+      "same_event": false
+    },
+    "014d2a4211468ec0--2016ee2de10741b8": {
+      "embedding_similarity": 0.8741,
+      "left_title": "과학기술정보통신부, 2027년 예산 29.7조 원 확정… SMR·핵융합 등 첨단기술 R&D 본격화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "과기부 예산 확정과 조특법 의결은 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "국회, 소형모듈원자로(SMR) 국가전략기술 포함 조세특례제한법 개정안 본회의 의결",
+      "same_event": false
+    },
+    "014d2a4211468ec0--5c7b0142bbf7bc01": {
+      "embedding_similarity": 0.8707,
+      "left_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원안위 예산 확정과 국회 조특법 의결은 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "국회, 소형모듈원자로(SMR) 국가전략기술 포함 조세특례제한법 개정안 본회의 의결",
+      "same_event": false
+    },
     "014d2a4211468ec0--720083057959a39a": {
       "embedding_similarity": 0.8796,
       "left_title": "국회, 2027년도 정부 R&D 예산 39.4조원 및 과기부 예산 확정",
@@ -1549,6 +1579,16 @@
       "prompt_version": 1,
       "reason": "서로 다른 예산안 및 법안 의결",
       "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
+      "right_title": "국회, 소형모듈원자로(SMR) 국가전략기술 포함 조세특례제한법 개정안 본회의 의결",
+      "same_event": false
+    },
+    "014d2a4211468ec0--e9eff81524fd1dd5": {
+      "embedding_similarity": 0.8701,
+      "left_title": "원자력안전위원회, 2027년 예산 3079억 원 확정 및 비경수형 SMR 규제체계 구축",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원안위 예산 확정과 국회 조특법 의결은 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
       "right_title": "국회, 소형모듈원자로(SMR) 국가전략기술 포함 조세특례제한법 개정안 본회의 의결",
       "same_event": false
     },
@@ -4369,6 +4409,16 @@
       "prompt_version": 1,
       "reason": "체코 시공사 재선정과 대우건설 수주 모색",
       "reviewed_at": "2026-12-07T21:51:11.695524+00:00",
+      "right_title": "대우건설, 체코 원전 이후 미국·베트남 및 원전 전주기 사업 진출 모색",
+      "same_event": false
+    },
+    "0280deb4419d85f8--3e6f540d9bebb188": {
+      "embedding_similarity": 0.8742,
+      "left_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "두코바니 재계약과 대우건설 해외 진출은 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
       "right_title": "대우건설, 체코 원전 이후 미국·베트남 및 원전 전주기 사업 진출 모색",
       "same_event": false
     },
@@ -14710,6 +14760,16 @@
       "reason": "서로 다른 기업의 수주 및 실적 발표",
       "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
       "right_title": "현대엔지니어링, 총 2.3조 원 규모 대형 발전소 2곳 연달아 수주",
+      "same_event": false
+    },
+    "06c8aee25207fb61--ee204e4e3fe479f6": {
+      "embedding_similarity": 0.8743,
+      "left_title": "현대건설, 1~3분기 해외수주 14조 원 돌파 및 미국 SMR·호주 전력망 협력 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "분기 수주 실적과 전략회의 개최는 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "현대건설, 2026년 글로벌 전략회의 개최…원전·송전망 등 에너지 신사업 공략",
       "same_event": false
     },
     "06c90d9e61f1c4c8--46a046f4463404f9": {
@@ -26120,6 +26180,16 @@
       "reason": "미래포럼 논의와 시공사 재선정은 별개 사안",
       "reviewed_at": "2026-12-01T00:47:17.236862+00:00",
       "right_title": "체코 원전 시공사 재선정 돌입…현대건설·삼성물산 거론",
+      "same_event": false
+    },
+    "0bf21d2504f9cd0e--36572a6dcc4a7bdd": {
+      "embedding_similarity": 0.8735,
+      "left_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미래포럼 개최와 원전 시장 동향 보도로 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "한·체코 원전 공급망 협력 확대 속 유럽 원전 시장 진출 가속화",
       "same_event": false
     },
     "0bf21d2504f9cd0e--3747695f9e8d6855": {
@@ -38630,6 +38700,16 @@
       "reason": "정부 전력 지원 정책과 나주시 개별 사업",
       "reviewed_at": "2026-11-23T03:54:01.543936+00:00",
       "right_title": "나주시, 광주 팹-해남 AI 데이터센터 연계 반도체 배후기지 추진",
+      "same_event": false
+    },
+    "11b5fa9fa013ea4b--654d1145c6341572": {
+      "embedding_similarity": 0.8735,
+      "left_title": "정부, 반도체 산단 전력망·용수 공급 가속화 및 AI 데이터센터 전력 지원",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전력 지원 방안과 기후부 조직개편은 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "기후부, 순환경제실·태양광추진단·첨단산업전력과 신설 조직개편 확정",
       "same_event": false
     },
     "11b5fa9fa013ea4b--67e5853b7e5a6817": {
@@ -59169,6 +59249,16 @@
       "prompt_version": 1,
       "reason": "원전 계속운전과 전력계통 평가제도는 별개",
       "reviewed_at": "2026-11-20T13:42:56.680499+00:00",
+      "right_title": "정부, AIDC 전력계통영향평가 간소화 및 패스트트랙 도입",
+      "same_event": false
+    },
+    "1badc830b6df96e4--654d1145c6341572": {
+      "embedding_similarity": 0.8721,
+      "left_title": "기후부, 순환경제실·태양광추진단·첨단산업전력과 신설 조직개편 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "조직개편 소식과 전력 평가 간소화는 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
       "right_title": "정부, AIDC 전력계통영향평가 간소화 및 패스트트랙 도입",
       "same_event": false
     },
@@ -84459,6 +84549,16 @@
       "prompt_version": 1,
       "reason": "동일 BAAJA 법안의 승인 및 발효",
       "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "미국, 에너지 인프라 인허가 간소화하는 BAAJA 법안 최종 승인",
+      "same_event": true
+    },
+    "28a2e029eb0eb285--e5232024b351ebde": {
+      "embedding_similarity": 0.8714,
+      "left_title": "도널드 트럼프 미국 대통령, 에너지 인허가 개혁법(BAAJA) 서명",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 에너지 인허가 개혁법(BAAJA) 서명",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
       "right_title": "미국, 에너지 인프라 인허가 간소화하는 BAAJA 법안 최종 승인",
       "same_event": true
     },
@@ -125122,6 +125222,16 @@
       "right_title": "체코 원자력안전청, 두코바니 원전 건설허가 앞두고 韓 공급망 품질 감사 참관",
       "same_event": false
     },
+    "3e6f540d9bebb188--890dea90518bb5a9": {
+      "embedding_similarity": 0.8729,
+      "left_title": "산업통상부, 한수원 체코 원전 사업 추진현황 및 소통 점검 회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업부 점검회의와 한수원 재계약 추진은 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
+      "same_event": false
+    },
     "3e6f540d9bebb188--8a21402c0b197f74": {
       "embedding_similarity": 0.8462,
       "left_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
@@ -125181,6 +125291,16 @@
       "reviewed_at": "2026-12-07T22:19:36.076184+00:00",
       "right_title": "한수원, 체코 두코바니 신규원전 건설 준비 본격화…현지 협력 강화",
       "same_event": true
+    },
+    "3e6f540d9bebb188--bbd68b9bf86b28d2": {
+      "embedding_similarity": 0.875,
+      "left_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시공사 재계약과 계약 재협상 검토는 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "체코원전 수출 계약 조건 재협상 검토 필요성 제기",
+      "same_event": false
     },
     "3e6f540d9bebb188--bf869561b0df0757": {
       "embedding_similarity": 0.8864,
@@ -139542,6 +139662,16 @@
       "right_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
       "same_event": false
     },
+    "490d0be0cb6ff3f1--74a3b2ec6416d173": {
+      "embedding_similarity": 0.8752,
+      "left_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "예산 안건 및 주체가 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "정부, 2027년 원안위 예산 3079억 확정…비경수형 SMR 규제체계 80억 반영",
+      "same_event": false
+    },
     "490d0be0cb6ff3f1--9f2b023a172d9f76": {
       "embedding_similarity": 0.912,
       "left_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
@@ -139551,6 +139681,26 @@
       "reviewed_at": "2026-12-08T00:54:40.744638+00:00",
       "right_title": "원자력안전위원회, 부산 i-SMR 안전성 검증 및 규제 체계 구축에 예산 배정",
       "same_event": true
+    },
+    "490d0be0cb6ff3f1--a03458374be93959": {
+      "embedding_similarity": 0.8717,
+      "left_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기술개발 예산 투입과 사전검토제 시행은 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "원자력안전위원회, SMR 사전검토제 시행으로 인허가 불확실성 해소",
+      "same_event": false
+    },
+    "490d0be0cb6ff3f1--a4db21be15cef204": {
+      "embedding_similarity": 0.8732,
+      "left_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "안전규제 R&D 예산과 사전검토제 시행은 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "SMR 등 차세대 원자로 사전검토제 본격 시행…인허가 절차 간소화 기대",
+      "same_event": false
     },
     "490d0be0cb6ff3f1--e9eff81524fd1dd5": {
       "embedding_similarity": 0.9018,
@@ -155489,6 +155639,16 @@
       "prompt_version": 1,
       "reason": "미국 인허가 법안(BAAJA) 서명·발효",
       "reviewed_at": "2026-12-05T09:44:22.986416+00:00",
+      "right_title": "트럼프 미국 대통령, 목요일 에너지 인허가 법안 서명 예정",
+      "same_event": true
+    },
+    "548ebc1dd6a1fb06--e5232024b351ebde": {
+      "embedding_similarity": 0.8698,
+      "left_title": "도널드 트럼프 미국 대통령, 에너지 인허가 개혁법(BAAJA) 서명",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "트럼프의 에너지 인허가 법안 서명 및 일정",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
       "right_title": "트럼프 미국 대통령, 목요일 에너지 인허가 법안 서명 예정",
       "same_event": true
     },
@@ -190732,6 +190892,16 @@
       "right_title": "이재명 대통령, 트럼프 알래스카 LNG·원전 투자 발표에 “확정된 바 없다” 선 그어",
       "same_event": true
     },
+    "6cf6152d97e4a307--890dea90518bb5a9": {
+      "embedding_similarity": 0.874,
+      "left_title": "산업통상부, 한수원 체코 원전 사업 추진현황 및 소통 점검 회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업부 회의와 한전원자력연료 회의는 다름",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "same_event": false
+    },
     "6cf6152d97e4a307--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.86,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -223122,6 +223292,16 @@
       "right_title": "경남도, SMR 국가전략기술 세액공제 법안 통과 환영 및 제작지원센터 착공",
       "same_event": true
     },
+    "878d629a00dd5151--ebf8ccf0f80fc781": {
+      "embedding_similarity": 0.8716,
+      "left_title": "경남도, SMR 조세특례제한법 국회 본회의 통과 환영",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "조특법 국회 통과 환영과 경남도 미래육성 추진",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "경남도, SMR 및 석탄화력 폐지지역 지원 특별법 기반 미래산업 육성 추진",
+      "same_event": false
+    },
     "878d629a00dd5151--ec7985a89983412e": {
       "embedding_similarity": 0.851,
       "left_title": "경남도, SMR 조세특례제한법 국회 본회의 통과 환영",
@@ -245362,6 +245542,16 @@
       "right_title": "미국 하원, 송전망 인허가 간소화 담은 BAAJA 법안 가결",
       "same_event": true
     },
+    "9bcef25714ee203e--e5232024b351ebde": {
+      "embedding_similarity": 0.8745,
+      "left_title": "美 에너지 인허가 개편안 통과, 태양광·ESS 프로젝트 확대 및 기자재 수요 증가 기대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 에너지 인허가 개혁법(BAAJA) 통과",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "도널드 트럼프 미국 대통령, 에너지 인허가 개혁법(BAAJA) 서명",
+      "same_event": true
+    },
     "9bcef25714ee203e--fa103645926d7c05": {
       "embedding_similarity": 0.8722,
       "left_title": "美 에너지 인허가 개편안 통과, 태양광·ESS 프로젝트 확대 및 기자재 수요 증가 기대",
@@ -254681,6 +254871,16 @@
       "reviewed_at": "2026-11-19T16:14:14.849859+00:00",
       "right_title": "미국 NRC, 원자로 인허가 절차 간소화",
       "same_event": true
+    },
+    "a5bfc6731b59d0cf--d06a57b159bfe217": {
+      "embedding_similarity": 0.8727,
+      "left_title": "미국 원자력규제위원회, 웨스팅하우스 AP1000 설계인증 갱신 최종규칙 철회",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "특정 노형 설계인증 철회와 일반 인허가 간소화",
+      "reviewed_at": "2026-12-08T08:17:41.523384+00:00",
+      "right_title": "미국 NRC, 원자로 인허가 절차 간소화",
+      "same_event": false
     },
     "a5c1d15ea92ccb4f--a5e21a02762fb9b6": {
       "embedding_similarity": 0.8993,
