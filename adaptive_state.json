@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 6,
-    "date": "2026-12-09"
+    "count": 4,
+    "date": "2026-12-10"
   },
   "retired": {
     "apr1000": {
@@ -1246,10 +1246,58 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-09"
+    "count": 3,
+    "date": "2026-12-10"
   },
   "terms": {
+    "toss": {
+      "articles": 3,
+      "created_at": "2026-12-09T15:39:15.650353+00:00",
+      "domains": [
+        "businesskorea.co.kr",
+        "energy-news.co.kr",
+        "khnp.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "businesskorea.co.kr",
+          "hash": "9a137c51f37e57ef",
+          "importance": "nice_to_know",
+          "title": "한수원, 신한울 1·2호기에 운전제한조건 감시 시스템 'TOSS' 준공"
+        },
+        {
+          "domain": "energy-news.co.kr",
+          "hash": "b7a0d48e426ceb78",
+          "importance": "nice_to_know",
+          "title": "한국수력원자력, 신한울 1·2호기 운전지원시스템(TOSS) 구축 완료"
+        },
+        {
+          "domain": "khnp.co.kr",
+          "hash": "0f587599088da9bd",
+          "importance": "nice_to_know",
+          "title": "한국수력원자력, 신한울 1·2호기 운전지원시스템(TOSS) 구축 완료"
+        }
+      ],
+      "expires_at": "2026-12-11T15:39:15.650353+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 5,
+      "last_run": "2026-12-09T15:39:18.486783+00:00",
+      "new_articles": 5,
+      "origin": "auto",
+      "planned_at": "2026-12-09T15:39:15.650353+00:00",
+      "queries_run": 1,
+      "query": "TOSS 원자력",
+      "score": 4.6,
+      "status": "extended",
+      "term": "TOSS",
+      "ttl_hours": 48,
+      "type": "company",
+      "yield_days": [
+        "2026-12-10"
+      ],
+      "yields": 1,
+      "zero_streak": 0
+    },
     "계획에epr2": {
       "articles": 1,
       "created_at": "2026-12-09T03:38:53.670391+00:00",
@@ -1284,6 +1332,45 @@
       "yields": 2,
       "zero_streak": 0
     },
+    "기의epr2": {
+      "articles": 2,
+      "created_at": "2026-12-09T15:39:15.650353+00:00",
+      "domains": [
+        "world-nuclear-news.org",
+        "lesechos.fr"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "978774938e34a7b2",
+          "importance": "nice_to_know",
+          "title": "프랑스 원자력정책위원회, 추가 EPR2 원전 8기 건설 촉구"
+        },
+        {
+          "domain": "lesechos.fr",
+          "hash": "2b1778c586195740",
+          "importance": "must_read",
+          "title": "프랑스 에마뉘엘 마크롱 대통령, 최대 20기 EPR2 원전 건설 추진 공식 선언"
+        }
+      ],
+      "expires_at": "2026-12-11T15:39:15.650353+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-09T15:39:18.486783+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-09T15:39:15.650353+00:00",
+      "queries_run": 1,
+      "query": "기의 EPR2 원전",
+      "score": 5.3,
+      "status": "tracking",
+      "term": "기의 EPR2",
+      "ttl_hours": 48,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
     "대통령이대규모": {
       "articles": 1,
       "created_at": "2026-12-09T03:38:53.670391+00:00",
@@ -1317,6 +1404,52 @@
       ],
       "yields": 1,
       "zero_streak": 0
+    },
+    "맞아전국": {
+      "articles": 3,
+      "created_at": "2026-12-09T15:39:15.650353+00:00",
+      "domains": [
+        "hankooki.com",
+        "cstimes.com",
+        "nocutnews.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "hankooki.com",
+          "hash": "a042d3a05da9b873",
+          "importance": "nice_to_know",
+          "title": "한국수력원자력, 겨울철 전력수급 대책기간 맞아 전국 원전 안전 점검"
+        },
+        {
+          "domain": "cstimes.com",
+          "hash": "a3619348b3549db9",
+          "importance": "nice_to_know",
+          "title": "한수원, 겨울철 전력수급 대책기간 맞아 전국 원전 안전운영 점검"
+        },
+        {
+          "domain": "nocutnews.co.kr",
+          "hash": "c0533ef77d4fc564",
+          "importance": "nice_to_know",
+          "title": "한수원, 겨울철 전력수급 대책기간 맞아 전국 원전 안전운영 점검"
+        }
+      ],
+      "expires_at": "2026-12-11T15:39:15.650353+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-09T15:39:18.486783+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-09T15:39:15.650353+00:00",
+      "queries_run": 1,
+      "query": "맞아 전국 원전",
+      "score": 4.6,
+      "status": "tracking",
+      "term": "맞아 전국",
+      "ttl_hours": 48,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     },
     "신형epr2": {
       "articles": 1,
@@ -1493,6 +1626,51 @@
       ],
       "yields": 1,
       "zero_streak": 1
+    },
+    "한국경영자총협회": {
+      "articles": 5,
+      "created_at": "2026-12-09T15:39:15.650353+00:00",
+      "domains": [
+        "yna.co.kr",
+        "worktoday.co.kr",
+        "fnnews.com",
+        "skyedaily.com",
+        "tvchosun.com"
+      ],
+      "evidence": [
+        {
+          "domain": "yna.co.kr",
+          "hash": "b8d24cd128dd13e0",
+          "importance": "nice_to_know",
+          "title": "한국경영자총협회, 첨단산업 전력망 확충 및 대용량 차단설비 도입 건의"
+        },
+        {
+          "domain": "worktoday.co.kr",
+          "hash": "f6fcf65cc16d3935",
+          "importance": "nice_to_know",
+          "title": "경총, AI·전력설비 용량 확대 등 169건 규제개선 과제 정부 건의"
+        },
+        {
+          "domain": "fnnews.com",
+          "hash": "04534feeaf4b588c",
+          "importance": "nice_to_know",
+          "title": "경총, 반도체·AI 데이터센터 전력 인프라 확충 위한 규제 개선 169건 건의"
+        }
+      ],
+      "expires_at": "2026-12-10T15:39:15.650353+00:00",
+      "importance": "nice_to_know",
+      "new_articles": 0,
+      "origin": "auto",
+      "queries_run": 0,
+      "query": "한국경영자총협회 원자력",
+      "score": 3.07,
+      "status": "tracking",
+      "term": "한국경영자총협회",
+      "ttl_hours": 24,
+      "type": "org",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 0
     }
   },
   "version": 1
