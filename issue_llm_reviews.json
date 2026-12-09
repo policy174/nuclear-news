@@ -502,6 +502,16 @@
       "right_title": "산업차관, 체코 원전사업 점검…\"역량있는 새 시공사 선정돼야\"",
       "same_event": false
     },
+    "008e7e0864752ea7--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8745,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 검토회의와 산업부 차관 발언",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "산업통상자원부 차관, 체코 원전 사업 점검 및 역량 있는 시공사 선정 강조",
+      "same_event": false
+    },
     "008e7e0864752ea7--71ccdebe11108c37": {
       "embedding_similarity": 0.8455,
       "left_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 절차 본격화…내년 상반기 계약 목표",
@@ -7821,6 +7831,16 @@
       "reviewed_at": "2026-11-29T00:44:05.253191+00:00",
       "right_title": "한수원, 체코 두코바니 원전 5·6호기 시공계약 협상 결렬",
       "same_event": true
+    },
+    "044d7a5238c069f0--6cf6152d97e4a307": {
+      "embedding_similarity": 0.859,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 협상 결렬은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 5·6호기 시공계약 협상 결렬",
+      "same_event": false
     },
     "044d7a5238c069f0--6e44db3c17b19418": {
       "embedding_similarity": 0.8965,
@@ -27402,6 +27422,16 @@
       "right_title": "체코 비소치나주, 한수원 두코바니 원전 수주 계기로 한국인 관광객 유치 추진",
       "same_event": false
     },
+    "0bf21d2504f9cd0e--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8778,
+      "left_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한-체코 미래포럼과 CEO 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
     "0bf21d2504f9cd0e--e91fea64f65c02a2": {
       "embedding_similarity": 0.8746,
       "left_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
@@ -27450,6 +27480,16 @@
       "reason": "한-체코 미래포럼과 핀란드 사례 비교 분석",
       "reviewed_at": "2026-12-01T08:01:19.871437+00:00",
       "right_title": "체코 원전 계약 결렬, 핀란드 사례 재조명",
+      "same_event": false
+    },
+    "0bf21d2504f9cd0e--f1baa37bdc5dc2a3": {
+      "embedding_similarity": 0.861,
+      "left_title": "한-체코 미래포럼, 두코바니 원전 사업 이행 및 AI·방산 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "포럼 논의와 본계약 체결은 별개 사건",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 신규 원전 2기 건설 본계약 체결 및 후속 절차 개시",
       "same_event": false
     },
     "0bf21d2504f9cd0e--f293fe5664ea65c7": {
@@ -42460,6 +42500,16 @@
       "reason": "발주사 합동 점검회의와 시공사 계약 종료는 별개",
       "reviewed_at": "2026-11-20T11:19:43.796585+00:00",
       "right_title": "완전히 결별…한수원, ‘체코 원전 시공’ 대우건설과 공식 계약 종료",
+      "same_event": false
+    },
+    "138f231fbdca2b17--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8658,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 사안이 다름",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공 대우건설 컨소시엄과 공식 계약 종료",
       "same_event": false
     },
     "138f231fbdca2b17--6e44db3c17b19418": {
@@ -81212,6 +81262,16 @@
       "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
       "same_event": false
     },
+    "26c5bd01e22db5dc--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8935,
+      "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설소 개소와 CEO 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
     "26c5bd01e22db5dc--e91fea64f65c02a2": {
       "embedding_similarity": 0.9171,
       "left_title": "한수원, 체코 두코바니 신규원전 건설소 개소하며 2029년 착공 준비 박차",
@@ -94362,6 +94422,16 @@
       "right_title": "원자력안전위원회, 체코 두코바니 신규원전 규제협력 워크숍 개최",
       "same_event": false
     },
+    "2df300ba814ed292--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8617,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 행사 내용이 다름",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "원자력안전위원회, 체코 두코바니 신규원전 규제협력 워크숍 개최",
+      "same_event": false
+    },
     "2df300ba814ed292--c52893d390e16828": {
       "embedding_similarity": 0.8409,
       "left_title": "산업부 장관, 체코와 두코바니 원전사업 정상추진 협력 논의",
@@ -101172,6 +101242,16 @@
       "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
       "same_event": true
     },
+    "32bb6e02dc8c1277--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8703,
+      "left_title": "한수원, 체코 두코바니 원전 시공계약 협상 종료 후 재선정 착수",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시공계약 재선정과 CEO 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
     "32bb6e02dc8c1277--e824c134e7400963": {
       "embedding_similarity": 0.9091,
       "left_title": "한수원, 체코 두코바니 원전 시공계약 협상 종료 후 재선정 착수",
@@ -103532,6 +103612,16 @@
       "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
       "same_event": false
     },
+    "33c00540548c9021--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8926,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "현장사무소 개소와 CEO 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
     "33c00540548c9021--e91fea64f65c02a2": {
       "embedding_similarity": 0.8902,
       "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
@@ -103570,6 +103660,16 @@
       "reason": "현장사무소 개소와 계약 결렬 분석",
       "reviewed_at": "2026-11-30T22:24:54.481139+00:00",
       "right_title": "체코 원전 계약 결렬, 핀란드 사례 재조명",
+      "same_event": false
+    },
+    "33c00540548c9021--f1baa37bdc5dc2a3": {
+      "embedding_similarity": 0.8658,
+      "left_title": "한수원, 체코 두코바니 신규 원전건설 현장사무소 개소 및 후속 일정 점검",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "현장사무소 개소와 본계약은 별개 사건",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 신규 원전 2기 건설 본계약 체결 및 후속 절차 개시",
       "same_event": false
     },
     "33c00540548c9021--f293fe5664ea65c7": {
@@ -105309,6 +105409,16 @@
       "prompt_version": 1,
       "reason": "주제만 같고 별개 사안",
       "reviewed_at": "2026-12-07T00:46:21.266088+00:00",
+      "right_title": "체코 원전 시공사 재선정 돌입…현대건설·삼성물산 거론",
+      "same_event": false
+    },
+    "346f0b6f03f10411--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8609,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 시공사 재선정은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
       "right_title": "체코 원전 시공사 재선정 돌입…현대건설·삼성물산 거론",
       "same_event": false
     },
@@ -111039,6 +111149,16 @@
       "prompt_version": 1,
       "reason": "발주사 회의와 시공사 협약 종료는 별개",
       "reviewed_at": "2026-11-20T13:42:56.680499+00:00",
+      "right_title": "한수원, 대우건설 컨소시엄과 체코 두코바니 원전 협력 종료",
+      "same_event": false
+    },
+    "3747695f9e8d6855--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8573,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 협력 종료는 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
       "right_title": "한수원, 대우건설 컨소시엄과 체코 두코바니 원전 협력 종료",
       "same_event": false
     },
@@ -125892,6 +126012,16 @@
       "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
       "same_event": true
     },
+    "3e6f540d9bebb188--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8677,
+      "left_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시공사 재계약 일정과 CEO 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
     "3e6f540d9bebb188--e824c134e7400963": {
       "embedding_similarity": 0.9111,
       "left_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
@@ -139272,6 +139402,16 @@
       "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
       "same_event": false
     },
+    "4826656cec14468c--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8716,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 검토회의와 한수원 사업관리 강화",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 적기 준공 위해 현지 사업관리 강화",
+      "same_event": false
+    },
     "4826656cec14468c--71ccdebe11108c37": {
       "embedding_similarity": 0.8524,
       "left_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 절차 본격화…내년 상반기 계약 목표",
@@ -143332,6 +143472,16 @@
       "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
       "same_event": false
     },
+    "4c2f82ec2d615533--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8896,
+      "left_title": "한수원, 시공사 공백 속 체코 제1부총리 맞아 두코바니 원전 대응 총력",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "체코 부총리 면담과 CEO 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
     "4c2f82ec2d615533--e91fea64f65c02a2": {
       "embedding_similarity": 0.9035,
       "left_title": "한수원, 시공사 공백 속 체코 제1부총리 맞아 두코바니 원전 대응 총력",
@@ -143380,6 +143530,16 @@
       "reason": "주제만 같고 별개 사안",
       "reviewed_at": "2026-12-07T00:46:21.266088+00:00",
       "right_title": "체코 원전 계약 결렬, 핀란드 사례 재조명",
+      "same_event": false
+    },
+    "4c2f82ec2d615533--f1baa37bdc5dc2a3": {
+      "embedding_similarity": 0.8577,
+      "left_title": "한수원, 시공사 공백 속 체코 제1부총리 맞아 두코바니 원전 대응 총력",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "부총리 접견과 본계약 체결은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 신규 원전 2기 건설 본계약 체결 및 후속 절차 개시",
       "same_event": false
     },
     "4c2f82ec2d615533--f293fe5664ea65c7": {
@@ -147162,6 +147322,16 @@
       "right_title": "한수원·대우건설 '두코바니 원전 갈등' 놓고…체코 전·현직 장관 충돌",
       "same_event": false
     },
+    "4f2f3e2a5ae35840--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8702,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 검토회의와 장관 간 충돌 이슈",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원·대우건설 체코 두코바니 원전 사업 두고 전·현직 장관 충돌",
+      "same_event": false
+    },
     "4f2f3e2a5ae35840--71ccdebe11108c37": {
       "embedding_similarity": 0.8853,
       "left_title": "한수원, 체코 두코바니 원전 냉각탑 입찰 절차 본격화…내년 상반기 계약 목표",
@@ -149469,6 +149639,16 @@
       "prompt_version": 1,
       "reason": "한수원 점검회의와 대구시 면담 구분",
       "reviewed_at": "2026-11-27T09:41:26.050970+00:00",
+      "right_title": "대구시, 체코대사와 면담…원전 사업 계기로 경제·산업 협력 논의",
+      "same_event": false
+    },
+    "50ce36f41ede3361--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8559,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 대구시 면담은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
       "right_title": "대구시, 체코대사와 면담…원전 사업 계기로 경제·산업 협력 논의",
       "same_event": false
     },
@@ -191772,6 +191952,16 @@
       "right_title": "원안위·KINS, 체코 프라하서 두코바니 원전 규제협력 워크숍 개최",
       "same_event": false
     },
+    "6cf6152d97e4a307--9a0edfde07f61de8": {
+      "embedding_similarity": 0.8681,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 검토회의와 유력 시공사 지목",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공사로 현대건설·삼성물산 유력 지목",
+      "same_event": false
+    },
     "6cf6152d97e4a307--9f7f3f174c00bbb2": {
       "embedding_similarity": 0.8787,
       "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
@@ -191782,6 +191972,16 @@
       "right_title": "한수원, 체코 두코바니 원전 시공사 교체 추진…내년 7월까지 신규 계약 목표",
       "same_event": false
     },
+    "6cf6152d97e4a307--a850ad1d1c7bc340": {
+      "embedding_similarity": 0.857,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 장관 방한은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "카렐 하블리첵 체코 산업통상부 장관, 방한해 두코바니 원전 준비 논의",
+      "same_event": false
+    },
     "6cf6152d97e4a307--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.86,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -191790,6 +191990,16 @@
       "reason": "팀코리아 선언과 인허가 검토회의로 다름",
       "reviewed_at": "2026-12-08T04:25:30.364347+00:00",
       "right_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--ae09c2ba2fd18513": {
+      "embedding_similarity": 0.8585,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 국회 진상 규명은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 원전 시공사 교체 논란…국회 진상 규명 요구",
       "same_event": false
     },
     "6cf6152d97e4a307--b075163037043d1d": {
@@ -191832,6 +192042,16 @@
       "right_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
       "same_event": false
     },
+    "6cf6152d97e4a307--cf244e85e61f5be9": {
+      "embedding_similarity": 0.8663,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 행위가 다름",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 5·6호기 적기 준공 원칙 재확인",
+      "same_event": false
+    },
     "6cf6152d97e4a307--d0322e11fcebe9c5": {
       "embedding_similarity": 0.8742,
       "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
@@ -191852,6 +192072,16 @@
       "right_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
       "same_event": false
     },
+    "6cf6152d97e4a307--d9fd2d533582d575": {
+      "embedding_similarity": 0.8578,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 인도 약속은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "두코바니 원전 건설팀, 정시 인도 약속",
+      "same_event": false
+    },
     "6cf6152d97e4a307--dd6c44f9639e99b1": {
       "embedding_similarity": 0.8819,
       "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
@@ -191860,6 +192090,66 @@
       "reason": "건설인허가 검토와 냉각탑 설명회는 별개 사안",
       "reviewed_at": "2026-12-08T22:52:32.618414+00:00",
       "right_title": "한수원, 체코 두코바니 원전 냉각탑 잠재공급사 현장설명회 개최",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--ddd92f6a2c2d466c": {
+      "embedding_similarity": 0.8589,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 증시 동향은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "국내 원전주 강세, 체코 원전 사업 점검에 경영진 동행",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--e299dc0cfab1d7ee": {
+      "embedding_similarity": 0.87,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 검토회의와 사업 일정 유지 입장",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8794,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 검토회의와 CEO 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--e91fea64f65c02a2": {
+      "embedding_similarity": 0.8669,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 검토회의와 협상 결렬 후 대응",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원·팀코리아, 체코 원전 시공사 협상 결렬에도 사업 차질 없이 추진",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--f009844b6736b372": {
+      "embedding_similarity": 0.8636,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 사안이 다름",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 대우건설·두산에너빌리티와 체코 원전 시공 협력협약 종료",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--f1baa37bdc5dc2a3": {
+      "embedding_similarity": 0.8624,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 사안이 다름",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 신규 원전 2기 건설 본계약 체결 및 후속 절차 개시",
       "same_event": false
     },
     "6cf6152d97e4a307--fd348296675d2b65": {
@@ -207842,6 +208132,16 @@
       "right_title": "한수원, 체코 두코바니 원전 시공사로 현대건설·삼성물산 유력 지목",
       "same_event": false
     },
+    "78bfba9b8bac088c--9f7f3f174c00bbb2": {
+      "embedding_similarity": 0.898,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰설명회와 시공사 교체 추진 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공사 교체 추진…내년 7월까지 신규 계약 목표",
+      "same_event": false
+    },
     "78bfba9b8bac088c--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.8771,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -207862,6 +208162,16 @@
       "right_title": "한수원, 체코 원전 시공사 교체 논란…국회 진상 규명 요구",
       "same_event": false
     },
+    "78bfba9b8bac088c--b075163037043d1d": {
+      "embedding_similarity": 0.9064,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰설명회 개최와 현지 협력 추진 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설 준비 본격화…현지 협력 강화",
+      "same_event": false
+    },
     "78bfba9b8bac088c--bf869561b0df0757": {
       "embedding_similarity": 0.9162,
       "left_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
@@ -207880,6 +208190,16 @@
       "reason": "장관급 협력 논의와 주설비 입찰설명회 구분",
       "reviewed_at": "2026-12-08T07:10:36.287232+00:00",
       "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "same_event": false
+    },
+    "78bfba9b8bac088c--cb395d91074a6f58": {
+      "embedding_similarity": 0.8561,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰설명회와 의지 재확인은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원·팀코리아, 체코 두코바니 원전 적기 준공 및 완수 의지 재확인",
       "same_event": false
     },
     "78bfba9b8bac088c--cf244e85e61f5be9": {
@@ -207912,6 +208232,16 @@
       "right_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
       "same_event": false
     },
+    "78bfba9b8bac088c--ddd92f6a2c2d466c": {
+      "embedding_similarity": 0.8574,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰설명회와 증시 동향은 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "국내 원전주 강세, 체코 원전 사업 점검에 경영진 동행",
+      "same_event": false
+    },
     "78bfba9b8bac088c--e299dc0cfab1d7ee": {
       "embedding_similarity": 0.8886,
       "left_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
@@ -207920,6 +208250,16 @@
       "reason": "입찰설명회와 기존 협상 종료 반응은 다른 사안",
       "reviewed_at": "2026-12-08T22:52:32.618414+00:00",
       "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
+      "same_event": false
+    },
+    "78bfba9b8bac088c--e7bad47572b06d4f": {
+      "embedding_similarity": 0.884,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 주설비공사 1차 입찰설명회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰설명회와 CEO 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
       "same_event": false
     },
     "78bfba9b8bac088c--e91fea64f65c02a2": {
@@ -225591,6 +225931,16 @@
       "reviewed_at": "2026-12-02T18:16:54.815858+00:00",
       "right_title": "한수원·팀코리아, 시공사 계약 협상 종료에도 두코바니 원전 일정 고수",
       "same_event": true
+    },
+    "890dea90518bb5a9--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8962,
+      "left_title": "산업통상부, 한수원 체코 원전 사업 추진현황 및 소통 점검 회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업부 점검회의와 한수원 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
     },
     "890dea90518bb5a9--e91fea64f65c02a2": {
       "embedding_similarity": 0.8554,
@@ -248122,6 +248472,16 @@
       "right_title": "한수원·팀코리아, 체코 두코바니 원전 '정상 추진' 재확인",
       "same_event": false
     },
+    "9de163ee2d166b73--e7bad47572b06d4f": {
+      "embedding_similarity": 0.857,
+      "left_title": "국회 산자중기위, 한수원 주도 팀코리아의 체코 원전 시공 협상 결렬 경위 청문회 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국회 청문회 추진과 CEO 간담회는 별개",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
     "9de163ee2d166b73--e824c134e7400963": {
       "embedding_similarity": 0.8898,
       "left_title": "국회 산자중기위, 한수원 주도 팀코리아의 체코 원전 시공 협상 결렬 경위 청문회 추진",
@@ -262342,6 +262702,16 @@
       "right_title": "체코 두코바니 원전 발주처, 시공사 교체 관련 한수원에 계약상 책임 경고",
       "same_event": true
     },
+    "adc1b7fb0d1e5785--e7bad47572b06d4f": {
+      "embedding_similarity": 0.9098,
+      "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "팀코리아 CEO 간담회와 그 결과 보도",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": true
+    },
     "adc1b7fb0d1e5785--e9a187a234fdc961": {
       "embedding_similarity": 0.8437,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -262380,6 +262750,16 @@
       "reason": "팀코리아 준공 약속과 계약 결렬 분석",
       "reviewed_at": "2026-11-30T22:24:54.481139+00:00",
       "right_title": "체코 원전 계약 결렬, 핀란드 사례 재조명",
+      "same_event": false
+    },
+    "adc1b7fb0d1e5785--f1baa37bdc5dc2a3": {
+      "embedding_similarity": 0.8613,
+      "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "단순 입장 표명과 본계약 체결은 다름",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한수원, 체코 두코바니 신규 원전 2기 건설 본계약 체결 및 후속 절차 개시",
       "same_event": false
     },
     "adc1b7fb0d1e5785--f1cfe3d17b47a944": {
@@ -280522,6 +280902,16 @@
       "right_title": "체코 비소치나주, 한수원 두코바니 원전 수주 계기로 한국인 관광객 유치 추진",
       "same_event": false
     },
+    "c52893d390e16828--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8986,
+      "left_title": "산업부 장관, 체코와 두코바니 원전사업 정상추진 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업부장관 회담과 팀코리아 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
     "c52893d390e16828--e91fea64f65c02a2": {
       "embedding_similarity": 0.8866,
       "left_title": "산업부 장관, 체코와 두코바니 원전사업 정상추진 협력 논의",
@@ -289181,6 +289571,16 @@
       "reviewed_at": "2026-11-13T03:34:50.309331+00:00",
       "right_title": "산업부 장관 “체코 두코바니 원전 계약 무산 안 되게 만들 것”",
       "same_event": true
+    },
+    "d8531177505bee02--e7bad47572b06d4f": {
+      "embedding_similarity": 0.885,
+      "left_title": "산업통상부, 체코 원전 팀코리아 파열 수습 위해 점검회의 주재",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업부 점검회의와 한수원 간담회 구분",
+      "reviewed_at": "2026-12-09T00:47:06.992504+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
     },
     "d8531177505bee02--e824c134e7400963": {
       "embedding_similarity": 0.88,
