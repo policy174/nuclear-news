@@ -916,6 +916,14 @@
       "type": "org",
       "until": "2026-12-02T15:39:05.388809+00:00"
     },
+    "전략회의를열고": {
+      "new_articles": 2,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-10T03:53:58.688844+00:00",
+      "term": "전략회의를 열고",
+      "type": "plant",
+      "until": "2026-12-24T03:53:58.688844+00:00"
+    },
     "전력수요대비": {
       "new_articles": 6,
       "reason": "기간 만료",
@@ -1548,54 +1556,6 @@
       ],
       "yields": 2,
       "zero_streak": 1
-    },
-    "전략회의를열고": {
-      "articles": 3,
-      "created_at": "2026-12-08T21:06:34.431936+00:00",
-      "domains": [
-        "mk.co.kr",
-        "wsobi.com",
-        "insightkorea.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "mk.co.kr",
-          "hash": "6955b4261dd9e606",
-          "importance": "nice_to_know",
-          "title": "현대건설, 글로벌 전략회의 개최…원전·송전망·데이터센터 집중 공략"
-        },
-        {
-          "domain": "wsobi.com",
-          "hash": "eab30abfa7fdb681",
-          "importance": "noise",
-          "title": "현대건설, 2026년 글로벌 전략회의 개최 및 신사업 추진 동향"
-        },
-        {
-          "domain": "insightkorea.co.kr",
-          "hash": "bb0ee357500a2e7c",
-          "importance": "nice_to_know",
-          "title": "현대건설, 글로벌 전략회의서 원전·송전망·데이터센터 등 에너지 인프라 공략 강화"
-        }
-      ],
-      "expires_at": "2026-12-10T03:38:56.191750+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-10T02:11:59.993917+00:00",
-      "new_articles": 2,
-      "origin": "auto",
-      "planned_at": "2026-12-10T02:11:57.709729+00:00",
-      "queries_run": 4,
-      "query": "전략회의를 열고 원전",
-      "score": 3.64,
-      "status": "extended",
-      "term": "전략회의를 열고",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-09"
-      ],
-      "yields": 1,
-      "zero_streak": 2
     },
     "최초의대규모": {
       "articles": 1,
