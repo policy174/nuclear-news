@@ -652,14 +652,6 @@
       "type": "plant",
       "until": "2026-12-01T06:07:56.534229+00:00"
     },
-    "승부수한미": {
-      "new_articles": 0,
-      "reason": "성과 없음",
-      "retired_at": "2026-10-11T17:29:21.437472+00:00",
-      "term": "승부수 한미",
-      "type": "plant",
-      "until": "2026-10-25T17:29:21.437472+00:00"
-    },
     "시노프": {
       "new_articles": 13,
       "reason": "성과 없음",
@@ -1076,14 +1068,6 @@
       "type": "plant",
       "until": "2026-11-24T21:11:28.345127+00:00"
     },
-    "측이요구한": {
-      "new_articles": 0,
-      "reason": "성과 없음",
-      "retired_at": "2026-10-11T17:29:21.437472+00:00",
-      "term": "측이 요구한",
-      "type": "plant",
-      "until": "2026-10-25T17:29:21.437472+00:00"
-    },
     "캔자스주지하": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1270,7 +1254,7 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-11"
   },
   "terms": {
@@ -1490,9 +1474,12 @@
       ],
       "expires_at": "2026-12-11T15:54:02.913417+00:00",
       "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-10T17:37:49.893144+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "queries_run": 0,
+      "planned_at": "2026-12-10T17:37:47.788120+00:00",
+      "queries_run": 1,
       "query": "목표 EPR2 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1501,7 +1488,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "사우디아라비아두와이힌": {
       "articles": 1,
@@ -1519,9 +1506,12 @@
       ],
       "expires_at": "2026-12-11T15:54:02.913417+00:00",
       "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-10T17:37:49.893144+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "queries_run": 0,
+      "planned_at": "2026-12-10T17:37:47.788120+00:00",
+      "queries_run": 1,
       "query": "사우디아라비아 두와이힌 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1530,7 +1520,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "원자력정책위원회": {
       "articles": 3,
@@ -1760,19 +1750,24 @@
           "title": "한·체코 원전기업, 1조1500억원 규모 공급망 협약 및 시운전 정비 계약 체결"
         }
       ],
-      "expires_at": "2026-12-11T15:54:02.913417+00:00",
+      "expires_at": "2026-12-11T17:37:49.893144+00:00",
       "importance": "must_read",
-      "new_articles": 0,
+      "last_result_count": 3,
+      "last_run": "2026-12-10T17:37:49.893144+00:00",
+      "new_articles": 3,
       "origin": "auto",
-      "queries_run": 0,
+      "planned_at": "2026-12-10T17:37:47.788120+00:00",
+      "queries_run": 1,
       "query": "한·체코 원전",
       "score": 3.6,
-      "status": "tracking",
+      "status": "extended",
       "term": "한·체코",
       "ttl_hours": 24,
       "type": "plant",
-      "yield_days": [],
-      "yields": 0,
+      "yield_days": [
+        "2026-12-11"
+      ],
+      "yields": 1,
       "zero_streak": 0
     },
     "호흐티프와북미유럽": {
