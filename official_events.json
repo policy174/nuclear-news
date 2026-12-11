@@ -1,25 +1,6 @@
 {
  "items": [
   {
-   "hash": "of-2e6322e6d685",
-   "date": "2026-12-04",
-   "end_date": "2026-12-04",
-   "kind": "deadline",
-   "label": "2026년 원전 경험인력 리프레시 교육 (3차) 교육생 모집",
-   "title": "2026년 원전 경험인력 리프레시 교육 (3차) 교육생 모집",
-   "notice_title": "2026년 원전 경험인력 리프레시 교육 (3차) 교육생 모집(~12. 4.)",
-   "time": "",
-   "host": "",
-   "organizer": "",
-   "place": "",
-   "url": "https://www.kaif.or.kr/ko?c=193&gbn=view&gp=1&ix=30158&s=",
-   "publisher": "한국원자력산업협회",
-   "source_id": "kaif_notice",
-   "origin": "official",
-   "source_kind": "official",
-   "first_seen": "2026-11-19"
-  },
-  {
    "hash": "of-7cf8622f0f97",
    "date": "2026-12-07",
    "end_date": "2026-12-07",
@@ -270,25 +251,24 @@
  "state": {},
  "last_checked": {
   "assembly_events": {
-   "at": "2026-12-11T00:59:43+09:00",
-   "ok": true,
-   "new": 2,
-   "parsed": 2
+   "at": "2026-12-12T01:13:34+09:00",
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='ampos.nanet.go.kr', port=7443): Max retries exceeded with url: /seminarScheduleListInner.do?searchGubun=cal&curPage=1&curMonth=&fileNo=&searchType=&queryText="
   },
   "kaif_calendar": {
-   "at": "2026-12-11T00:59:43+09:00",
+   "at": "2026-12-12T01:13:34+09:00",
    "ok": true,
    "new": 40,
    "parsed": 40
   },
   "kaif_notice": {
-   "at": "2026-12-11T00:59:43+09:00",
+   "at": "2026-12-12T01:13:34+09:00",
    "ok": true,
    "new": 0,
    "parsed": 6
   },
   "kns_notice": {
-   "at": "2026-12-11T00:59:43+09:00",
+   "at": "2026-12-12T01:13:34+09:00",
    "ok": true,
    "new": 1,
    "parsed": 1
