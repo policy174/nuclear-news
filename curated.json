@@ -1,386 +1,4 @@
 {
-  "f7cb97faaf05b7f4": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 1,
-      "market_materiality": 2,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [
-      "datacenter_ai"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "뉴욕증시, AI 데이터센터 확대 기대감 속 컴퓨터 하드웨어주 강세",
-    "summary": "뉴욕증시에서 샌디스크 등 하드웨어 관련주가 급등하며 AI 데이터센터 투자 확대의 수혜 기대가 커졌다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#AI인프라",
-      "#데이터센터",
-      "#하드웨어"
-    ],
-    "related_reports": [],
-    "event_date": "2026-01-28",
-    "event_date_type": "occurrence",
-    "event_date_precision": "day",
-    "event_date_source": "article_text",
-    "cached_at": "2026-11-28T00:57:54.479298+00:00",
-    "title": "AI 투자 돈줄 서버·저장장치로 확산…델·HPE 상승에 이수페타시스 주...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509090",
-    "feed": "정책",
-    "domain": "pinpointnews.co.kr",
-    "matched": "데이터센터 전력"
-  },
-  "5a2665da3e3b11f8": {
-    "features": {
-      "event_type": "policy_decision",
-      "korea_relevance": 3,
-      "market_materiality": 0,
-      "policy_materiality": 3,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 2
-    },
-    "importance": "must_read",
-    "section": "international",
-    "scope": "overseas",
-    "category": "정책",
-    "topics": [
-      "security_trade"
-    ],
-    "countries": [
-      "KR",
-      "US"
-    ],
-    "article_type": "policy",
-    "title_kr": "미국 국무부, 한국 핵잠수함 IAEA 협의에 중국의 전체 회원국 동의 요구 반박",
-    "summary": "미국 국무부는 한국의 핵추진 잠수함 건조를 위한 IAEA 기술협의에 중국이 전체 회원국 동의를 요구한 주장을 반박하며 IAEA의 정당한 권한임을 확인했다.",
-    "detail": "미 국무부 대변인은 한국과 국제원자력기구(IAEA)의 기술협의에 전체 회원국 합의가 필요하다는 중국 측 주장에 대해 IAEA가 제14조 약정을 포함해 안전조치협정 이행을 협상할 확립된 권한을 갖고 있다고 반박했다. 리쑹 오스트리아 빈 주재 중국대표부 대사는 앞서 IAEA 이사회에서 비평화적 목적의 핵물질 이전을 주장하며 회원국 합의를 요구했으나, 미국과 EU 등은 한국의 신고 의무 이행과 협의 절차를 지지했다. 한국은 2030년대 중반 진수를 목표로 저농축우라늄을 활용한 잠수함용 핵연료 국내 제조를 추진 중이다.",
-    "implication": "미국이 한국의 핵추진 잠수함 건조에 대한 IAEA 제14조 약정 체결 절차를 외교적으로 뒷받침하며 중국의 견제를 차단한 결과다.",
-    "why_important": "한미 정상회담 후속인 핵추진 잠수함 연료 조달 및 IAEA 안전조치 협의 과정에서 미·중 간 외교적 마찰과 규제적 쟁점이 공식화된 중요 사안이다.",
-    "open_question": "한국과 IAEA 간 제14조 약정의 구체적인 체결 시점은 아직 확정되지 않았다.",
-    "open_question_source": "article_text",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#핵추진잠수함",
-      "#IAEA",
-      "#안전조치협정"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "cached_at": "2026-11-28T00:57:54.479298+00:00",
-    "title": "韓 핵잠수함에 '전체 회원국 동의' 요구한 중국…미국이 반박했다",
-    "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/28/2026112890008.html",
-    "feed": "정책",
-    "domain": "tvchosun.com",
-    "matched": "한미 원자력협정"
-  },
-  "48f91ede312c2231": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 2,
-      "market_materiality": 2,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "domestic",
-    "scope": "kr",
-    "category": "시장",
-    "topics": [
-      "power_market",
-      "datacenter_ai"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "news",
-    "title_kr": "국내 전력기기 업계, AI 데이터센터 전력 수요 증가로 성장세 주목",
-    "summary": "AI 데이터센터 전력 수요 확대로 HD현대일렉트릭과 LS ELECTRIC 등 전력기기 기업들의 성장성이 부각되고 있다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#전력기기",
-      "#데이터센터",
-      "#변압기"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "cached_at": "2026-11-28T00:57:54.479298+00:00",
-    "title": "재생에너지 투자 다시 살아나나… LS ELECTRIC·HD현대일렉트릭 주목을",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509094",
-    "feed": "정책",
-    "domain": "pinpointnews.co.kr",
-    "matched": "데이터센터 전력"
-  },
-  "f5dca5e86206a0e9": {
-    "features": {
-      "event_type": "corporate_move",
-      "korea_relevance": 1,
-      "market_materiality": 1,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "기술",
-    "topics": [
-      "datacenter_ai",
-      "power_market"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "analysis",
-    "title_kr": "글로벌 빅테크 기업, AI 데이터센터 전력 및 냉각 효율화 기술 도입 가속",
-    "summary": "생성형 AI 확산으로 데이터센터 전력 소비가 급증하는 가운데 글로벌 빅테크들이 AI 기반 냉각 제어와 에너지 효율화로 대응하고 있다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#데이터센터",
-      "#전력효율",
-      "#AI냉각"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "cached_at": "2026-11-28T00:57:54.479298+00:00",
-    "title": "[청년발언대] AI 데이터센터의 전력 문제…글로벌 빅테크는 어떤 해법을...",
-    "link": "https://www.youthdaily.co.kr/news/article.html?no=230420",
-    "feed": "정책",
-    "domain": "youthdaily.co.kr",
-    "matched": "데이터센터 전력"
-  },
-  "419aac818a789a8d": {
-    "features": {
-      "event_type": "research_report",
-      "korea_relevance": 2,
-      "market_materiality": 0,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "정책",
-    "topics": [
-      "datacenter_ai"
-    ],
-    "countries": [
-      "KR",
-      "US"
-    ],
-    "article_type": "report",
-    "title_kr": "서울시, 세계스마트시티기구 2026 도시 미래 준비지수 8위 기록",
-    "summary": "세계스마트시티기구가 발표한 미래 준비지수에서 서울이 8위를 기록했으나 데이터센터 전력 인프라 격차 우려도 제기됐다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#스마트시티",
-      "#AI인프라",
-      "#데이터센터"
-    ],
-    "related_reports": [],
-    "event_date": "2026-01-27",
-    "event_date_type": "announcement",
-    "event_date_precision": "day",
-    "event_date_source": "article_text",
-    "cached_at": "2026-11-28T00:57:54.479298+00:00",
-    "title": "서울, AI 시대 도시 미래 준비지수 세계 8위...인간 중심성·혁신 1위",
-    "link": "https://www.m-economynews.com/news/article.html?no=73695",
-    "feed": "정책",
-    "domain": "m-economynews.com",
-    "matched": "데이터센터 전력"
-  },
-  "65c81247253851f5": {
-    "features": {
-      "event_type": "regulatory_action",
-      "korea_relevance": 2,
-      "market_materiality": 0,
-      "policy_materiality": 3,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 3
-    },
-    "importance": "must_read",
-    "section": "international",
-    "scope": "overseas",
-    "category": "규제",
-    "topics": [
-      "restart_lto",
-      "regulation"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "미국 원자력규제위원회 규제개혁 이후 원전 계속운전 80년 승인 본격화",
-    "summary": "미국 원자력규제위원회(NRC)의 규제 개혁 이후 로빈슨 원전 등을 시작으로 원전 계속운전 80년 시대가 본격화되고 있다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "세계 최대 원전 시장인 미국의 80년 계속운전 허가 본격화는 글로벌 원전 운영 기간 연장 추세를 주도하며 국내 계속운전 정책 수립에 중요한 선례가 된다.",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "llm_null",
-    "watch_next": "",
-    "tags": [
-      "#계속운전",
-      "#NRC",
-      "#미국원전"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "cached_at": "2026-11-28T00:57:54.479298+00:00",
-    "title": "[1년후 지금] 美 원전 계속운전 80년 시대 본격화",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZU0t4RWs1X3M2d1ZfeGEyUWF4ZkVoWTdiZWdHTngwZTR6SWRBNE9iYjJVUjNPX1cwcjc4THJKcGdSdF9FbVdqVE91ZTlHTnhvQk42b19VTnpVZG03bGFBV01nc1M?oc=5",
-    "feed": "정책",
-    "domain": "esnews.kr",
-    "matched": "국내 원자력 보도"
-  },
-  "916acadb816fb062": {
-    "features": {
-      "event_type": "policy_decision",
-      "korea_relevance": 1,
-      "market_materiality": 1,
-      "policy_materiality": 2,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 1
-    },
-    "importance": "nice_to_know",
-    "section": "international",
-    "scope": "overseas",
-    "category": "정책",
-    "topics": [
-      "datacenter_ai"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "policy",
-    "title_kr": "미국 FCC, 스페이스X의 궤도 우주 데이터센터 위성망 구축 계획 승인",
-    "summary": "미국 연방통신위원회(FCC)가 지상 전력난 대안으로 일론 머스크의 스페이스X가 추진하는 궤도 우주 데이터센터 위성망 구축 계획을 승인했다.",
-    "detail": "막대한 전력과 물을 소모하는 지상 데이터센터 건설에 대한 주민 반발의 대안으로, 미국 연방통신위원회(FCC)는 스페이스X의 '스타마인드' 위성군 구축 계획을 승인했다. 이번 결정으로 15년 허가 기간 동안 최대 100만 개의 우주 데이터센터가 궤도에 설치될 수 있는 기반이 마련됐다. 브렌던 카르 FCC 위원장은 우주 공간에서 태양 에너지를 활용해 인프라를 확장함으로써 미국의 AI 리더십을 강화할 수 있다고 강조했다. 스페이스X는 2033년 11월까지 첫 우주 정거장을 궤도에 올려야 하며 2040년까지 목표를 달성해야 한다.",
-    "implication": "지상 데이터센터의 전력 제약을 우주 태양광 기반 인프라로 우회하려는 새로운 기술적 시도가 규제 승인을 얻은 사례다.",
-    "why_important": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#우주데이터센터",
-      "#스페이스X",
-      "#FCC"
-    ],
-    "related_reports": [],
-    "event_date": "2033-11-25",
-    "event_date_type": "scheduled",
-    "event_date_precision": "day",
-    "event_date_source": "article_text",
-    "cached_at": "2026-11-28T00:57:54.479298+00:00",
-    "title": "미국 FCC, 머스크의 \"우주 데이터 센터\" 건설 계획 승인",
-    "link": "http://www.newstown.co.kr/news/articleView.html?idxno=723730",
-    "feed": "정책",
-    "domain": "newstown.co.kr",
-    "matched": "데이터센터 전력"
-  },
-  "c459e4ff5d184bf4": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 0,
-      "market_materiality": 1,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [
-      "security_trade",
-      "datacenter_ai"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "미국 방산업계, AI 데이터센터 쏠림 현상으로 생산 부담 가중",
-    "summary": "AI 인프라로 자본과 전력, 숙련 인력이 집중되면서 미국 항공우주 및 방위산업계의 생산 비용과 부담이 커지고 있다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#방산업계",
-      "#AI인프라",
-      "#생산비용"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "cached_at": "2026-11-28T00:57:54.479298+00:00",
-    "title": "\"빅테크에 다 뺏겼다\"…비명 지르는 美 방산업계",
-    "link": "https://www.hankyung.com/article/2026112859087",
-    "feed": "정책",
-    "domain": "hankyung.com",
-    "matched": "데이터센터 전력"
-  },
   "35e241fd9136db94": {
     "features": {
       "event_type": "corporate_move",
@@ -230936,6 +230554,849 @@
     "link": "https://view.asiae.co.kr/article/2026121209415332025",
     "feed": "정책",
     "domain": "asiae.co.kr",
+    "matched": "데이터센터 전력"
+  },
+  "53e20d31b4fe1bbe": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 3,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 3
+    },
+    "importance": "must_read",
+    "section": "khnp",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "newbuild",
+      "security_trade"
+    ],
+    "countries": [
+      "KR",
+      "CZ"
+    ],
+    "article_type": "policy",
+    "title_kr": "윤석열 대통령, 체코 프라하서 한수원 두코바니 원전 수주 계기 전략적 공조 강조",
+    "summary": "윤석열 대통령은 체코를 방문해 한수원 컨소시엄의 두코바니 원전 수주를 계기로 양국 간 전략적 파트너십과 에너지 협력을 강화하겠다고 밝혔다.",
+    "detail": "체코를 공식 방문한 윤석열 대통령은 19일 프라하성에서 페트르 파벨 체코 대통령과 정상회담 후 공동 기자회견을 열고 글로벌 복합위기 속 양국 간 호혜적 협력 확대 의지를 밝혔다. 특히 한국수력원자력 컨소시엄(팀코리아 컨소시엄)의 체코 두코바니 신규 원전 사업 수주를 양국의 전략적 파트너십을 강화하는 중요한 계기로 평가했다. 팀코리아 컨소시엄은 지난 7월 4000억 코루나(24조 원) 규모의 두코바니 원전 건설 사업 우선협상대상자로 선정된 바 있다. 윤 대통령은 최종 계약이 순조롭게 체결되고 사업이 성공적으로 완수되도록 체코 정부와 긴밀히 소통하겠다고 강조했다.",
+    "implication": "24조 원 규모의 두코바니 원전 본계약 체결을 앞두고 양국 정상이 직접 협력 의지를 재확인하며 최종 수주를 위한 외교적 동력을 확보했다.",
+    "why_important": "국가원수가 직접 체코를 방문해 24조 원 규모의 팀코리아 두코바니 원전 최종 계약의 차질 없는 이행을 담보하고 양국 간 원전 동맹을 공식화한 핵심 외교·사업적 사건이다.",
+    "open_question": "한미 정상회담 계기 안보 현안 논의 일정이 최종 확정되었는지 여부는 아직 공개되지 않았다",
+    "open_question_source": "article_text",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#체코원전",
+      "#팀코리아",
+      "#한수원"
+    ],
+    "related_reports": [],
+    "event_date": "2025-06-19",
+    "event_date_type": "announcement",
+    "event_date_precision": "day",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "尹 “두코바니 원전 사업, 양국 파트너십 강화 계기”",
+    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01167686639022088",
+    "feed": "정책",
+    "domain": "edaily.co.kr",
+    "matched": "사내스크랩"
+  },
+  "237460eb2a77196d": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "제12차 전기본 원전 공론화 숙의토론 돌입…자료집 부실 논란 제기",
+    "summary": "제12차 전력수급기본계획 반영을 위한 원전 공론화 숙의토론이 시작됐으나, 기초 통계 오류와 엇갈리는 자료집으로 인해 부실 공론화 논란이 제기됐다.",
+    "detail": "충남 천안에서 '전력수급기본계획을 위한 원전 공론화위원회'의 시민참여단 숙의토론이 300명을 대상으로 2박 3일 일정으로 시작됐다. 공론화위는 결과를 권고안으로 정리해 기후에너지환경부에 제출하고 정부는 이를 제12차 전력수급기본계획에 반영할 예정이다. 그러나 논의 범위와 자료집을 둘러싼 논란이 이어지며 원전 확대 측과 감축 측 전문위원이 차례로 마찰을 빚거나 참여를 중단하는 등 진통을 겪었다. 판단 근거인 자료집에 기초 통계 등 서로 다른 수치가 섞여 있고 검증 절차가 없었다는 지적이 제기됐다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#전력수급기본계획",
+      "#원전공론화",
+      "#에너지정책"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "숫자도 엇갈리는 자료집 들고 원전 숙의...부실 공론화 도마",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iQlpKRVFDUXI4d2tNX1AzREx3M081QXN3eW5xVjZEcTZxSVhiWjJYY1Y0ZnJtN3NWMlpVclhzS0hONFlLUjVvREw1NlVjWWtXT1JIV19DZUNVcnF3UkF0WmVYYzAxcWNMeXdadndhNWh5QdIBckFVX3lxTE5iQlpKRVFDUXI4d2tNX1AzREx3M081QXN3eW5xVjZEcTZxSVhiWjJYY1Y0ZnJtN3NWMlpVclhzS0hONFlLUjVvREw1NlVjWWtXT1JIV19DZUNVcnF3UkF0WmVYYzAxcWNMeXdadndhNWh5QQ?oc=5",
+    "feed": "정책",
+    "domain": "newspenguin.com",
+    "matched": "국내 원자력 보도"
+  },
+  "4f40142734eadf40": {
+    "features": {
+      "event_type": "project_milestone",
+      "korea_relevance": 0,
+      "market_materiality": 3,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 3
+    },
+    "importance": "must_read",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "newbuild",
+      "finance"
+    ],
+    "countries": [
+      "FR",
+      "EU"
+    ],
+    "article_type": "corporate",
+    "title_kr": "프랑스 전력공사, 첫 EPR2 원전 6기 건설 최종 투자 결정 승인",
+    "summary": "프랑스 전력공사 이사회는 728억 유로 규모의 첫 EPR2 원전 6기 건설에 대한 최종 투자 결정을 만장일치로 승인했다.",
+    "detail": "프랑스 전력공사(EDF) 이사회는 2020년 가격 기준 72.8억 유로(약 789억 달러) 규모로 추산되는 프랑스 최초의 EPR2 원전 6기 건설에 대한 최종 투자 결정을 만장일치로 승인했다. 이번 결정은 펜리, 그라블린, 부제이 원전 부지에 각각 2기씩의 신규 원전 유닛을 건설하는 계획을 포함한다. 펜리 1호기의 가동 목표 시점은 2038년으로 설정되었으며, 후속 원전은 12~18개월 간격으로 상업 운전에 진입할 예정이다. 자금 조달 패키지에는 예금공고기금을 통한 공공 대출과 40년간 MWh당 약 100유로의 차액 계약(CfD)이 포함된다. 프랑스 원자력정책위원회는 유럽연합 집행위원회와의 국가 지원 승인에 관한 원칙적 합의가 2027년 초 공식화될 것으로 예상했다.",
+    "implication": "유럽 최대 규모의 신규 원전 프로그램이 구체적인 금융 패키지와 함께 본궤도에 오르며 대규모 원자력 인프라 투자 모멘텀을 형성하고 있다.",
+    "why_important": "유럽 최대 원전사인 EDF가 789억 달러 규모의 EPR2 원전 6기 건설을 최종 승인하며 대규모 국가 단위 원자력 투자 실행력을 입증한 중대 산업 사건이다.",
+    "open_question": "유럽연합 집행위원회의 국가 지원 승인 공식화 시점은 2027년 초로 예정되어 있다",
+    "open_question_source": "article_text",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#EPR2",
+      "#EDF",
+      "#프랑스원전"
+    ],
+    "related_reports": [],
+    "event_date": "2038-12-31",
+    "event_date_type": "scheduled",
+    "event_date_precision": "year",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "EDF Board Backs Investment In France’s First Six EPR2 Reactors",
+    "link": "https://www.nucnet.org/news/edf-board-backs-investment-in-france-s-first-six-epr2-reactors-12-5-2026",
+    "feed": "정책",
+    "domain": "nucnet.org",
+    "matched": "NucNet"
+  },
+  "185018b809883773": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 0,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [],
+    "countries": [
+      "FR"
+    ],
+    "article_type": "news",
+    "title_kr": "프랑스 이시레물리노, 청사 통합",
+    "summary": "프랑스 이시레물리노 지역에서 공공 부지를 통합하는 행정 개편이 진행됐다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "Sécurité : Issy-les-Moulineaux regroupe ses forces au sein d'un bâtiment unique",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcXEzTC1CX21DN2Q0OVAxMGttQ2MxTjV6a3lseURzOGFLeTZ5V0Z3NHdicExWcVozbHhRZWozQ2swWnJUUzQyU0ZpVE5Idm4zM3pkV1JxcHFpTHBCVlVKMUwyaGY3bDc1czRybVdSSnlVSFVCekYxQnNyOW8xS2IzeEFuWnlyN2I1ejkwcXprLW1sRVVxN2JLZjZIaV9VWDdjQjdYVEhfaWNMZEg3NGNlaS1GLTRBYkxnVnU5YW5iak14anQ1cWo4WU9lQUgzNnc?oc=5",
+    "feed": "정책",
+    "domain": "lesechos.fr",
+    "matched": "Les Échos 원자력"
+  },
+  "b83b032a575467bb": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 1,
+      "market_materiality": 3,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 3
+    },
+    "importance": "must_read",
+    "section": "smr",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "smr",
+      "security_trade"
+    ],
+    "countries": [
+      "RO",
+      "US"
+    ],
+    "article_type": "corporate",
+    "title_kr": "루마니아 뉴클레아레렉트리카, 도이체슈티 SMR 프로젝트서 뉴스케일 파트너십 철회",
+    "summary": "루마니아 국영 원전 운영사 뉴클레아레렉트리카는 합의된 필수 조건을 충족하지 못한 뉴스케일과의 도이체슈티 SMR 프로젝트 파트너십을 종료했다.",
+    "detail": "루마니아 국영 원전 운영사 SN 뉴클레아레렉트리카(SNN)는 구 석탄화력발전소 부지인 도이체슈티에서 추진 중인 소형모듈원자로(SMR) 프로젝트를 미국 기술과 파트너와 함께 계속 진행하되, 기존 파트너였던 뉴스케일 파워와의 협력은 종료한다고 밝혔다. SNN은 뉴스케일이 프로젝트 이행을 위해 합의된 필수 조건을 충족하지 못했다고 설명했다. 도이체슈티 프로젝트는 77MWe 규모의 뉴스케일 모듈 6기를 탑재한 VOYGR-6 발전소를 건설하는 사업으로 올해 초 조건부 승인을 받은 바 있다. SNN은 기술적·경제적·상업적으로 타당한 SMR 프로젝트를 추진하기 위해 파트너십을 재평가했다고 강조했다.",
+    "implication": "글로벌 SMR 시장의 선두 주자였던 뉴스케일이 계약 조건 불이행으로 루마니아 사업에서 배제되면서 민간 SMR 프로젝트의 상용화 리스크가 부각되었다.",
+    "why_important": "루마니아 국영사가 뉴스케일과의 핵심 SMR 프로젝트 파트너십을 공식 파기함에 따라 초기 상업용 SMR 시장의 판도와 계약 이행 신뢰성에 중대한 타격이 발생했다.",
+    "open_question": "뉴클레아레렉트리카가 대체할 새로운 미국 파트너와 최종 구체적 계약 조건은 아직 확정되지 않았다",
+    "open_question_source": "article_text",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#뉴스케일",
+      "#뉴클레아레렉트리카",
+      "#루마니아SMR"
+    ],
+    "related_reports": [],
+    "event_date": "2025-12-09",
+    "event_date_type": "announcement",
+    "event_date_precision": "day",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "Nuclearelectrica cuts ties with NuScale for Romanian reactor project",
+    "link": "https://www.ans.org/news/2026-12-11/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project",
+    "feed": "정책",
+    "domain": "ans.org",
+    "matched": "ANS Nuclear Newswire"
+  },
+  "c006ddf919ce26cd": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 3
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "security_trade",
+      "fuel_cycle"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "policy",
+    "title_kr": "이재명 대통령, G20 순방 계기 한미 핵잠·농축재처리 협의 재개 주목",
+    "summary": "이재명 대통령의 G20 정상회의 순방을 앞두고, 한미 양국이 핵추진잠수함 건조 및 우라늄 농축·재처리 등 안보 현안 협의를 신속히 재개하기로 했다.",
+    "detail": "이재명 대통령은 미국 마이애미에서 열리는 G20 정상회의 참석차 북·남미 순방길에 오른다. 이번 순방 기간 트럼프 미국 대통령과의 정상회담 개최 여부가 주목되는 가운데, 양국 간 안보 현안 협의 재개가 핵심 의제로 떠올랐다. 위성락 국가안보실장은 워싱턴 특파원 간담회에서 한미 조인트팩트시트 상의 핵추진잠수함 건조 및 사용후핵연료 농축·재처리 분야 협의를 신속히 재개하기로 했다고 밝혔다. 지난해 10월 합의 이후 경제 현안 등으로 지연됐던 안보 협의가 가속화될지 관심이 모아진다.",
+    "implication": "한미 간 핵연료주기 권한 및 핵추진잠수함 관련 안보 협의가 재추동되면서 원자력 정책실의 핵심 정책 과제와 직결된 외교적 돌파구 마련이 시도되고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한미정상회담",
+      "#핵연료주기",
+      "#농축재처리"
+    ],
+    "related_reports": [],
+    "event_date": "2025-12-13",
+    "event_date_type": "scheduled",
+    "event_date_precision": "day",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "G20 향하는 李대통령…美와 안보 현안 진전 이뤄낼까",
+    "link": "https://www.segye.com/newsView/20261211513879?OutUrl=naver",
+    "feed": "정책",
+    "domain": "segye.com",
+    "matched": "사용후핵연료"
+  },
+  "82fea6e31e6cc7fa": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market",
+      "newbuild"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "analysis",
+    "title_kr": "제12차 전기본 반영 앞둔 원전 공론화…전력수요 증가 배경과 쟁점",
+    "summary": "정부가 반도체 클러스터 등 3대 메가프로젝트에 따른 전력수요 증가에 대응해 제12차 전력수급기본계획에 반영할 원전 비중을 결정하기 위한 공론화에 착수했다.",
+    "detail": "정부는 용인·광주 반도체 클러스터 등 3대 메가프로젝트 추진으로 급증할 전력수요에 대응하기 위해 원전 역할과 비중을 다루는 시민참여단 숙의토론을 진행 중이다. 이번 공론화는 2040년 전체 발전량 중 원전 비중의 적절한 범위를 묻고, 2041년 이후 원전의 방향성을 정하는 것을 목표로 한다. 신규 부지 선정이나 계속운전 여부는 직접 결정하지 않으며, 결과는 현재 수립 중인 제12차 전력수급기본계획(2026~2040년)에 반영된다. 다만 과거 신고리 5·6호기 때와 달리 사회적 논쟁이 확산되지 않고 있으며 정부의 사전 방향성 설정에 대한 의구심도 제기된다.",
+    "implication": "대규모 전력수요에 직면한 정부가 전력수급기본계획 수립을 앞두고 원전 비중의 사회적 수용성을 확보하려 하나, 논의의 한계와 갈등 요인이 상존하고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#전력수급기본계획",
+      "#원전공론화",
+      "#전력수요"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "“이런 걸 하고 있었어?”…‘흥행 저조’ 원전 공론화, 뭘 결정하나",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWUURxVHdqUnphcnNnaFJQZ19idUlRLXF3Mk5vdjZSTlVUTk50dHZIXzlzbWRLa0Z4eE5zdGhNVGE3c0FJc0pQU25JbWxiSl80WWxyUE5mM3NkNGEzRS1N?oc=5",
+    "feed": "정책",
+    "domain": "khan.co.kr",
+    "matched": "국내 원자력 보도"
+  },
+  "63065435308fce7a": {
+    "features": {
+      "event_type": "contract_award",
+      "korea_relevance": 3,
+      "market_materiality": 3,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 3
+    },
+    "importance": "must_read",
+    "section": "khnp",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "newbuild",
+      "security_trade"
+    ],
+    "countries": [
+      "BG",
+      "US"
+    ],
+    "article_type": "corporate",
+    "title_kr": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약 체결…본계약 2027년 연기",
+    "summary": "현대건설이 불가리아 코즐로두이 7·8호기 원전 추가 설계 계약을 체결했으나, 본계약 체결 시점은 2027년으로 연기됐다.",
+    "detail": "불가리아 에너지부는 사업 시행사인 코즐로두이 원전 신규설비 법인과 미국 웨스팅하우스, 현대건설이 기존 엔지니어링 용역 계약의 추가 합의서에 서명했다고 밝혔다. 이번 계약은 웨스팅하우스의 1100MW급 AP1000 원자로 설계에 현장 특성과 유럽 규제·안전 기준을 반영하기 위한 것으로, 터빈발전기 공급업체 선정 및 관련 설비 설계 작업이 포함됐다. 한편 사업 일정은 조정되어 본공사 계약은 2027년, 착공은 2031년으로 늦춰졌으며, 7호기와 8호기는 각각 2038년 말과 2039년 말 가동을 목표로 하고 있다.",
+    "implication": "현대건설의 해외 대형원전 시공 참여가 구체화되고 있으나 현지 인허가 및 설비 최적화 과정에서 전체 프로젝트 일정이 지연되는 양상을 보이고 있다.",
+    "why_important": "현대건설이 참여하는 불가리아 코즐로두이 AP1000 원전 프로젝트의 추가 설계가 체결된 동시에 본계약 및 가동 일정이 2027년 이후로 공식 연기된 중요 사업 동향이다.",
+    "open_question": "불가리아 코즐로두이 원전 추가 설계 용역의 정확한 계약 금액은 아직 공개되지 않았다",
+    "open_question_source": "article_text",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#현대건설",
+      "#코즐로두이원전",
+      "#AP1000"
+    ],
+    "related_reports": [],
+    "event_date": "2027-12-31",
+    "event_date_type": "scheduled",
+    "event_date_precision": "year",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "현대건설, 불가리아 원전 설계 추가 계약…내년 본계약 추진",
+    "link": "https://www.kpinews.kr/newsView/1065567616673078",
+    "feed": "정책",
+    "domain": "kpinews.kr",
+    "matched": "원전 부지 선정"
+  },
+  "70e8b3a8c2001404": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 3
+    },
+    "importance": "must_read",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "security_trade",
+      "regulation"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "정부, 팀코리아 갈등 방지 위한 '원전수출진흥법' 이달 발의 추진",
+    "summary": "정부는 해외 원전 사업 내 국내 기업 간 갈등 방지와 중재를 위해 중립적 전문가 분쟁조정위원회를 담은 '원전수출진흥법'을 이달 발의할 예정이다.",
+    "detail": "원전 수출 체계를 정비하기 위한 원전수출진흥법이 이달 발의될 전망이다. 최근 체코 두코바니 원전 시공계약 협상 과정에서 한수원과 대우건설 등 팀코리아 내 기업 간 이견으로 마찰이 빚어진 데 따른 조치다. 정부가 마련한 법안 초안에는 수출지원 방안뿐만 아니라 정부의 관리·중재 기능을 강화하는 내용이 포함됐다. 산업부는 원전 수출 공공기관이 대규모 차입·투자나 수출계약 체결 등 주요 의사결정 시 정부와 사전 협의를 거치도록 감독권을 신설하고, 중립적 전문가들이 참여하는 분쟁조정위원회를 설치해 기업 간 이해관계를 조율할 법적 기반을 마련할 방침이다. 정부는 연내 발의 후 내년 상반기 제정을 목표로 하고 있다.",
+    "implication": "해외 원전 수주전에서 반복된 컨소시엄 내부 갈등을 차단하기 위해 정부가 법적 중재 권한과 사전 통제 장치를 제도화하는 중대한 정책 전환점이다.",
+    "why_important": "해외 원전 프로젝트에서 컨소시엄 내 기업 간 이해충돌과 계약 불발이 반복됨에 따라 정부가 법적 분쟁조정위원회와 감독권을 신설하는 원전수출진흥법 입법에 착수한 제도적 전환점이다.",
+    "open_question": "원전수출진흥법의 구체적인 국회 통과 및 최종 제정 시점은 아직 확정되지 않았다",
+    "open_question_source": "article_text",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#원전수출진흥법",
+      "#팀코리아",
+      "#산업통상부"
+    ],
+    "related_reports": [],
+    "event_date": "2026-06-30",
+    "event_date_type": "scheduled",
+    "event_date_precision": "month",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+    "link": "https://www.yna.co.kr/view/AKR20261211175600003?input=1195m",
+    "feed": "정책",
+    "domain": "yna.co.kr",
+    "matched": "원자력진흥위원회"
+  },
+  "f675c6b12ed53714": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 1,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "STX엔진, ABB와 AI 데이터센터 비상전원 시장 공략 협력",
+    "summary": "STX엔진이 ABB와 손잡고 AI 데이터센터 전력 인프라 시장 공략에 나선다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "STX엔진·ABB, AI 데이터센터 비상전원 시장 공략 '맞손'",
+    "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91379",
+    "feed": "정책",
+    "domain": "industrynews.co.kr",
+    "matched": "데이터센터 전력"
+  },
+  "3a3e0165922d3746": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 1,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai",
+      "power_market",
+      "security_trade"
+    ],
+    "countries": [
+      "US",
+      "CN"
+    ],
+    "article_type": "report",
+    "title_kr": "맥쿼리, 美 반도체 규제 여파로 중국 3사 투자 삭감 및 데이터센터 전망 하향",
+    "summary": "미국의 대중국 반도체 규제와 전력망 제약이 겹치면서 맥쿼리가 중국 대형 클라우드사의 설비투자 전망치를 대폭 하향 조정했다.",
+    "detail": "미국의 첨단 인공지능 칩 수출 통제 강화로 동남아시아 데이터센터의 가동률 상승이 지연되는 가운데, 맥쿼리 에쿼티 리서치는 바이트댄스와 알리바바, 텐센트의 2028년 합산 설비투자 전망치를 54% 낮췄다. 중국의 2030년 데이터센터 용량 전망치도 50기가와트에서 44기가와트로 줄었다. 연산 칩 조달 난항과 미국 전력망 제약이 겹치면서 글로벌 AI 인프라 투자 축은 투기적 데이터센터 증설에서 전력 송전과 에너지 저장 분야로 이동하고 있다.",
+    "implication": "미국의 반도체 통제와 전력망 제약이 맞물려 글로벌 데이터센터 투자가 위축되는 한편 전력 인프라 및 송전 설비 중심으로 투자 수요가 재편되고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#전력망",
+      "#AI인프라"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "美 반도체 규제에 중국 3사 투자 54% 삭감, 동남아 데이터센터 가동 늦춘...",
+    "link": "https://www.g-enews.com/view.php?ud=202612120944079062fbbec65dfb_1",
+    "feed": "정책",
+    "domain": "g-enews.com",
+    "matched": "데이터센터 전력"
+  },
+  "f44b025965d60449": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 1,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "기술",
+    "topics": [],
+    "countries": [
+      "KR",
+      "CN"
+    ],
+    "article_type": "news",
+    "title_kr": "삼성·SK, 차세대 낸드 적층 기술로 중국 추격 대응",
+    "summary": "삼성전자와 SK하이닉스가 차세대 고적층 낸드 기술을 앞세워 중국 메모리 업체의 추격에 대응하고 있다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "기술 추격 나서는 중국…삼성·SK, 차세대 낸드 확보 속도",
+    "link": "https://www.newstopkorea.com/ko-kr/articles/49411",
+    "feed": "정책",
+    "domain": "newstopkorea.com",
+    "matched": "데이터센터 전력"
+  },
+  "9e2ccff5a7f88fff": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 1,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "두산그룹 5세 오너가 박상수·박상우 상무 승진",
+    "summary": "두산그룹 오너가 5세인 박상수, 박상우 씨가 ㈜두산 상무로 승진하며 신사업 및 반도체 사업을 맡는다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "두산가 5세 사촌 나란히 상무 승진…박상수는 웨이퍼, 박상우는 신사업",
+    "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371869",
+    "feed": "정책",
+    "domain": "ftoday.co.kr",
+    "matched": "데이터센터 전력"
+  },
+  "f51434b428ddd20f": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "newbuild",
+      "security_trade"
+    ],
+    "countries": [
+      "KR",
+      "CZ"
+    ],
+    "article_type": "news",
+    "title_kr": "산업부 장관, 체코 제1부총리 면담 및 두코바니 원전 이행점검 재확인",
+    "summary": "김정관 산업통상부 장관이 방한한 체코 제1부총리를 만나 두코바니 원전 이행점검 등 원전 협력 의지를 재확인했다.",
+    "detail": "김정관 산업통상부 장관은 올해 대미 투자 등 통상 현안의 고비를 넘기며 12차례 국외 출장을 소화한 가운데, 귀국 직후 한국을 방문한 체코 제1부총리를 만나 두코바니 원전 이행점검을 비롯한 양국 간 원전 협력 의지를 재확인했다. 한편 과기정통부의 'K-문샷' 예산은 국회 논의 과정에서 20% 가까이 삭감되는 진통을 겪었다.",
+    "implication": "정부가 고위급 외교 채널을 가동해 체코와의 원전 협력 이행 상황을 직접 관리하며 후속 계약의 안정성을 뒷받침하고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#산업통상부",
+      "#체코원전",
+      "#원전협력"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "[세종만사]수능 응원에 서버 멈춘 기후부 '온라인 숲' 한 달 새 10만명 방...",
+    "link": "https://www.etnews.com/20261211000325",
+    "feed": "정책",
+    "domain": "etnews.com",
+    "matched": "두코바니 원전"
+  },
+  "46401418bec801ec": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai",
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "대우건설, 이온과 모듈러 데이터센터 전력·냉각 설비 표준화 추진",
+    "summary": "대우건설이 설비 전문기업 이온과 업무협약을 맺고 모듈러 데이터센터의 전력 및 냉각 설비 표준화와 시공 기술 개발에 나선다.",
+    "detail": "대우건설은 설비 전문기업 이온과 모듈러 데이터센터 사업 협력을 위한 업무협약을 체결했다. 양사는 대우건설의 데이터센터 설계·시공 경험과 이온의 전력·냉각 설비 제작 기술을 결합해 표준모델을 공동 개발하기로 했다. 건물 골조는 PC 공법을 적용하고, 전력·냉각 설비는 스키드 모듈 형태로 조립해 현장 설치 절차를 표준화할 계획이다. 대우건설은 AI 산업 성장으로 데이터센터의 신속한 구축과 시공 효율성이 중요해짐에 따라 관련 사업 기회를 적극 발굴할 방침이다.",
+    "implication": "건설사들이 AI 데이터센터 수요 급증에 대응해 전력 및 냉각 설비의 모듈화 기술 확보와 표준화 구축에 주력하고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#대우건설",
+      "#데이터센터",
+      "#모듈러건축"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "대우건설, 이온과 데이터센터 전력·냉각 설비 모듈화 추진",
+    "link": "http://www.dailypop.kr/news/articleView.html?idxno=105702",
+    "feed": "정책",
+    "domain": "dailypop.kr",
+    "matched": "데이터센터 전력"
+  },
+  "606d9101491945b6": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [
+      "security_trade"
+    ],
+    "countries": [
+      "US",
+      "SA"
+    ],
+    "article_type": "policy",
+    "title_kr": "도널드 트럼프 미 대통령, 사우디아라비아 원자력 지원 보류 및 이스라엘 수교 연계",
+    "summary": "도널드 트럼프 미국 대통령이 사우디아라비아와의 원자력 협정 최종 발효를 보류하고 이스라엘과의 수교를 우선 요구했다.",
+    "detail": "미 고위 당국자는 트럼프 대통령이 사우디의 아브라함 협정 가입이 선행되지 않으면 미·사우디 간 원자력 협정을 최종 확정할 수 없다는 입장을 고수하고 있다고 밝혔다. 크리스 라이트 미 에너지부 장관과 사우디 에너지부 장관은 지난 7월 30년짜리 원자력 협정에 서명했으나, 트럼프 대통령은 이스라엘과의 관계 정상화를 조건으로 내걸었다. 이에 따라 오는 14일 예정되었던 협정의 공식 발효가 불확실해졌으며, 민주당은 새 의회에서 기술 이전 제한 방안을 검토하고 있다.",
+    "implication": "사우디의 아브라함 협정 가입 여부가 양국 민간 원자력 협력의 최종 성사 여부를 가르는 핵심 변수로 작용하고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#사우디원전",
+      "#미사우디협정",
+      "#아브라함협정"
+    ],
+    "related_reports": [],
+    "event_date": "2026-12-14",
+    "event_date_type": "scheduled",
+    "event_date_precision": "day",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "트럼프, 빈살만에 약속한 원전 지원 보류…\"이스라엘 수교부터\"",
+    "link": "https://www.yna.co.kr/view/AKR20261212025200009?input=1195m",
+    "feed": "정책",
+    "domain": "yna.co.kr",
+    "matched": "사우디 원전"
+  },
+  "ce2881d81a9395a0": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 1,
+      "market_materiality": 2,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "영국 네오클라우드 기업 엔스케일, 모나크 데이터센터 부지 매각 검토",
+    "summary": "영국 네오클라우드 기업 엔스케일이 자금난으로 모나크 데이터센터 부지 매각을 검토하고 있다.",
+    "detail": "영국 네오클라우드 기업 엔스케일이 총투자금 690억 달러가 필요한 모나크 데이터센터 프로젝트의 자금 부족으로 핵심 부지 매각을 검토하고 있다. 앤트로픽과의 임대계약 수준에 불과한 자금 확보 상황에서 MS와의 계약이 무산되며 네오클라우드 업계 전반의 신뢰 위기가 고조되고 있다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#AI인프라"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "엔스케일, 690억달러 데이터센터 자금난…핵심 부지 매각 검토",
+    "link": "https://www.sedaily.com/article/20125891",
+    "feed": "정책",
+    "domain": "sedaily.com",
+    "matched": "데이터센터 전력"
+  },
+  "9b570d9998990d17": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 1,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "기술",
+    "topics": [
+      "datacenter_ai",
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "analysis",
+    "title_kr": "슈나이더일렉트릭, AI 데이터센터 경쟁력으로 통합 인프라 운영 강조",
+    "summary": "슈나이더일렉트릭의 폴 타이어 부사장이 AI 데이터센터의 경쟁력으로 전력과 냉각을 아우르는 통합 인프라 운영의 중요성을 강조했다.",
+    "detail": "슈나이더일렉트릭의 폴 타이어 AI 에코시스템 부사장은 SK텔레콤 뉴스룸 인터뷰에서 AI 국가 경쟁력이 컴퓨팅 용량뿐만 아니라 전력, 냉각, 운영 안정성을 묶는 통합 인프라 역량에 의해 좌우된다고 밝혔다. 데이터센터 공급이 AI 수요를 따라가지 못하는 상황에서 초기 설계 단계부터 전력과 냉각 요건을 함께 고려하는 통합 설계의 필요성을 언급했다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#AI인프라",
+      "#전력냉각"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-12T02:04:37.940105+00:00",
+    "title": "\"AI 경쟁력, 데이터센터 용량보다 운영이 좌우\"",
+    "link": "https://zdnet.co.kr/view?no=20261212110241",
+    "feed": "정책",
+    "domain": "zdnet.co.kr",
     "matched": "데이터센터 전력"
   }
 }
