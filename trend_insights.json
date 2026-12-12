@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12T10:11:56.568370+09:00",
+ "generated_at": "2026-12-12T21:17:23.896742+09:00",
  "window": "7d",
  "items": [
   {
    "keyword": "데이터센터",
-   "count_now": 137,
+   "count_now": 145,
    "count_prev": 127,
-   "direction": "미국 내에서는 금리 인상과 자금 조달난, 규제로 인해 AI 데이터센터 건설 프로젝트가 중단되거나 지연되는 반면, 국내에서는 GS그룹의 동해 AI 데이터센터 착공과 KT의 분산 거점 구축 등 인프라 투자가 진행되는 양상이 공존한다.",
+   "direction": "미국과 중국 등지에서 AI 데이터센터 건설 프로젝트가 자금난, 규제, 전력망 제약으로 인해 중단되거나 지연되는 양상을 보이고 있다. 이와 동시에 국내 기업들은 모듈러 데이터센터 전력 및 냉각 설비 표준화 등 관련 사업 협력을 추진하고 있다.",
    "evidence": [
     {
      "hash": "207c50f06231c328",
@@ -15,30 +15,42 @@
      "date": "2026-12-12"
     },
     {
-     "hash": "23be5d1d06a35e6b",
-     "title_kr": "GS그룹, 동해 AI 데이터센터 착공…안정적 전력 공급이 핵심 변수",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=357147",
-     "date": "2026-12-11"
+     "hash": "3a3e0165922d3746",
+     "title_kr": "맥쿼리, 美 반도체 규제 여파로 중국 3사 투자 삭감 및 데이터센터 전망 하향",
+     "url": "https://www.g-enews.com/view.php?ud=202612120944079062fbbec65dfb_1",
+     "date": "2026-12-12"
     },
     {
-     "hash": "4b89aa6beb486e8a",
-     "title_kr": "미국 연준 25bp 금리 인상 단행…자금 조달난 속 AI 데이터센터 잇단 건설 중단",
-     "url": "https://www.mt.co.kr/world/2026/12/11/2026121111173841534",
-     "date": "2026-12-11"
+     "hash": "46401418bec801ec",
+     "title_kr": "대우건설, 이온과 모듈러 데이터센터 전력·냉각 설비 표준화 추진",
+     "url": "http://www.dailypop.kr/news/articleView.html?idxno=105702",
+     "date": "2026-12-12"
+    },
+    {
+     "hash": "260f4dffa3b409a6",
+     "title_kr": "대우건설, 이온과 모듈러 데이터센터 사업화 업무협약 체결",
+     "url": "http://www.popcornnews.net/news/articleView.html?idxno=143860",
+     "date": "2026-12-12"
+    },
+    {
+     "hash": "a11c98ed3cd196a6",
+     "title_kr": "미국 텍사스주, 대형 AI 데이터센터 계통연계 11GW 탈락 및 연방 의회 모라토리엄 발의",
+     "url": "https://www.eroun.net/news/articleView.html?idxno=98741",
+     "date": "2026-12-12"
     }
    ]
   },
   {
    "keyword": "SMR",
-   "count_now": 136,
+   "count_now": 137,
    "count_prev": 140,
-   "direction": "미국 텍사스주가 첨단 원자력 기금 및 파일럿 플랜트 보조금을 배정하고 프랑스 뉴클레오가 실증로 건설을 결정하는 등 각국에서 SMR 및 첨단 원자력 프로젝트가 추진되는 가운데, 루마니아 도이체슈티 프로젝트에서는 파트너 교체가 추진되는 등 사업별로 상반된 움직임이 나타난다.",
+   "direction": "국내외 주요 기업들이 SMR 및 원자력 신사업 추진과 투자를 확대하는 가운데, 해외 일부 프로젝트에서는 파트너십 교체나 계약 재검토 움직임이 동시에 나타나고 있다.",
    "evidence": [
     {
-     "hash": "ecc63426a4088a68",
-     "title_kr": "뉴클레오, 프랑스 노장쉬르센에 고속로 실증로 및 MOX 공장 건설 결정",
-     "url": "https://www.world-nuclear-news.org/articles/newcleo-to-build-both-mox-plant-and-demonstration-reactor-at-nogent",
-     "date": "2026-12-11"
+     "hash": "c63d9f0082de7f12",
+     "title_kr": "두산그룹, 오너 5세 임원 승진 및 SMR·에너지 신사업 육성",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=357269",
+     "date": "2026-12-12"
     },
     {
      "hash": "0e8e02e4b3ac9c18",
@@ -47,29 +59,41 @@
      "date": "2026-12-11"
     },
     {
-     "hash": "92a8d13c703509b7",
-     "title_kr": "미국 텍사스주, 첨단 원자력 기금 공모에 16억 달러 수요 몰려 3억 4,500만 달러 지원 확정",
-     "url": "https://www.powermag.com/texas-first-advanced-nuclear-grant-round-draws-1-66b-in-demand-awards-up-to-345m",
+     "hash": "1af030f452a5522a",
+     "title_kr": "뉴스케일파워, 루마니아 도이체스티 SMR 프로젝트 현황 발표",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdE5VZ0s4bWRJak9aMGVnY05FX2dNVzZOX0JkVFVoWTRCTnl6NzdxSmVzeks4QWs5djJiQTBvOHoyUVVvSjllZGIzektpSjdTOUdBNjVpT3lkdmVSX2NTNjRQRHo1aDg0SFEzSjFUZWdmYk9ZYlAxSkVNSjFyQ25JdFg5WU9IUWNocWJUMi1vY0JNQ2x2RzJaZmszdzkzOUxHSTgtNV93?oc=5",
      "date": "2026-12-11"
     },
     {
-     "hash": "d12637046e0dd09b",
-     "title_kr": "미국 테레스트리얼 에너지, 텍사스주 보조금 790만 달러 확보해 SMR 파일럿 플랜트 추진",
-     "url": "https://www.theguru.co.kr/news/article.html?no=110956",
+     "hash": "f9a182d8948546a3",
+     "title_kr": "삼성증권, 두산에너빌리티 대형 원전·SMR 발주 임박 수혜 진단",
+     "url": "https://www.fnnews.com/news/202612110904195682",
      "date": "2026-12-11"
     }
    ]
   },
   {
    "keyword": "한수원",
-   "count_now": 120,
+   "count_now": 123,
    "count_prev": 66,
-   "direction": "한국수력원자력은 체코 두코바니 원전 사업의 이행을 위해 매달 장관급 협의체에 참여하고 추가 수주를 모색하는 한편, 국내에서는 화천군 수상태양광 사업 및 중소기업 금융지원 협약 등 지역 상생 및 동반성장 행보를 이어가고 있다.",
+   "direction": "한국수력원자력은 체코 두코바니 원전 건설 사업의 차질 없는 이행을 위해 장관급 협의체 운영과 1조 1500억 원 규모의 협력을 추진하고 있으며, 추가 수주 모색에도 나서고 있다. 또한 국내에서는 지자체와의 신재생에너지 및 지역 상생 사업을 병행하고 있다.",
    "evidence": [
     {
      "hash": "e063d5cce644311e",
      "title_kr": "산업통상부, 제4차 한·체코 장관급 두코바니 이행점검 협의체 개최 및 13건 협약 체결",
      "url": "https://www.segye.com/newsView/20261210515961?OutUrl=naver",
+     "date": "2026-12-12"
+    },
+    {
+     "hash": "cdb615d3a0e55082",
+     "title_kr": "한국수력원자력, 체코 두코바니 원전 계기로 1조1500억원 규모 협력 추진",
+     "url": "https://www.etoday.co.kr/news/view/2659366",
+     "date": "2026-12-12"
+    },
+    {
+     "hash": "5c8c7ab6aafc9d3c",
+     "title_kr": "한국수력원자력, 체코 두코바니 원전 건설 차질 없는 추진 및 제3국 협력 재확인",
+     "url": "https://www.donga.com/news/article/all/20261210/135176613/1",
      "date": "2026-12-12"
     },
     {
@@ -79,24 +103,24 @@
      "date": "2026-12-11"
     },
     {
-     "hash": "643a5ce5e3f27034",
-     "title_kr": "한국수력원자력, 체코 두코바니 이어 테믈린 원전 추가 수주 모색",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/11/ZXZXRKJ36RA6XB2RZYIKNBXX5Y",
+     "hash": "9aabde9c287ecf90",
+     "title_kr": "산업통상부·체코 산업부, 두코바니 원전 차질 없는 추진 위해 매달 장관급 협의체 가동",
+     "url": "https://www.donga.com/news/Economy/article/all/20261210/135179694/2",
      "date": "2026-12-11"
     },
     {
-     "hash": "692a9176dcf5229b",
-     "title_kr": "한국수력원자력, 한국자산관리공사와 원전 공급망 중소기업 금융지원 협약 체결",
-     "url": "http://www.e-platform.net/news/articleView.html?idxno=107808",
+     "hash": "643a5ce5e3f27034",
+     "title_kr": "한국수력원자력, 체코 두코바니 이어 테믈린 원전 추가 수주 모색",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/11/ZXZXRKJ36RA6XB2RZYIKNBXX5Y",
      "date": "2026-12-11"
     }
    ]
   },
   {
    "keyword": "전력망",
-   "count_now": 54,
+   "count_now": 60,
    "count_prev": 53,
-   "direction": "노후 전력망 교체 수요와 데이터센터 확충에 힘입어 대형 변압기의 대미 수출이 최대치를 기록하고 하와이 전력망 현대화 대출이 승인된 반면, 국내에서는 동서울변환소 증설 반대 투표 부결과 고창·장성 지역의 상생 모델 추진 등 전력망 건설 수용성 관련 움직임이 동시에 전개된다.",
+   "direction": "노후 전력망 교체 수요와 대형 변압기 수출 증가가 이어지는 한편, 데이터센터 급증에 따른 전력망 병목현상과 계통연계 탈락 사례가 미국과 영국 등에서 발생하고 있다. 이에 대응하여 AI를 활용한 전력 흐름 최적화 기술과 인프라 비용 분담 논의가 이루어지고 있다.",
    "evidence": [
     {
      "hash": "c6bba4625836b020",
@@ -105,30 +129,36 @@
      "date": "2026-12-12"
     },
     {
-     "hash": "893d348b6f467c8c",
-     "title_kr": "기후부, 고창·장성과 전력망 건설 연계 상생발전 모델 추진 및 주민 간담회 개최",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=375968",
-     "date": "2026-12-11"
+     "hash": "4d4961332552b5ee",
+     "title_kr": "구글 딥마인드, 전력망 병목현상 밀리초 단위로 해소하는 AI 모델 공개",
+     "url": "https://www.aitimes.kr/news/articleView.html?idxno=43196",
+     "date": "2026-12-12"
     },
     {
-     "hash": "77c0479ab3aec0d2",
-     "title_kr": "기후부, 하남 동서울변환소 증설사업 협의서안 주민투표 부결 발표",
-     "url": "http://www.e-platform.net/news/articleView.html?idxno=107827",
-     "date": "2026-12-11"
+     "hash": "c0e1425706ad331d",
+     "title_kr": "IEA, 파리 본부서 에너지·AI 플랫폼 첫 회의 개최…전력 인프라 비용 분담 논의",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2124034",
+     "date": "2026-12-12"
     },
     {
-     "hash": "5884dd902a814398",
-     "title_kr": "(OFFICIAL) 미국 에너지부, 하와이 전력망 신뢰성 강화 위해 하와이안 일렉트릭에 30억 달러 대출 승인",
-     "url": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
-     "date": "2026-12-10"
+     "hash": "a11c98ed3cd196a6",
+     "title_kr": "미국 텍사스주, 대형 AI 데이터센터 계통연계 11GW 탈락 및 연방 의회 모라토리엄 발의",
+     "url": "https://www.eroun.net/news/articleView.html?idxno=98741",
+     "date": "2026-12-12"
+    },
+    {
+     "hash": "5c6dad71ff65c0d7",
+     "title_kr": "영국 전력망 노후화 및 용량 부족으로 데이터센터 전력 공급 차질",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
+     "date": "2026-12-12"
     }
    ]
   },
   {
    "keyword": "체코원전",
-   "count_now": 51,
+   "count_now": 53,
    "count_prev": 25,
-   "direction": "한국과 체코는 두코바니 원전 사업의 차질 없는 이행을 위해 매달 장관급 협의체를 가동하고 내년 4월 인허가 신청 일정을 유지하기로 합의했으며, 한수원은 5·6호기 시운전정비공사 계약 체결과 함께 추가 수주 가능성을 모색하고 있다.",
+   "direction": "한국과 체코 양국 정부는 장관급 이행점검 협의체를 매달 가동하여 두코바니 신규 원전 건설을 차질 없이 추진하기로 합의했다. 양국은 시운전정비공사 계약 체결 및 13건의 협력 협약을 맺으며 본격적인 사업 실행 단계에 돌입했다.",
    "evidence": [
     {
      "hash": "e063d5cce644311e",
@@ -137,15 +167,21 @@
      "date": "2026-12-12"
     },
     {
-     "hash": "bffa92e5fca9b4b8",
-     "title_kr": "한-체코, 두코바니 원전 인허가 신청 일정 유지 및 1조 1500억 원 규모 협약 체결",
-     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329546",
+     "hash": "f51434b428ddd20f",
+     "title_kr": "산업부 장관, 체코 제1부총리 면담 및 두코바니 원전 이행점검 재확인",
+     "url": "https://www.etnews.com/20261211000325",
+     "date": "2026-12-12"
+    },
+    {
+     "hash": "9aabde9c287ecf90",
+     "title_kr": "산업통상부·체코 산업부, 두코바니 원전 차질 없는 추진 위해 매달 장관급 협의체 가동",
+     "url": "https://www.donga.com/news/Economy/article/all/20261210/135179694/2",
      "date": "2026-12-11"
     },
     {
-     "hash": "b9183cf3f65b6517",
-     "title_kr": "체코 정부, 시공사 계약 불발에도 한수원·한국 정부 신뢰 재확인",
-     "url": "https://www.seoul.co.kr/news/economy/2026/12/11/20261211029001?wlog_tag3=naver",
+     "hash": "bffa92e5fca9b4b8",
+     "title_kr": "한-체코, 두코바니 원전 인허가 신청 일정 유지 및 1조 1500억 원 규모 협약 체결",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329546",
      "date": "2026-12-11"
     },
     {
@@ -160,7 +196,7 @@
    "keyword": "주민수용성",
    "count_now": 46,
    "count_prev": 19,
-   "direction": "송전망 및 변전소 건설 지연 문제를 해소하기 위해 정부와 한전이 전력망 건설 지원금을 활용한 주민 소득 공유형 '계통햇빛소득마을' 협약을 고창과 장성에서 추진하는 등 지역 상생 모델이 확산되는 흐름을 보이고 있다.",
+   "direction": "전력망 및 발전시설 건설 과정에서 지역 주민의 수용성을 높이기 위해 정부와 한전이 주민 참여형 태양광 수익 공유 모델인 '계통햇빛소득마을' 협약을 추진하고 있다.",
    "evidence": [
     {
      "hash": "893d348b6f467c8c",
@@ -172,6 +208,12 @@
      "hash": "8c9ddd7b5b3134f3",
      "title_kr": "기후부·한전, 전북 고창군서 '계통햇빛소득마을' 1호 추진 협약 체결",
      "url": "https://www.naeil.com/news/read/612016",
+     "date": "2026-12-11"
+    },
+    {
+     "hash": "4f974373cdb776a2",
+     "title_kr": "기후부, 고창·장성 전력망 건설 연계 지역 상생발전 모델 추진",
+     "url": "https://www.mediapen.com/news/view/1144058",
      "date": "2026-12-11"
     },
     {
