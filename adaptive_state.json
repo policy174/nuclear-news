@@ -1196,14 +1196,6 @@
       "type": "plant",
       "until": "2026-11-13T00:32:29.369235+00:00"
     },
-    "타보로공장에": {
-      "new_articles": 0,
-      "reason": "성과 없음",
-      "retired_at": "2026-10-13T20:30:08.047458+00:00",
-      "term": "타보로 공장에",
-      "type": "plant",
-      "until": "2026-10-27T20:30:08.047458+00:00"
-    },
     "터키양국": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1324,6 +1316,14 @@
       "type": "org",
       "until": "2026-11-03T07:24:40.657545+00:00"
     },
+    "한국자산관리공사": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-12T22:17:35.966411+00:00",
+      "term": "한국자산관리공사",
+      "type": "org",
+      "until": "2026-12-26T22:17:35.966411+00:00"
+    },
     "한국자산관리공사와": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1364,6 +1364,14 @@
       "type": "org",
       "until": "2026-12-10T06:53:54.259350+00:00"
     },
+    "행정원이탈": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-12T22:17:35.966411+00:00",
+      "term": "행정원이 탈",
+      "type": "plant",
+      "until": "2026-12-26T22:17:35.966411+00:00"
+    },
     "호흐티프와북미유럽": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1382,7 +1390,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 9,
     "date": "2026-12-13"
   },
   "terms": {
@@ -1520,11 +1528,11 @@
       "expires_at": "2026-12-12T04:09:15.241709+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-12T02:05:51.616527+00:00",
+      "last_run": "2026-12-12T22:17:35.966345+00:00",
       "new_articles": 13,
       "origin": "auto",
-      "planned_at": "2026-12-12T02:05:49.686060+00:00",
-      "queries_run": 5,
+      "planned_at": "2026-12-12T22:17:33.872169+00:00",
+      "queries_run": 6,
       "query": "원자력정책위원회",
       "score": 5.5,
       "status": "promote_candidate",
@@ -1537,7 +1545,7 @@
         "2026-12-11"
       ],
       "yields": 4,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "코즐로두이": {
       "articles": 2,
@@ -1641,94 +1649,6 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
-    },
-    "한국자산관리공사": {
-      "articles": 6,
-      "created_at": "2026-12-11T16:09:03.387979+00:00",
-      "domains": [
-        "khnp.co.kr",
-        "hankooki.com",
-        "e-platform.net",
-        "energydaily.co.kr",
-        "hansbiz.co.kr",
-        "enetnews.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "khnp.co.kr",
-          "hash": "8c92972066112731",
-          "importance": "nice_to_know",
-          "title": "한국수력원자력, 한국자산관리공사와 원전 공급망 금융지원 업무협약 체결"
-        },
-        {
-          "domain": "hankooki.com",
-          "hash": "6dcc801cb5f2d1eb",
-          "importance": "nice_to_know",
-          "title": "한국수력원자력·캠코, 원전 공급망 중소·중견기업 금융지원 협약 체결"
-        },
-        {
-          "domain": "e-platform.net",
-          "hash": "692a9176dcf5229b",
-          "importance": "nice_to_know",
-          "title": "한국수력원자력, 한국자산관리공사와 원전 공급망 중소기업 금융지원 협약 체결"
-        }
-      ],
-      "expires_at": "2026-12-14T16:09:03.387979+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-12T04:24:03.030023+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-12T04:24:01.091275+00:00",
-      "queries_run": 2,
-      "query": "한국자산관리공사 원자력",
-      "score": 7.9,
-      "status": "tracking",
-      "term": "한국자산관리공사",
-      "ttl_hours": 72,
-      "type": "org",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
-    "행정원이탈": {
-      "articles": 2,
-      "created_at": "2026-12-11T16:09:03.387979+00:00",
-      "domains": [
-        "yna.co.kr",
-        "sbs.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "yna.co.kr",
-          "hash": "2605a844d18f7de3",
-          "importance": "must_read",
-          "title": "대만 행정원, 탈원전 폐기 국민투표 결과 반영한 환경기본법·기후법 개정안 의결"
-        },
-        {
-          "domain": "sbs.co.kr",
-          "hash": "fb4dbf968cfbb1f1",
-          "importance": "must_read",
-          "title": "타이완 행정원, 국민투표 결과 반영한 '탈원전 폐기' 법 개정안 의결"
-        }
-      ],
-      "expires_at": "2026-12-14T16:09:03.387979+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-12T04:24:03.030023+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-12T04:24:01.091275+00:00",
-      "queries_run": 2,
-      "query": "행정원이 탈 원전",
-      "score": 7.7,
-      "status": "tracking",
-      "term": "행정원이 탈",
-      "ttl_hours": 72,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     }
   },
   "version": 1
