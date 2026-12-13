@@ -251,24 +251,25 @@
  "state": {},
  "last_checked": {
   "assembly_events": {
-   "at": "2026-12-13T01:25:43+09:00",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='ampos.nanet.go.kr', port=7443): Max retries exceeded with url: /seminarScheduleListInner.do?searchGubun=cal&curPage=1&curMonth=&fileNo=&searchType=&queryText="
+   "at": "2026-12-14T01:40:52+09:00",
+   "ok": true,
+   "new": 0,
+   "parsed": 2
   },
   "kaif_calendar": {
-   "at": "2026-12-13T01:25:43+09:00",
+   "at": "2026-12-14T01:40:52+09:00",
    "ok": true,
    "new": 40,
    "parsed": 40
   },
   "kaif_notice": {
-   "at": "2026-12-13T01:25:43+09:00",
+   "at": "2026-12-14T01:40:52+09:00",
    "ok": true,
    "new": 1,
    "parsed": 6
   },
   "kns_notice": {
-   "at": "2026-12-13T01:25:43+09:00",
+   "at": "2026-12-14T01:40:52+09:00",
    "ok": true,
    "new": 1,
    "parsed": 1
