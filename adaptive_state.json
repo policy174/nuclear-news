@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 5,
+    "count": 6,
     "date": "2026-12-15"
   },
   "retired": {
@@ -1414,7 +1414,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 7,
     "date": "2026-12-15"
   },
   "terms": {
@@ -1446,6 +1446,53 @@
       "term": "산아오",
       "ttl_hours": 24,
       "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "안전보건공단": {
+      "articles": 4,
+      "created_at": "2026-12-14T23:04:13.097294+00:00",
+      "domains": [
+        "mk.co.kr",
+        "khnp.co.kr",
+        "newscj.com",
+        "todayenergy.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "mk.co.kr",
+          "hash": "6c05ecdc0a50067e",
+          "importance": "nice_to_know",
+          "title": "한수원·안전보건공단, 협력사 대상 체험형 안전교육 확대 협약 체결"
+        },
+        {
+          "domain": "khnp.co.kr",
+          "hash": "95b582dff9fc9fa5",
+          "importance": "nice_to_know",
+          "title": "한국수력원자력, 한국산업안전보건공단과 안전문화 확산 업무협약 체결"
+        },
+        {
+          "domain": "newscj.com",
+          "hash": "232933c2282cd5c6",
+          "importance": "nice_to_know",
+          "title": "한수원·안전보건공단, 중소 협력사 안전격차 해소를 위한 업무협약 체결"
+        }
+      ],
+      "expires_at": "2026-12-15T23:04:13.097294+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-14T23:04:14.009738+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-14T23:04:13.097294+00:00",
+      "queries_run": 1,
+      "query": "안전보건공단 원자력",
+      "score": 3.34,
+      "status": "tracking",
+      "term": "안전보건공단",
+      "ttl_hours": 24,
+      "type": "org",
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
