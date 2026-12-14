@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 3,
+    "count": 5,
     "date": "2026-12-15"
   },
   "retired": {
@@ -1422,7 +1422,7 @@
     }
   },
   "spent": {
-    "count": 4,
+    "count": 6,
     "date": "2026-12-15"
   },
   "terms": {
@@ -1452,6 +1452,38 @@
       "score": 3.6,
       "status": "tracking",
       "term": "산아오",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "예정2040년": {
+      "articles": 1,
+      "created_at": "2026-12-14T21:39:12.534424+00:00",
+      "domains": [
+        "sidae.com"
+      ],
+      "evidence": [
+        {
+          "domain": "sidae.com",
+          "hash": "eced633be71b94b3",
+          "importance": "must_read",
+          "title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정"
+        }
+      ],
+      "expires_at": "2026-12-15T21:39:12.534424+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-14T21:39:14.331152+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-14T21:39:12.534424+00:00",
+      "queries_run": 1,
+      "query": "예정 2040년 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "예정 2040년",
       "ttl_hours": 24,
       "type": "plant",
       "yield_days": [],
@@ -1489,6 +1521,40 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
+    },
+    "진행중이던": {
+      "articles": 1,
+      "created_at": "2026-12-14T21:39:12.534424+00:00",
+      "domains": [
+        "world-nuclear-news.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "bf1ddbd9413b4087",
+          "importance": "must_read",
+          "title": "벨기에 바트 더 베버 총리 사임으로 7기 원전 국유화 협상 중단"
+        }
+      ],
+      "expires_at": "2026-12-15T21:39:14.331152+00:00",
+      "importance": "must_read",
+      "last_result_count": 1,
+      "last_run": "2026-12-14T21:39:14.331152+00:00",
+      "new_articles": 1,
+      "origin": "auto",
+      "planned_at": "2026-12-14T21:39:12.534424+00:00",
+      "queries_run": 1,
+      "query": "진행 중이던 원전",
+      "score": 3.6,
+      "status": "extended",
+      "term": "진행 중이던",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [
+        "2026-12-15"
+      ],
+      "yields": 1,
+      "zero_streak": 0
     },
     "한국산업안전보건공단": {
       "articles": 3,
