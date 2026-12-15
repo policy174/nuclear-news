@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 3,
+    "count": 4,
     "date": "2026-12-16"
   },
   "retired": {
@@ -1430,7 +1430,7 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 10,
     "date": "2026-12-16"
   },
   "terms": {
@@ -1654,6 +1654,40 @@
         "2026-12-16"
       ],
       "yields": 3,
+      "zero_streak": 0
+    },
+    "탑재부유식": {
+      "articles": 1,
+      "created_at": "2026-12-15T22:24:17.536196+00:00",
+      "domains": [
+        "apnews.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "apnews.kr",
+          "hash": "fc9c0817a08f3fd9",
+          "importance": "must_read",
+          "title": "한화오션·한국전력기술, 해양 SMR '반디' 탑재 부유식 원전 개발 협약 체결"
+        }
+      ],
+      "expires_at": "2026-12-16T22:24:18.450739+00:00",
+      "importance": "must_read",
+      "last_result_count": 1,
+      "last_run": "2026-12-15T22:24:18.450739+00:00",
+      "new_articles": 1,
+      "origin": "auto",
+      "planned_at": "2026-12-15T22:24:17.536196+00:00",
+      "queries_run": 1,
+      "query": "탑재 부유식 원전",
+      "score": 3.6,
+      "status": "extended",
+      "term": "탑재 부유식",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [
+        "2026-12-16"
+      ],
+      "yields": 1,
       "zero_streak": 0
     }
   },
