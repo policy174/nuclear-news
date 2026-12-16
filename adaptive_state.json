@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 4,
-    "date": "2026-12-16"
+    "count": 2,
+    "date": "2026-12-17"
   },
   "retired": {
     "apr1000": {
@@ -107,14 +107,6 @@
       "term": "MTIS",
       "type": "company",
       "until": "2026-11-18T19:18:08.084168+00:00"
-    },
-    "nrc가팔리세이즈": {
-      "new_articles": 0,
-      "reason": "성과 없음",
-      "retired_at": "2026-10-17T17:43:57.848287+00:00",
-      "term": "NRC가 팔리세이즈",
-      "type": "plant",
-      "until": "2026-10-31T17:43:57.848287+00:00"
     },
     "ntd": {
       "new_articles": 0,
@@ -1414,8 +1406,8 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-16"
+    "count": 3,
+    "date": "2026-12-17"
   },
   "terms": {
     "fnpp": {
@@ -1451,12 +1443,12 @@
       ],
       "expires_at": "2026-12-18T15:14:32.732773+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 2,
-      "last_run": "2026-12-15T21:54:03.628032+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-16T18:54:18.958954+00:00",
       "new_articles": 11,
       "origin": "auto",
-      "planned_at": "2026-12-15T21:54:01.321316+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-16T18:54:16.043901+00:00",
+      "queries_run": 3,
       "query": "FNPP 원자력",
       "score": 9.7,
       "status": "extended",
@@ -1467,7 +1459,7 @@
         "2026-12-16"
       ],
       "yields": 2,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "건보공단": {
       "articles": 6,
@@ -1571,6 +1563,52 @@
       "yields": 2,
       "zero_streak": 0
     },
+    "중수로해체연구소": {
+      "articles": 3,
+      "created_at": "2026-12-16T18:54:16.043901+00:00",
+      "domains": [
+        "idaegu.com",
+        "ekn.kr",
+        "weeklytoday.com"
+      ],
+      "evidence": [
+        {
+          "domain": "idaegu.com",
+          "hash": "650225f04acdab0d",
+          "importance": "nice_to_know",
+          "title": "경주 중수로해체연구소 개소…한수원 월성 1호기 해체 기술 실증 본격화"
+        },
+        {
+          "domain": "ekn.kr",
+          "hash": "35dbdeada0d64ece",
+          "importance": "nice_to_know",
+          "title": "경주 중수로해체연구소 개소 및 로봇실증센터 착공"
+        },
+        {
+          "domain": "weeklytoday.com",
+          "hash": "f59b645c594f6dfc",
+          "importance": "nice_to_know",
+          "title": "경주시, 중수로해체연구소 개소 및 로봇실증센터 착공식 개최"
+        }
+      ],
+      "expires_at": "2026-12-17T18:54:16.043901+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-16T18:54:18.958954+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-16T18:54:16.043901+00:00",
+      "queries_run": 1,
+      "query": "중수로해체연구소 원자력",
+      "score": 3.7,
+      "status": "tracking",
+      "term": "중수로해체연구소",
+      "ttl_hours": 24,
+      "type": "org",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
     "진행중이던": {
       "articles": 1,
       "created_at": "2026-12-14T21:39:12.534424+00:00",
@@ -1639,6 +1677,38 @@
       ],
       "yields": 1,
       "zero_streak": 0
+    },
+    "혁신로드맵": {
+      "articles": 1,
+      "created_at": "2026-12-16T18:54:16.043901+00:00",
+      "domains": [
+        "mk.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "mk.co.kr",
+          "hash": "4ae6fa318e068e93",
+          "importance": "must_read",
+          "title": "과기정통부, 내년 국가전략기술 R&D에 13조7000억 투입…SMR 상용화·핵융합 로드맵 공개"
+        }
+      ],
+      "expires_at": "2026-12-17T18:54:16.043901+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-16T18:54:18.958954+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-16T18:54:16.043901+00:00",
+      "queries_run": 1,
+      "query": "혁신로드맵 원자력",
+      "score": 3.0,
+      "status": "tracking",
+      "term": "혁신로드맵",
+      "ttl_hours": 24,
+      "type": "project",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     }
   },
   "version": 1
