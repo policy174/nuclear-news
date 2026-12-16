@@ -756,22 +756,6 @@
       "type": "plant",
       "until": "2026-12-16T19:09:12.487707+00:00"
     },
-    "심사중단": {
-      "new_articles": 3,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-17T01:54:33.406937+00:00",
-      "term": "심사 중단",
-      "type": "plant",
-      "until": "2026-10-31T01:54:33.406937+00:00"
-    },
-    "심사중단된": {
-      "new_articles": 3,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-17T01:54:33.406937+00:00",
-      "term": "심사 중단된",
-      "type": "plant",
-      "until": "2026-10-31T01:54:33.406937+00:00"
-    },
     "싼아오": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -835,6 +819,14 @@
       "term": "영덕군이",
       "type": "plant",
       "until": "2026-11-09T08:25:42.153880+00:00"
+    },
+    "예정2040년": {
+      "new_articles": 1,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-16T05:23:58.890461+00:00",
+      "term": "예정 2040년",
+      "type": "plant",
+      "until": "2026-12-30T05:23:58.890461+00:00"
     },
     "외에추": {
       "new_articles": 0,
@@ -1430,7 +1422,7 @@
     }
   },
   "spent": {
-    "count": 10,
+    "count": 12,
     "date": "2026-12-16"
   },
   "terms": {
@@ -1516,14 +1508,14 @@
           "title": "건보공단, 한수원과 업무협약 체결해 내부통제 역량 강화"
         }
       ],
-      "expires_at": "2026-12-16T18:39:01.335325+00:00",
+      "expires_at": "2026-12-17T05:24:00.409904+00:00",
       "importance": "nice_to_know",
       "last_result_count": 1,
-      "last_run": "2026-12-15T18:39:01.335325+00:00",
-      "new_articles": 1,
+      "last_run": "2026-12-16T05:24:00.409904+00:00",
+      "new_articles": 2,
       "origin": "auto",
-      "planned_at": "2026-12-15T18:38:58.562067+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-16T05:23:58.890461+00:00",
+      "queries_run": 2,
       "query": "건보공단 원자력",
       "score": 4.2,
       "status": "extended",
@@ -1533,7 +1525,7 @@
       "yield_days": [
         "2026-12-16"
       ],
-      "yields": 1,
+      "yields": 2,
       "zero_streak": 0
     },
     "국민건강보험공단": {
@@ -1587,40 +1579,6 @@
       "yields": 2,
       "zero_streak": 0
     },
-    "예정2040년": {
-      "articles": 1,
-      "created_at": "2026-12-14T21:39:12.534424+00:00",
-      "domains": [
-        "sidae.com"
-      ],
-      "evidence": [
-        {
-          "domain": "sidae.com",
-          "hash": "eced633be71b94b3",
-          "importance": "must_read",
-          "title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정"
-        }
-      ],
-      "expires_at": "2026-12-16T05:09:02.513828+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-15T18:39:01.335325+00:00",
-      "new_articles": 1,
-      "origin": "auto",
-      "planned_at": "2026-12-15T18:38:58.562067+00:00",
-      "queries_run": 3,
-      "query": "예정 2040년 원전",
-      "score": 3.6,
-      "status": "extended",
-      "term": "예정 2040년",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-15"
-      ],
-      "yields": 1,
-      "zero_streak": 1
-    },
     "진행중이던": {
       "articles": 1,
       "created_at": "2026-12-14T21:39:12.534424+00:00",
@@ -1635,14 +1593,14 @@
           "title": "벨기에 바트 더 베버 총리 사임으로 7기 원전 국유화 협상 중단"
         }
       ],
-      "expires_at": "2026-12-16T18:39:01.335325+00:00",
+      "expires_at": "2026-12-17T05:24:00.409904+00:00",
       "importance": "must_read",
-      "last_result_count": 10,
-      "last_run": "2026-12-15T18:39:01.335325+00:00",
-      "new_articles": 40,
+      "last_result_count": 19,
+      "last_run": "2026-12-16T05:24:00.409904+00:00",
+      "new_articles": 59,
       "origin": "auto",
-      "planned_at": "2026-12-15T18:38:58.562067+00:00",
-      "queries_run": 3,
+      "planned_at": "2026-12-16T05:23:58.890461+00:00",
+      "queries_run": 4,
       "query": "진행 중이던 원전",
       "score": 3.6,
       "status": "promote_candidate",
@@ -1653,7 +1611,7 @@
         "2026-12-15",
         "2026-12-16"
       ],
-      "yields": 3,
+      "yields": 4,
       "zero_streak": 0
     },
     "탑재부유식": {
