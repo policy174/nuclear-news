@@ -60,6 +60,14 @@
       "type": "company",
       "until": "2026-11-22T00:32:37.302770+00:00"
     },
+    "fnpp": {
+      "new_articles": 11,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-17T19:08:51.077606+00:00",
+      "term": "FNPP",
+      "type": "company",
+      "until": "2026-12-31T19:08:51.077606+00:00"
+    },
     "genai": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1380,6 +1388,14 @@
       "type": "plant",
       "until": "2026-12-26T22:17:35.966411+00:00"
     },
+    "혁신로드맵": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-17T19:08:48.956183+00:00",
+      "term": "혁신로드맵",
+      "type": "project",
+      "until": "2026-12-31T19:08:48.956183+00:00"
+    },
     "호흐티프와북미유럽": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1398,61 +1414,10 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-18"
   },
   "terms": {
-    "fnpp": {
-      "articles": 6,
-      "created_at": "2026-12-15T15:14:32.732773+00:00",
-      "domains": [
-        "ajunews.com",
-        "joongang.co.kr",
-        "economytalk.kr",
-        "economist.co.kr",
-        "enewstoday.co.kr",
-        "khan.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "ajunews.com",
-          "hash": "18cef4e2bcdab13c",
-          "importance": "nice_to_know",
-          "title": "한화오션·한국전력기술, 부유식 원자력발전선 공동개발 협약 체결"
-        },
-        {
-          "domain": "joongang.co.kr",
-          "hash": "4c2a93b80c404b6a",
-          "importance": "nice_to_know",
-          "title": "한화오션, 한국전력기술과 해양 SMR 적용 부유식 원자력 발전선 공동개발 착수"
-        },
-        {
-          "domain": "economytalk.kr",
-          "hash": "531680dd091edb8d",
-          "importance": "nice_to_know",
-          "title": "한국전력기술, 한화오션과 해양 SMR '반디' 적용 부유식 원자력 발전선 개발 협력"
-        }
-      ],
-      "expires_at": "2026-12-18T15:14:32.732773+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-17T01:42:33.795794+00:00",
-      "new_articles": 11,
-      "origin": "auto",
-      "planned_at": "2026-12-17T01:42:31.534454+00:00",
-      "queries_run": 4,
-      "query": "FNPP 원자력",
-      "score": 9.7,
-      "status": "extended",
-      "term": "FNPP",
-      "ttl_hours": 72,
-      "type": "company",
-      "yield_days": [
-        "2026-12-16"
-      ],
-      "yields": 2,
-      "zero_streak": 2
-    },
     "건설기술연구원": {
       "articles": 5,
       "created_at": "2026-12-17T17:34:14.692734+00:00",
@@ -1584,9 +1549,12 @@
       ],
       "expires_at": "2026-12-18T17:34:14.692734+00:00",
       "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-17T19:08:51.077519+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "queries_run": 0,
+      "planned_at": "2026-12-17T19:08:48.956183+00:00",
+      "queries_run": 1,
       "query": "영흥화력 5 원전",
       "score": 3.82,
       "status": "tracking",
@@ -1595,7 +1563,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "이상시": {
       "articles": 3,
@@ -1782,14 +1750,14 @@
           "title": "벨기에 바트 더 베버 총리 사임으로 7기 원전 국유화 협상 중단"
         }
       ],
-      "expires_at": "2026-12-17T22:09:00.331542+00:00",
+      "expires_at": "2026-12-18T19:08:51.077519+00:00",
       "importance": "must_read",
-      "last_result_count": 3,
-      "last_run": "2026-12-16T22:09:00.331542+00:00",
-      "new_articles": 62,
+      "last_result_count": 7,
+      "last_run": "2026-12-17T19:08:51.077519+00:00",
+      "new_articles": 69,
       "origin": "auto",
-      "planned_at": "2026-12-16T22:08:59.266091+00:00",
-      "queries_run": 5,
+      "planned_at": "2026-12-17T19:08:48.956183+00:00",
+      "queries_run": 6,
       "query": "진행 중이던 원전",
       "score": 3.6,
       "status": "promote_candidate",
@@ -1799,42 +1767,11 @@
       "yield_days": [
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
-      "yields": 5,
+      "yields": 6,
       "zero_streak": 0
-    },
-    "혁신로드맵": {
-      "articles": 1,
-      "created_at": "2026-12-16T18:54:16.043901+00:00",
-      "domains": [
-        "mk.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "mk.co.kr",
-          "hash": "4ae6fa318e068e93",
-          "importance": "must_read",
-          "title": "과기정통부, 내년 국가전략기술 R&D에 13조7000억 투입…SMR 상용화·핵융합 로드맵 공개"
-        }
-      ],
-      "expires_at": "2026-12-17T18:54:16.043901+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-17T01:42:33.795794+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-17T01:42:31.534454+00:00",
-      "queries_run": 2,
-      "query": "혁신로드맵 원자력",
-      "score": 3.0,
-      "status": "tracking",
-      "term": "혁신로드맵",
-      "ttl_hours": 24,
-      "type": "project",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     }
   },
   "version": 1
