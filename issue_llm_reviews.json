@@ -34272,6 +34272,16 @@
       "right_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
       "same_event": false
     },
+    "0f80c2dfe2c64572--55c7b7003e46027b": {
+      "embedding_similarity": 0.8774,
+      "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "2040년 탈석탄 로드맵 발표 보도",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "기후부, 2040년까지 석탄발전 60기 폐지 로드맵 발표… 대체 설비 준공 전까지 연장 운영",
+      "same_event": true
+    },
     "0f80c2dfe2c64572--5edec3aed9034230": {
       "embedding_similarity": 0.8695,
       "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
@@ -40851,6 +40861,16 @@
       "reviewed_at": "2026-12-10T17:50:41.305875+00:00",
       "right_title": "한수원, 체코 두코바니 원전 신규 시공사 선정 절차 착수… 1조원대 공급망 협약 체결",
       "same_event": true
+    },
+    "11e1dc1a4b6616ec--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8801,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정비계약과 시공사 선정은 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 신규 시공사 선정 절차 착수… 1조원대 공급망 협약 체결",
+      "same_event": false
     },
     "11e1dc1a4b6616ec--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.8874,
@@ -81960,6 +81980,16 @@
       "reason": "냉각탑 입찰 절차와 사업 동향 보도",
       "reviewed_at": "2026-11-29T20:04:24.973180+00:00",
       "right_title": "한수원, 체코 두코바니 원전사업 속도…현지 협력체계 강화",
+      "same_event": false
+    },
+    "265d415cdf373fd8--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8822,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정비계약과 현지 점검은 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한수원 최일경 부사장, 체코 방문해 두코바니 원전 후속 계획 점검",
       "same_event": false
     },
     "265d415cdf373fd8--9b402071eda1cb63": {
@@ -125532,6 +125562,16 @@
       "right_title": "한전원자력연료, 체코 두코바니 원전 인허가 지원 검토회의 개최",
       "same_event": false
     },
+    "3c29ef67653ce0d6--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8791,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정비계약과 인허가 회의는 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한전원자력연료, 체코 두코바니 원전 인허가 지원 검토회의 개최",
+      "same_event": false
+    },
     "3c29ef67653ce0d6--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.8725,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -165222,6 +165262,16 @@
       "right_title": "두산에너빌리티, 체코 스코다JS와 협력 강화해 원전 기자재 공급 추진",
       "same_event": false
     },
+    "55ac0204140ae8e6--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8766,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 사안이 서로 다름",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS와 협력 강화해 원전 기자재 공급 추진",
+      "same_event": false
+    },
     "55ac0204140ae8e6--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.8736,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -173442,6 +173492,16 @@
       "right_title": "원안위·KINS, 체코 프라하서 두코바니 원전 규제협력 워크숍 개최",
       "same_event": false
     },
+    "59802c9e63acb7da--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8778,
+      "left_title": "두산에너빌리티, 체코 스코다JS CEO 창원공장 방문…원전 기자재 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 사안이 완전히 다름",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "same_event": false
+    },
     "59802c9e63acb7da--97a5a04f17bce1c3": {
       "embedding_similarity": 0.8522,
       "left_title": "두산에너빌리티, 체코 스코다JS CEO 창원공장 방문…원전 기자재 협력 논의",
@@ -173610,6 +173670,16 @@
       "reason": "품질 점검과 기자재 협력으로 사안 다름",
       "reviewed_at": "2026-12-09T23:13:40.325958+00:00",
       "right_title": "두산에너빌리티, 체코 스코다JS CEO 창원공장 방문…원전 기자재 협력 논의",
+      "same_event": false
+    },
+    "59802c9e63acb7da--d8c36b6bbc2a5f97": {
+      "embedding_similarity": 0.8749,
+      "left_title": "두산에너빌리티, 체코 스코다JS CEO 창원공장 방문…원전 기자재 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "CEO 방문 논의와 기자재 계약 유지",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "두산에너빌리티, 체코 두코바니 원전 5.6조원 기자재 계약 유지",
       "same_event": false
     },
     "59802c9e63acb7da--dd6c44f9639e99b1": {
@@ -178441,6 +178511,16 @@
       "reviewed_at": "2026-12-13T00:41:20.477036+00:00",
       "right_title": "한국수력원자력, 체코 두코바니 원전 건설 차질 없는 추진 및 제3국 협력 재확인",
       "same_event": true
+    },
+    "5c8c7ab6aafc9d3c--d8c36b6bbc2a5f97": {
+      "embedding_similarity": 0.8832,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 건설 차질 없는 추진 및 제3국 협력 재확인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 주체의 별개 사안",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "두산에너빌리티, 체코 두코바니 원전 5.6조원 기자재 계약 유지",
+      "same_event": false
     },
     "5c8c7ab6aafc9d3c--e063d5cce644311e": {
       "embedding_similarity": 0.8955,
@@ -201072,6 +201152,26 @@
       "right_title": "LG에너지솔루션, 북미 ESS 핵심 거점 미시간 랜싱 공장 가동",
       "same_event": false
     },
+    "6cd520def51f9603--a09842462b99dc87": {
+      "embedding_similarity": 0.8764,
+      "left_title": "한수원노조, 제12차 전기본 지연 비판 및 에너지 정책 조직 개편 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "노조 입장 발표와 국회의원 토론회",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "임이자 의원, 16일 제12차 전력수급기본계획 지연 원인 진단 토론회 개최",
+      "same_event": false
+    },
+    "6cd520def51f9603--fd905aef340742d9": {
+      "embedding_similarity": 0.8778,
+      "left_title": "임이자 의원, 제12차 전력수급기본계획 정부안 지연 원인 진단 정책토론회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국회의원 토론회와 노조 성명 발표",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한수원노조, 제12차 전기본 지연 비판 및 에너지 정책 조직 개편 촉구",
+      "same_event": false
+    },
     "6cd5fd1ca64ba667--b22752614b32b68a": {
       "embedding_similarity": 0.8546,
       "left_title": "한수원, 체코와 원자력 청정수소 사업화 기반 연구 성과 공유",
@@ -201630,6 +201730,16 @@
       "reason": "규제기관 현장점검과 인허가 회의로 다름",
       "reviewed_at": "2026-12-08T04:25:30.364347+00:00",
       "right_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--d8c36b6bbc2a5f97": {
+      "embedding_similarity": 0.8753,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 기자재 계약은 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "두산에너빌리티, 체코 두코바니 원전 5.6조원 기자재 계약 유지",
       "same_event": false
     },
     "6cf6152d97e4a307--d9fd2d533582d575": {
@@ -224972,6 +225082,16 @@
       "right_title": "'러시아판 구글' 얀덱스 데이터센터, 드론 피격으로 가동 중단",
       "same_event": true
     },
+    "7e550e1c54e101b6--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8753,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정비계약과 기자재 협력은 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS와 두코바니 원전 기자재 현지 생산 협의",
+      "same_event": false
+    },
     "7e550e1c54e101b6--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.8799,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -241032,6 +241152,26 @@
       "right_title": "국회, 안도걸 의원 대표발의 '전력망 확충 3법' 본회의 통과",
       "same_event": false
     },
+    "8c76a67de3114777--adcb04ebd5867d56": {
+      "embedding_similarity": 0.8753,
+      "left_title": "기후에너지환경부, 제12차 전력수급기본계획 수립 위한 원전 공론화 추진계획 국무회의 보고",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전 공론화 보고와 탈석탄 로드맵",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
+      "same_event": false
+    },
+    "8c76a67de3114777--c34f5f18bfe6562a": {
+      "embedding_similarity": 0.875,
+      "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 로드맵과 남동발전 연장 요청",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한국남동발전, 영흥화력 제1회처리장 석탄재 매립 기한 연장 요청",
+      "same_event": false
+    },
     "8c82c3013914f0df--ec8a2326e73cd933": {
       "embedding_similarity": 0.8418,
       "left_title": "정부, 신규 원전 건설 3개월간 공론화 추진…12차 전기본 반영",
@@ -248712,6 +248852,16 @@
       "right_title": "한수원, 신한울 3·4호기 강판콘크리트 적용 등 원전 기술 경쟁력 강화",
       "same_event": true
     },
+    "94621637a1f34eff--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8792,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 계약과 정부 간 협약은 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한·체코, 1.15조원 규모 원전 공급망 협력 체결 및 테믈린 공동 진출 모색",
+      "same_event": false
+    },
     "94621637a1f34eff--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.8895,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -252302,6 +252452,26 @@
       "right_title": "LS일렉트릭, 북미 AI 데이터센터서 1812억 원 규모 초고압 변압기 수주",
       "same_event": false
     },
+    "974dd20ad50afe4f--b075163037043d1d": {
+      "embedding_similarity": 0.8829,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정비계약 체결과 건설준비는 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한수원, 체코 두코바니 신규원전 건설 준비 본격화…현지 협력 강화",
+      "same_event": false
+    },
+    "974dd20ad50afe4f--bf869561b0df0757": {
+      "embedding_similarity": 0.876,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정비계약과 현지 협력 강화는 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한수원, 체코 두코바니 원전사업 이행 가속화 위해 현지 협력 강화",
+      "same_event": false
+    },
     "974dd20ad50afe4f--d4ef027a47e035f3": {
       "embedding_similarity": 0.8599,
       "left_title": "한국수력원자력, 체코 두코바니 원전 5·6호기 신규 시공사 사전 설명회 개최",
@@ -252322,6 +252492,16 @@
       "right_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
       "same_event": false
     },
+    "974dd20ad50afe4f--e2974c506f26aaf9": {
+      "embedding_similarity": 0.8806,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주체 및 계약 내용이 다름",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "두산에너빌리티, 스코다JS와 체코 두코바니 원전 기자재 현지 협력 강화",
+      "same_event": false
+    },
     "974dd20ad50afe4f--e6d021d7d755c16d": {
       "embedding_similarity": 0.8515,
       "left_title": "체코 부총리, 두코바니 원전 향후 6개월 핵심 경고…한수원 시공사 재선정 착수",
@@ -252330,6 +252510,16 @@
       "reason": "체코 부총리 경고와 한전KPS 계약으로 다름",
       "reviewed_at": "2026-12-16T10:18:52.807456+00:00",
       "right_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "same_event": false
+    },
+    "974dd20ad50afe4f--f60203c53a4b9604": {
+      "embedding_similarity": 0.8795,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정비계약과 시공사 설명회는 별개",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 신규 시공사 선정 사전설명회 개최… 1조원대 협력 추진",
       "same_event": false
     },
     "975146cde1cfceb8--9dac780789493824": {
@@ -310030,6 +310220,16 @@
       "reason": "대미 투자 프로젝트와 지분 인수",
       "reviewed_at": "2026-09-17T19:04:48.393362+00:00",
       "right_title": "한국, 웨스팅하우스 지분 15% 인수 추진",
+      "same_event": false
+    },
+    "f07e6779d229a7c5--f8a238233e10ee27": {
+      "embedding_similarity": 0.88,
+      "left_title": "신규 대형원전 후보지에 경북 영덕군·SMR 후보지에 부산 기장군 선정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "후보지 선정 보도와 지자체 제안",
+      "reviewed_at": "2026-12-17T05:53:16.061795+00:00",
+      "right_title": "영덕군, 천지원전 후보지 및 달산댐 연계 반도체 클러스터 유치 제안",
       "same_event": false
     },
     "f0ee3889fa691afd--f6e74a4f86b089b7": {
