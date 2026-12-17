@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 2,
+    "count": 3,
     "date": "2026-12-17"
   },
   "retired": {
@@ -211,6 +211,14 @@
       "term": "강화 효성굿스프링스",
       "type": "plant",
       "until": "2026-12-10T18:54:08.481524+00:00"
+    },
+    "건보공단": {
+      "new_articles": 2,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-17T05:39:22.005943+00:00",
+      "term": "건보공단",
+      "type": "org",
+      "until": "2026-12-31T05:39:22.005943+00:00"
     },
     "건설공사": {
       "new_articles": 3,
@@ -876,14 +884,6 @@
       "type": "plant",
       "until": "2026-12-28T15:39:35.516020+00:00"
     },
-    "원자력발전소3": {
-      "new_articles": 1,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-18T04:39:24.166001+00:00",
-      "term": "원자력발전소 3",
-      "type": "plant",
-      "until": "2026-11-01T04:39:24.166001+00:00"
-    },
     "원자력정책위원회": {
       "new_articles": 13,
       "reason": "성과 없음",
@@ -1003,14 +1003,6 @@
       "term": "전략회의를 열고",
       "type": "plant",
       "until": "2026-12-24T03:53:58.688844+00:00"
-    },
-    "전력수요대비": {
-      "new_articles": 6,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-18T02:40:24.104510+00:00",
-      "term": "전력수요 대비",
-      "type": "plant",
-      "until": "2026-11-01T02:40:24.104510+00:00"
     },
     "전력연구소": {
       "new_articles": 2,
@@ -1406,7 +1398,7 @@
     }
   },
   "spent": {
-    "count": 10,
+    "count": 12,
     "date": "2026-12-17"
   },
   "terms": {
@@ -1461,57 +1453,6 @@
       "yields": 2,
       "zero_streak": 2
     },
-    "건보공단": {
-      "articles": 6,
-      "created_at": "2026-12-15T18:38:58.562067+00:00",
-      "domains": [
-        "yna.co.kr",
-        "sentv.co.kr",
-        "akomnews.com",
-        "rapportian.com",
-        "worktoday.co.kr",
-        "newscj.com"
-      ],
-      "evidence": [
-        {
-          "domain": "yna.co.kr",
-          "hash": "957ad3770577bf0f",
-          "importance": "nice_to_know",
-          "title": "한수원·건보공단, 내부통제 역량 강화 및 적극행정 지원 업무협약 체결"
-        },
-        {
-          "domain": "sentv.co.kr",
-          "hash": "c9110c1540f0c45f",
-          "importance": "noise",
-          "title": "한수원·건보공단, 감사 역량 강화 및 AI 감사기법 발굴 업무협약 체결"
-        },
-        {
-          "domain": "akomnews.com",
-          "hash": "3110f8b3b1f77c65",
-          "importance": "noise",
-          "title": "건보공단, 한수원과 업무협약 체결해 내부통제 역량 강화"
-        }
-      ],
-      "expires_at": "2026-12-17T05:24:00.409904+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-16T19:29:57.372123+00:00",
-      "new_articles": 2,
-      "origin": "auto",
-      "planned_at": "2026-12-16T19:29:55.024633+00:00",
-      "queries_run": 3,
-      "query": "건보공단 원자력",
-      "score": 4.2,
-      "status": "extended",
-      "term": "건보공단",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [
-        "2026-12-16"
-      ],
-      "yields": 2,
-      "zero_streak": 1
-    },
     "국민건강보험공단": {
       "articles": 10,
       "created_at": "2026-12-15T15:14:32.732773+00:00",
@@ -1546,11 +1487,11 @@
       "expires_at": "2026-12-18T15:14:32.732773+00:00",
       "importance": "nice_to_know",
       "last_result_count": 0,
-      "last_run": "2026-12-16T19:29:57.372123+00:00",
+      "last_run": "2026-12-17T05:39:23.849484+00:00",
       "new_articles": 4,
       "origin": "auto",
-      "planned_at": "2026-12-16T19:29:55.024633+00:00",
-      "queries_run": 3,
+      "planned_at": "2026-12-17T05:39:22.005943+00:00",
+      "queries_run": 4,
       "query": "국민건강보험공단 원자력",
       "score": 6.9,
       "status": "extended",
@@ -1561,7 +1502,41 @@
         "2026-12-16"
       ],
       "yields": 2,
-      "zero_streak": 1
+      "zero_streak": 2
+    },
+    "준수및": {
+      "articles": 1,
+      "created_at": "2026-12-17T05:39:22.005943+00:00",
+      "domains": [
+        "chosun.com"
+      ],
+      "evidence": [
+        {
+          "domain": "chosun.com",
+          "hash": "1b73e6d2903a7b73",
+          "importance": "must_read",
+          "title": "김정관 장관, 미 상무장관 만나 관세 수준 준수 및 원전 협력 요청"
+        }
+      ],
+      "expires_at": "2026-12-18T05:39:23.849484+00:00",
+      "importance": "must_read",
+      "last_result_count": 2,
+      "last_run": "2026-12-17T05:39:23.849484+00:00",
+      "new_articles": 2,
+      "origin": "auto",
+      "planned_at": "2026-12-17T05:39:22.005943+00:00",
+      "queries_run": 1,
+      "query": "준수 및 원전",
+      "score": 3.6,
+      "status": "extended",
+      "term": "준수 및",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [
+        "2026-12-17"
+      ],
+      "yields": 1,
+      "zero_streak": 0
     },
     "중수로해체연구소": {
       "articles": 3,
