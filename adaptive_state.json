@@ -548,6 +548,14 @@
       "type": "plant",
       "until": "2026-11-05T02:57:22.436593+00:00"
     },
+    "발전량중": {
+      "new_articles": 9,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T00:53:54.011288+00:00",
+      "term": "발전량 중",
+      "type": "plant",
+      "until": "2027-01-02T00:53:54.011288+00:00"
+    },
     "방위사업청": {
       "new_articles": 6,
       "reason": "성과 없음",
@@ -1092,6 +1100,14 @@
       "type": "org",
       "until": "2026-11-03T06:39:40.454161+00:00"
     },
+    "중수로해체연구소": {
+      "new_articles": 5,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T00:53:54.011288+00:00",
+      "term": "중수로해체연구소",
+      "type": "org",
+      "until": "2027-01-02T00:53:54.011288+00:00"
+    },
     "중앙연구원": {
       "new_articles": 9,
       "reason": "기간 만료",
@@ -1438,7 +1454,7 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 12,
     "date": "2026-12-19"
   },
   "terms": {
@@ -1554,21 +1570,23 @@
       ],
       "expires_at": "2026-12-20T17:17:41.843069+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-18T17:17:44.307543+00:00",
-      "new_articles": 0,
+      "last_result_count": 1,
+      "last_run": "2026-12-19T00:53:55.890291+00:00",
+      "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-18T17:17:41.843069+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-19T00:53:54.011288+00:00",
+      "queries_run": 2,
       "query": "권고안 제출 원전",
       "score": 4.6,
-      "status": "tracking",
+      "status": "extended",
       "term": "권고안 제출",
       "ttl_hours": 48,
       "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
+      "yield_days": [
+        "2026-12-19"
+      ],
+      "yields": 1,
+      "zero_streak": 0
     },
     "규제기관에쿠오성": {
       "articles": 1,
@@ -1634,40 +1652,6 @@
       "yields": 0,
       "zero_streak": 1
     },
-    "발전량중": {
-      "articles": 1,
-      "created_at": "2026-12-17T21:44:43.792372+00:00",
-      "domains": [
-        "hankyung.com"
-      ],
-      "evidence": [
-        {
-          "domain": "hankyung.com",
-          "hash": "8cae8629dbeaa997",
-          "importance": "must_read",
-          "title": "전력수급기본계획 공론화위, 2040년 원전 비중 30~50% 권고안 제출"
-        }
-      ],
-      "expires_at": "2026-12-18T21:44:46.383086+00:00",
-      "importance": "must_read",
-      "last_result_count": 9,
-      "last_run": "2026-12-17T21:44:46.383086+00:00",
-      "new_articles": 9,
-      "origin": "auto",
-      "planned_at": "2026-12-17T21:44:43.792372+00:00",
-      "queries_run": 1,
-      "query": "발전량 중 원전",
-      "score": 3.6,
-      "status": "extended",
-      "term": "발전량 중",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-18"
-      ],
-      "yields": 1,
-      "zero_streak": 0
-    },
     "이상시": {
       "articles": 3,
       "created_at": "2026-12-17T17:34:14.692734+00:00",
@@ -1699,21 +1683,22 @@
       "expires_at": "2026-12-20T17:34:14.692734+00:00",
       "importance": "must_read",
       "last_result_count": 3,
-      "last_run": "2026-12-18T00:39:25.482057+00:00",
-      "new_articles": 6,
+      "last_run": "2026-12-19T00:53:55.890291+00:00",
+      "new_articles": 9,
       "origin": "auto",
-      "planned_at": "2026-12-18T00:39:23.836780+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-19T00:53:54.011288+00:00",
+      "queries_run": 3,
       "query": "이상 시 원전",
       "score": 7.0,
-      "status": "extended",
+      "status": "promote_candidate",
       "term": "이상 시",
       "ttl_hours": 72,
       "type": "plant",
       "yield_days": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "yields": 2,
+      "yields": 3,
       "zero_streak": 0
     },
     "장관에전달": {
@@ -1739,12 +1724,12 @@
       ],
       "expires_at": "2026-12-19T17:34:14.692734+00:00",
       "importance": "must_read",
-      "last_result_count": 6,
-      "last_run": "2026-12-18T00:39:25.482057+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-19T00:53:55.890291+00:00",
       "new_articles": 9,
       "origin": "auto",
-      "planned_at": "2026-12-18T00:39:23.836780+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-19T00:53:54.011288+00:00",
+      "queries_run": 3,
       "query": "장관에 전달 원전",
       "score": 5.3,
       "status": "extended",
@@ -1755,7 +1740,7 @@
         "2026-12-18"
       ],
       "yields": 2,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "정책권고안제출": {
       "articles": 1,
@@ -1787,55 +1772,6 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
-    },
-    "중수로해체연구소": {
-      "articles": 3,
-      "created_at": "2026-12-16T18:54:16.043901+00:00",
-      "domains": [
-        "idaegu.com",
-        "ekn.kr",
-        "weeklytoday.com"
-      ],
-      "evidence": [
-        {
-          "domain": "idaegu.com",
-          "hash": "650225f04acdab0d",
-          "importance": "nice_to_know",
-          "title": "경주 중수로해체연구소 개소…한수원 월성 1호기 해체 기술 실증 본격화"
-        },
-        {
-          "domain": "ekn.kr",
-          "hash": "35dbdeada0d64ece",
-          "importance": "nice_to_know",
-          "title": "경주 중수로해체연구소 개소 및 로봇실증센터 착공"
-        },
-        {
-          "domain": "weeklytoday.com",
-          "hash": "f59b645c594f6dfc",
-          "importance": "nice_to_know",
-          "title": "경주시, 중수로해체연구소 개소 및 로봇실증센터 착공식 개최"
-        }
-      ],
-      "expires_at": "2026-12-18T21:44:46.383086+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-18T19:24:03.684089+00:00",
-      "new_articles": 5,
-      "origin": "auto",
-      "planned_at": "2026-12-18T19:24:01.266113+00:00",
-      "queries_run": 4,
-      "query": "중수로해체연구소 원자력",
-      "score": 3.7,
-      "status": "extended",
-      "term": "중수로해체연구소",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "yields": 2,
       "zero_streak": 1
     },
     "진행중이던": {
