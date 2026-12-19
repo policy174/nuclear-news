@@ -332,6 +332,14 @@
       "type": "plant",
       "until": "2026-12-12T22:18:19.153182+00:00"
     },
+    "규제기관에쿠오성": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T22:18:14.696518+00:00",
+      "term": "규제기관에 쿠오성",
+      "type": "plant",
+      "until": "2027-01-02T22:18:14.696518+00:00"
+    },
     "그어": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1084,6 +1092,14 @@
       "type": "plant",
       "until": "2026-11-19T19:08:56.882094+00:00"
     },
+    "정책권고안제출": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T22:18:14.696518+00:00",
+      "term": "정책권고안 제출",
+      "type": "plant",
+      "until": "2027-01-02T22:18:14.696518+00:00"
+    },
     "정책자문위원회": {
       "new_articles": 1,
       "reason": "성과 없음",
@@ -1251,6 +1267,14 @@
       "term": "콘스텔레이션 8개",
       "type": "plant",
       "until": "2026-11-13T00:32:29.369235+00:00"
+    },
+    "쿠오성": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T22:18:14.696518+00:00",
+      "term": "쿠오성",
+      "type": "plant",
+      "until": "2027-01-02T22:18:14.696518+00:00"
     },
     "탑재부유식": {
       "new_articles": 1,
@@ -1514,38 +1538,6 @@
       "yields": 1,
       "zero_streak": 1
     },
-    "규제기관에쿠오성": {
-      "articles": 1,
-      "created_at": "2026-12-18T21:32:05.700272+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "bf197f383061ad63",
-          "importance": "must_read",
-          "title": "대만 전력공사, 쿠오성 원전 2기 운영허가 연장 및 재가동 신청"
-        }
-      ],
-      "expires_at": "2026-12-19T21:32:05.700272+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-19T19:39:02.262236+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-19T19:39:00.348317+00:00",
-      "queries_run": 2,
-      "query": "규제기관에 쿠오성 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "규제기관에 쿠오성",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "이상시": {
       "articles": 3,
       "created_at": "2026-12-17T17:34:14.692734+00:00",
@@ -1594,70 +1586,6 @@
       ],
       "yields": 3,
       "zero_streak": 1
-    },
-    "정책권고안제출": {
-      "articles": 1,
-      "created_at": "2026-12-18T21:32:05.700272+00:00",
-      "domains": [
-        "epnews.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "epnews.co.kr",
-          "hash": "7b26a695cb81ca96",
-          "importance": "must_read",
-          "title": "원전 공론화위원회, 2040년 원전 비중 30~50% 확대 정책권고안 제출"
-        }
-      ],
-      "expires_at": "2026-12-19T21:32:05.700272+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-19T19:39:02.262236+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-19T19:39:00.348317+00:00",
-      "queries_run": 2,
-      "query": "정책권고안 제출 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "정책권고안 제출",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
-    "쿠오성": {
-      "articles": 1,
-      "created_at": "2026-12-18T21:32:05.700272+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "bf197f383061ad63",
-          "importance": "must_read",
-          "title": "대만 전력공사, 쿠오성 원전 2기 운영허가 연장 및 재가동 신청"
-        }
-      ],
-      "expires_at": "2026-12-19T21:32:05.700272+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-19T20:50:08.236683+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-19T20:50:05.414211+00:00",
-      "queries_run": 2,
-      "query": "쿠오성 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "쿠오성",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     }
   },
   "version": 1
