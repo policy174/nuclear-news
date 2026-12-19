@@ -259955,5 +259955,417 @@
     "feed": "SMR",
     "domain": "straightnews.co.kr",
     "matched": "SMR"
+  },
+  "41f2490817602c15": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "must_read",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [
+      "power_market",
+      "security_trade"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "policy",
+    "title_kr": "미국 에너지부, 인디애나주 석탄발전소 2곳 가동 유지 긴급명령 발동",
+    "summary": "미국 에너지부가 전력망 신뢰성 확보와 정전 위험 방지를 위해 인디애나주 석탄발전소 2곳의 계속 가동을 지시하는 긴급명령을 발동했다.",
+    "detail": "크리스 라이트 미국 에너지부 장관은 중서부 지역의 안정적이고 저렴한 전력 공급을 보장하기 위해 인디애나주의 샤퍼 및 컬리 석탄발전소 가동을 유지하는 긴급명령을 발동했다. 이번 조치로 당초 2025년 말 폐쇄될 예정이던 950메가와트(MW) 이상의 석탄화력 발전 용량이 유지된다. 북인디애나 공공서비스회사와 센터포인트 에너지, 미드컨티넨탈 독립계통운영자(MISO)는 해당 발전기들이 가동 가능한 상태를 유지하도록 조치해야 한다. MISO는 전력 수요를 충족하고 비용을 최소화하기 위해 경제 급전을 시행하도록 지시받았다.",
+    "implication": "급증하는 전력 수요와 계통 신뢰성 위기에 대응해 행정명령으로 화력발전 폐쇄를 유예시킨 조치다.",
+    "why_important": "미국 연방정부가 계통 신뢰성 확보를 위해 퇴역 예정인 대규모 화력발전소의 가동 유지를 직접 명령한 규제·정책적 중요 사안이다.",
+    "open_question": "긴급명령에 따른 발전소의 구체적인 의무 가동 연장 기간은 아직 확정되지 않았다.",
+    "open_question_source": "article_text",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#미국에너지부",
+      "#전력계통신뢰성",
+      "#석탄발전유지"
+    ],
+    "related_reports": [],
+    "event_date": "2025-12-31",
+    "event_date_type": "deadline",
+    "event_date_precision": "year",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "Trump Administration Keeps Indiana Coal Electric Generating Units Operating to Support Grid Reliability",
+    "link": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
+    "feed": "정책",
+    "domain": "energy.gov",
+    "matched": "DOE"
+  },
+  "113ae39f8c56ba16": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 1,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "KB자산운용, 코리아 AI 데이터센터 관련 상장지수펀드(ETF) 상품 소개",
+    "summary": "KB자산운용이 AI 데이터센터와 전력 등 관련 기업에 투자하는 RISE 코리아AI데이터센터TOP10 ETF 상품을 소개했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#AI데이터센터",
+      "#ETF"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "[이주의 상장ETF] 데이터센터·코스닥·은행채·회사채·나스닥·메모리...",
+    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003771",
+    "feed": "정책",
+    "domain": "chosun.com",
+    "matched": "데이터센터 전력"
+  },
+  "0373456c51fb0fca": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 3
+    },
+    "importance": "must_read",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [
+      "security_trade",
+      "fuel_cycle"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "policy",
+    "title_kr": "한미 정상, 마러라고 회담서 핵추진잠수함 및 원자력협정 개정 협의 가속화 합의",
+    "summary": "이재명 대통령과 트럼프 미국 대통령이 마러라고 정상회담에서 핵추진잠수함 및 원자력협정 개정 안보 협의 재개에 공감했다.",
+    "detail": "이재명 대통령은 G20 순방 일정을 마치고 귀국하는 길에 트럼프 미국 대통령의 사저인 마러라고에서 한미 정상회담을 가졌다. 두 정상은 중단됐던 핵추진잠수함 등 안보 협의 재개와 무역적자 해소 방안을 논의했다. 이 대통령은 핵추진잠수함 도입과 원자력협정 개정에서 실질적 진전을 이루기 위해 협의를 가속화해달라고 요청했다. 트럼프 대통령도 안보 협의 재개 필요성에 공감하며 내년 초 실질적 진전을 위한 동력을 확보했다고 청와대가 밝혔다.",
+    "implication": "한미 정상 차원에서 원자력협정 개정 및 핵추진잠수함 안보 협의 재개가 공식화되며 내년 초 실질적 논의의 기틀이 마련됐다.",
+    "why_important": "한미 양국 정상이 직접 원자력협정 개정과 핵추진잠수함 협의 재개를 공식화한 최상위 정책 결정 사항이다.",
+    "open_question": "내년 초 재개될 안보 협의의 구체적인 일자와 협상 테이블 구성은 아직 확정되지 않았다.",
+    "open_question_source": "article_text",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한미정상회담",
+      "#원자력협정개정",
+      "#핵추진잠수함"
+    ],
+    "related_reports": [],
+    "event_date": "2026-12-20",
+    "event_date_type": "occurrence",
+    "event_date_precision": "day",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "\"핵잠 추진 동력 확보\"‥이 대통령 오늘 귀국길",
+    "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001837_37012.html",
+    "feed": "정책",
+    "domain": "imbc.com",
+    "matched": "한미 원자력협정"
+  },
+  "5ee47044c4f659b9": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [],
+    "countries": [
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "AMD·마벨테크놀로지, AI 반도체 시장 성장 경쟁 본격화",
+    "summary": "인공지능 데이터센터 시장에서 연산 성능과 전력 효율을 무기로 AMD와 마벨테크놀로지가 성장 경쟁을 본격화하고 있다.",
+    "detail": "글로벌 인공지능 반도체 시장에서 엔비디아와 브로드컴의 구도를 위협할 주자로 AMD와 마벨테크놀로지가 주목받고 있다. AI 인프라 확장이 연산장치뿐만 아니라 서버용 프로세서와 맞춤형 반도체, 광통신 장비로 다변화되면서 두 기업의 사업 기회가 확대되고 있다. AMD는 서버용 CPU와 GPU를 결합한 종합 컴퓨팅 솔루션 공급 전략을 추진 중이다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#AI반도체",
+      "#데이터센터"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "AMD·마벨테크놀로지, AI 반도체 판도 흔든다…2027년 성장 경쟁 본격화",
+    "link": "https://www.jemin.com/news/articleView.html?idxno=853422",
+    "feed": "정책",
+    "domain": "jemin.com",
+    "matched": "데이터센터 전력"
+  },
+  "477a62f43ace59a0": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 2,
+      "market_materiality": 1,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "policy",
+    "title_kr": "미국 백악관, 한미 정상회담 앞두고 한국의 알래스카 LNG 및 원전 투자 언급",
+    "summary": "미국 백악관이 한미 정상회담 홍보자료에서 한국의 대형 원전 8기 건설 및 알래스카 LNG 파이프라인 투자 계획을 명시했다.",
+    "detail": "미국 백악관은 한미 정상회담을 앞두고 배포한 홍보자료에서 한국이 알래스카 액화천연가스 파이프라인 건설에 500억달러 이상을 투자하고, 대형 원자력발전소 8기 건설에 최대 1200억달러를 투자한다는 내용을 담았다. 다만 해당 사업들은 한국 정부가 투자 여부와 규모를 공식 확정하지 않은 사안이다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한미정상회담",
+      "#원전투자",
+      "#알래스카LNG"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "백악관, 한미 정상회담 직전 또 '알래스카 LNG 68조 투자' 명시",
+    "link": "https://www.thepublic.kr/news/articleView.html?idxno=332331",
+    "feed": "정책",
+    "domain": "thepublic.kr",
+    "matched": "원자력 정책"
+  },
+  "01b55cafd37298f2": {
+    "features": {
+      "event_type": "research_report",
+      "korea_relevance": 1,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "report",
+    "title_kr": "한화자산운용, 2027년 ETF 투자 전략으로 전력·데이터센터 병목 지목",
+    "summary": "한화자산운용이 2027년 ETF 투자 전략을 발표하며 자금조달 및 데이터센터 전력 공급 단계의 병목 현상에 주의를 당부했다.",
+    "detail": "한화자산운용은 'S.H.E.E.P' 전략 리포트를 통해 2027년 5대 투자 축을 제시했다. AI 산업의 성장 속에서 자금조달과 데이터센터 건설, 전력 공급 등 실제 설비 구축 단계에서 발생하는 병목 현상이 시장 변동성을 키울 수 있다고 진단했다. 공급 제약에 따른 투자 지연과 수요 둔화를 구별해 기업의 재무 여력을 점검할 것을 제안했다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#전력공급병목",
+      "#데이터센터"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "한화운용, 2027년 ETF 투자전략 제안…\"반도체·인컴 등 5대 축\"",
+    "link": "http://www.bizwnews.com/news/articleView.html?idxno=155517",
+    "feed": "정책",
+    "domain": "bizwnews.com",
+    "matched": "데이터센터 전력"
+  },
+  "f2f4e0cb0531f201": {
+    "features": {
+      "event_type": "contract_award",
+      "korea_relevance": 1,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "SG",
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "삼성물산, 싱가포르서 1조 9천억 원 규모 가스복합화력발전소 단독 수주",
+    "summary": "삼성물산이 싱가포르에서 1기가와트급 가스복합화력발전소 건설공사를 단독 수주해 2030년 상업운전을 목표로 착공한다.",
+    "detail": "삼성물산은 싱가포르 3대 발전사 중 하나인 세노코 에너지가 발주한 1기가와트급 가스복합화력발전소 건설공사를 당국 승인을 조건으로 단독 수행한다. 내달 착공하여 2030년 상업운전을 목표로 진행된다. 싱가포르는 첨단산업 성장과 전력화 확산에 대응해 2031년까지 발전설비 용량을 약 26% 확충할 계획이다.",
+    "implication": "싱가포르의 전력 수요 급증에 따른 대규모 발전설비 확충 기조에 맞춰 국내 건설사가 대형 발전플랜트 수주를 성사시켰다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#복합화력발전소",
+      "#해외수주"
+    ],
+    "related_reports": [],
+    "event_date": "2030-01-01",
+    "event_date_type": "scheduled",
+    "event_date_precision": "year",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "삼성물산, 싱가포르서 1.9조 규모 복합화력발전소 건설 수주",
+    "link": "https://www.thepublic.kr/news/articleView.html?idxno=332308",
+    "feed": "정책",
+    "domain": "thepublic.kr",
+    "matched": "데이터센터 전력"
+  },
+  "5321a5d37fb82a7a": {
+    "features": {
+      "event_type": "project_milestone",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "현대차그룹, 새만금 AI 데이터센터 및 태양광 협약 체결로 10조 사업 착수",
+    "summary": "현대차그룹이 새만금 AI 데이터센터 및 태양광 발전 건립 협약을 체결하고 2027년 3월 착공에 나선다.",
+    "detail": "현대차그룹은 관계 기관 인허가 및 기반시설 협의를 거쳐 2027년 3월 AI 데이터센터를 착공하여 2029년 완공 및 정식 서비스 개시에 나설 계획이다. 이에 맞춰 시설에 필요한 전력을 공급하기 위한 태양광 발전 건립 사업도 속도를 내고 있다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#새만금AI데이터센터",
+      "#태양광발전"
+    ],
+    "related_reports": [],
+    "event_date": "2027-03-01",
+    "event_date_type": "scheduled",
+    "event_date_precision": "day",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "현대차그룹, 새만금 AIDC·태양광 협약…10조 AI 밸리 사업 본궤도",
+    "link": "https://www.thepublic.kr/news/articleView.html?idxno=332309",
+    "feed": "정책",
+    "domain": "thepublic.kr",
+    "matched": "데이터센터 전력"
+  },
+  "f336816704f957eb": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 1,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "울프 임직원, 밀양 얼음골 계곡 환경정화 활동 펼쳐",
+    "summary": "복합화력발전소 기자재 전문 제조기업 울프 임직원들이 밀양 얼음골에서 송년 모임 후 환경정화 활동을 진행했다.",
+    "detail": "산업용 난방보일러 및 에너지 화공플랜트 제조 기업인 ㈜울프 임직원들이 밀양 얼음골에서 송년 모임을 가진 뒤 천연기념물 얼음골 결빙지 주변 환경정화 활동을 펼쳤다. 이 회사는 글로벌 복합화력발전소 핵심기자재 전문 제조기업으로 2024년 한국수력원자력 유자격공급자로 등록된 바 있다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#기업활동"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-19T23:41:36.812964+00:00",
+    "title": "(주)울프 임직원, 얼음골 결빙지·주변 계곡 남몰래 대청소 \"훈훈\"",
+    "link": "https://www.fnnews.com/news/202612181515166360",
+    "feed": "정책",
+    "domain": "fnnews.com",
+    "matched": "한국수력원자력"
   }
 }
