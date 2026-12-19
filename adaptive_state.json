@@ -4,6 +4,14 @@
     "date": "2026-12-20"
   },
   "retired": {
+    "alara": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T19:39:00.348317+00:00",
+      "term": "ALARA",
+      "type": "company",
+      "until": "2027-01-02T19:39:00.348317+00:00"
+    },
     "apr1000": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -227,6 +235,14 @@
       "term": "건설공사",
       "type": "org",
       "until": "2026-11-06T03:00:33.493433+00:00"
+    },
+    "건설기술연구원": {
+      "new_articles": 1,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T19:39:00.348317+00:00",
+      "term": "건설기술연구원",
+      "type": "org",
+      "until": "2027-01-02T19:39:00.348317+00:00"
     },
     "격상되어": {
       "new_articles": 0,
@@ -499,6 +515,14 @@
       "term": "문무대왕과학연구소",
       "type": "org",
       "until": "2026-12-17T01:29:25.190834+00:00"
+    },
+    "문을열고": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T19:39:00.348317+00:00",
+      "term": "문을 열고",
+      "type": "plant",
+      "until": "2027-01-02T19:39:00.348317+00:00"
     },
     "미국기계학회": {
       "new_articles": 18,
@@ -956,6 +980,14 @@
       "type": "org",
       "until": "2026-11-13T10:39:22.897272+00:00"
     },
+    "장관에전달": {
+      "new_articles": 9,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-19T19:39:00.348317+00:00",
+      "term": "장관에 전달",
+      "type": "plant",
+      "until": "2027-01-02T19:39:00.348317+00:00"
+    },
     "장관이대미": {
       "new_articles": 6,
       "reason": "질의 횟수 소진",
@@ -1107,6 +1139,14 @@
       "term": "중인 모든",
       "type": "plant",
       "until": "2026-12-14T22:17:32.766540+00:00"
+    },
+    "진행중이던": {
+      "new_articles": 69,
+      "reason": "질의 횟수 소진",
+      "retired_at": "2026-12-19T19:39:02.262304+00:00",
+      "term": "진행 중이던",
+      "type": "plant",
+      "until": "2027-01-02T19:39:02.262304+00:00"
     },
     "진행중인": {
       "new_articles": 9,
@@ -1422,92 +1462,10 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-20"
   },
   "terms": {
-    "alara": {
-      "articles": 1,
-      "created_at": "2026-12-18T17:17:41.843069+00:00",
-      "domains": [
-        "energy.gov"
-      ],
-      "evidence": [
-        {
-          "domain": "energy.gov",
-          "hash": "4f364f994208345d",
-          "importance": "must_read",
-          "title": "미국 에너지부(DOE), 규제 정비 위해 ALARA 원칙 단계적 폐지 추진"
-        }
-      ],
-      "expires_at": "2026-12-19T17:17:41.843069+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-19T16:26:55.368896+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-19T16:26:52.396793+00:00",
-      "queries_run": 2,
-      "query": "ALARA 원자력",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "ALARA",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
-    "건설기술연구원": {
-      "articles": 5,
-      "created_at": "2026-12-17T17:34:14.692734+00:00",
-      "domains": [
-        "consumernews.co.kr",
-        "ekn.kr",
-        "inthenews.co.kr",
-        "fetv.co.kr",
-        "fnnews.com"
-      ],
-      "evidence": [
-        {
-          "domain": "consumernews.co.kr",
-          "hash": "5edb524402f3654e",
-          "importance": "nice_to_know",
-          "title": "현대차그룹, 김재영 부사장 승진시켜 SMR·수소·AIDC 등 차세대 원천기술 총괄"
-        },
-        {
-          "domain": "ekn.kr",
-          "hash": "15c34bf572ee2a75",
-          "importance": "nice_to_know",
-          "title": "현대차그룹, 김재영 부사장 승진 발령…SMR 및 차세대 에너지 기술 개발 총괄"
-        },
-        {
-          "domain": "inthenews.co.kr",
-          "hash": "e240fc3a44ae70db",
-          "importance": "noise",
-          "title": "현대차그룹, 임원 232명 인사 실시…김재영 HMG건설기술연구원장 부사장 승진"
-        }
-      ],
-      "expires_at": "2026-12-19T17:34:14.692734+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-19T16:26:55.368896+00:00",
-      "new_articles": 1,
-      "origin": "auto",
-      "planned_at": "2026-12-19T16:26:52.396793+00:00",
-      "queries_run": 3,
-      "query": "건설기술연구원 원자력",
-      "score": 4.83,
-      "status": "extended",
-      "term": "건설기술연구원",
-      "ttl_hours": 48,
-      "type": "org",
-      "yield_days": [
-        "2026-12-18"
-      ],
-      "yields": 1,
-      "zero_streak": 2
-    },
     "권고안제출": {
       "articles": 3,
       "created_at": "2026-12-18T17:17:41.843069+00:00",
@@ -1573,47 +1531,15 @@
       "expires_at": "2026-12-19T21:32:05.700272+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-18T21:32:08.158412+00:00",
+      "last_run": "2026-12-19T19:39:02.262236+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-18T21:32:05.700272+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-19T19:39:00.348317+00:00",
+      "queries_run": 2,
       "query": "규제기관에 쿠오성 원전",
       "score": 3.6,
       "status": "tracking",
       "term": "규제기관에 쿠오성",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
-    },
-    "문을열고": {
-      "articles": 1,
-      "created_at": "2026-12-18T17:17:41.843069+00:00",
-      "domains": [
-        "wikitree.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "wikitree.co.kr",
-          "hash": "9da25ceec2a25e51",
-          "importance": "must_read",
-          "title": "경주에 국내 최초 중수로해체연구소 개소 및 로봇실증센터 착공"
-        }
-      ],
-      "expires_at": "2026-12-19T17:17:41.843069+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-19T16:26:55.368896+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-19T16:26:52.396793+00:00",
-      "queries_run": 2,
-      "query": "문을 열고 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "문을 열고",
       "ttl_hours": 24,
       "type": "plant",
       "yield_days": [],
@@ -1669,47 +1595,6 @@
       "yields": 3,
       "zero_streak": 0
     },
-    "장관에전달": {
-      "articles": 2,
-      "created_at": "2026-12-17T17:34:14.692734+00:00",
-      "domains": [
-        "metroseoul.co.kr",
-        "viva100.com"
-      ],
-      "evidence": [
-        {
-          "domain": "metroseoul.co.kr",
-          "hash": "b24c125edd4ce4b1",
-          "importance": "nice_to_know",
-          "title": "원전 공론화위, 2040년 원전 비중 30~50% 권고안 장관에 전달"
-        },
-        {
-          "domain": "viva100.com",
-          "hash": "f83535f1c65fd425",
-          "importance": "must_read",
-          "title": "원전 공론화위, 2040년 원전 비중 30~50% 권고안 김성환 장관에 전달"
-        }
-      ],
-      "expires_at": "2026-12-19T17:34:14.692734+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-19T00:53:55.890291+00:00",
-      "new_articles": 9,
-      "origin": "auto",
-      "planned_at": "2026-12-19T00:53:54.011288+00:00",
-      "queries_run": 3,
-      "query": "장관에 전달 원전",
-      "score": 5.3,
-      "status": "extended",
-      "term": "장관에 전달",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-18"
-      ],
-      "yields": 2,
-      "zero_streak": 1
-    },
     "정책권고안제출": {
       "articles": 1,
       "created_at": "2026-12-18T21:32:05.700272+00:00",
@@ -1727,11 +1612,11 @@
       "expires_at": "2026-12-19T21:32:05.700272+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-18T21:32:08.158412+00:00",
+      "last_run": "2026-12-19T19:39:02.262236+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-18T21:32:05.700272+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-19T19:39:00.348317+00:00",
+      "queries_run": 2,
       "query": "정책권고안 제출 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1740,44 +1625,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
-    },
-    "진행중이던": {
-      "articles": 1,
-      "created_at": "2026-12-14T21:39:12.534424+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "bf1ddbd9413b4087",
-          "importance": "must_read",
-          "title": "벨기에 바트 더 베버 총리 사임으로 7기 원전 국유화 협상 중단"
-        }
-      ],
-      "expires_at": "2026-12-18T19:08:51.077519+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-18T19:24:03.684089+00:00",
-      "new_articles": 69,
-      "origin": "auto",
-      "planned_at": "2026-12-18T19:24:01.266113+00:00",
-      "queries_run": 7,
-      "query": "진행 중이던 원전",
-      "score": 3.6,
-      "status": "promote_candidate",
-      "term": "진행 중이던",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "yields": 6,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "쿠오성": {
       "articles": 1,
