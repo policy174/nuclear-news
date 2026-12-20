@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 1,
-    "date": "2026-12-20"
+    "count": 0,
+    "date": "2026-12-21"
   },
   "retired": {
     "alara": {
@@ -307,6 +307,14 @@
       "term": "국민건강보험공단",
       "type": "org",
       "until": "2026-12-31T21:44:46.383185+00:00"
+    },
+    "권고안제출": {
+      "new_articles": 1,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-20T15:39:04.620855+00:00",
+      "term": "권고안 제출",
+      "type": "plant",
+      "until": "2027-01-03T15:39:04.620855+00:00"
     },
     "규모ap1000": {
       "new_articles": 0,
@@ -1478,8 +1486,8 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-20"
+    "count": 2,
+    "date": "2026-12-21"
   },
   "terms": {
     "개인정보가유출되었으나": {
@@ -1516,54 +1524,6 @@
       "yields": 1,
       "zero_streak": 0
     },
-    "권고안제출": {
-      "articles": 3,
-      "created_at": "2026-12-18T17:17:41.843069+00:00",
-      "domains": [
-        "livebiz.today",
-        "khan.co.kr",
-        "chosun.com"
-      ],
-      "evidence": [
-        {
-          "domain": "livebiz.today",
-          "hash": "38e81d5a0ea78070",
-          "importance": "nice_to_know",
-          "title": "원전 공론화위, 2040년 전력수요 30~50% 원전 충당 권고안 제출"
-        },
-        {
-          "domain": "khan.co.kr",
-          "hash": "a3bb64aadf7d6701",
-          "importance": "nice_to_know",
-          "title": "원전 공론화위, 2040년 전력수요 연동 원전 비중 30~50% 권고안 제출"
-        },
-        {
-          "domain": "chosun.com",
-          "hash": "8bda26badadcc554",
-          "importance": "nice_to_know",
-          "title": "원전 공론화위, 2040년 전력수요 30~50% 원전 충당 권고안 제출"
-        }
-      ],
-      "expires_at": "2026-12-20T17:17:41.843069+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-20T03:19:16.656101+00:00",
-      "new_articles": 1,
-      "origin": "auto",
-      "planned_at": "2026-12-20T03:19:14.716966+00:00",
-      "queries_run": 4,
-      "query": "권고안 제출 원전",
-      "score": 4.6,
-      "status": "extended",
-      "term": "권고안 제출",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-19"
-      ],
-      "yields": 1,
-      "zero_streak": 2
-    },
     "이상시": {
       "articles": 3,
       "created_at": "2026-12-17T17:34:14.692734+00:00",
@@ -1592,14 +1552,14 @@
           "title": "원전공론화위, 2040년 전력수요 750TWh 이상 시 원전 비중 30~50% 권고"
         }
       ],
-      "expires_at": "2026-12-20T17:34:14.692734+00:00",
+      "expires_at": "2026-12-21T15:39:04.620759+00:00",
       "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-20T03:19:16.656101+00:00",
-      "new_articles": 9,
+      "last_result_count": 1,
+      "last_run": "2026-12-20T15:39:04.620759+00:00",
+      "new_articles": 10,
       "origin": "auto",
-      "planned_at": "2026-12-20T03:19:14.716966+00:00",
-      "queries_run": 5,
+      "planned_at": "2026-12-20T15:39:03.116773+00:00",
+      "queries_run": 6,
       "query": "이상 시 원전",
       "score": 7.0,
       "status": "promote_candidate",
@@ -1608,10 +1568,11 @@
       "type": "plant",
       "yield_days": [
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-21"
       ],
-      "yields": 3,
-      "zero_streak": 2
+      "yields": 4,
+      "zero_streak": 0
     }
   },
   "version": 1
