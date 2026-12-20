@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-20T10:49:20.620132+09:00",
+ "generated_at": "2026-12-21T07:48:05.508297+09:00",
  "window": "7d",
  "items": [
   {
    "keyword": "데이터센터",
    "count_now": 156,
-   "count_prev": 143,
-   "direction": "AI 인프라 확장으로 인한 전력 수요 급증에 대응하여 미국 내 데이터센터 전력 공급을 위한 가스발전소 건설 승인과 비트코인 채굴 기업들의 전력망 확보 및 AI 전환 사례가 이어지고 있다. 이와 동시에 전력 부족과 인허가 제약에 따른 인프라 구축 지연 리스크가 부각되는 모습이다.",
+   "count_prev": 151,
+   "direction": "국내외에서 AI 인프라 확산에 따른 대규모 전력 수요와 냉각수 사용 문제로 신규 건립 추진 및 전력망 승인 사례가 이어지고 있다.",
    "evidence": [
     {
-     "hash": "1daea8d48a2c96ea",
-     "title_kr": "테라울프, 켄터키 AI 데이터센터 1GW 전력 공급 대가로 전기료 보조 제안",
-     "url": "https://www.wikitree.co.kr/articles/1184708",
-     "date": "2026-12-20"
+     "hash": "854ab22c34fcaf2a",
+     "title_kr": "전남 장성 첨단3지구 '장성 파인데이터센터' 공사 본격화…2028년 상반기 가동 목표",
+     "url": "http://www.gjdream.com/news/articleView.html?idxno=675252",
+     "date": "2026-12-21"
+    },
+    {
+     "hash": "3fcdc7b308ce99d6",
+     "title_kr": "무안 오룡지구 AI 데이터센터 건립 추진에 주민 반발 확산",
+     "url": "http://www.gjdream.com/news/articleView.html?idxno=675254",
+     "date": "2026-12-21"
+    },
+    {
+     "hash": "78c7d5c1c416c52f",
+     "title_kr": "AI 데이터센터 물 사용량 산정 논란 속 냉각 방식 규제 정비 필요성 제기",
+     "url": "http://www.e2news.com/news/articleView.html?idxno=337291",
+     "date": "2026-12-21"
     },
     {
      "hash": "81c0f7dc8d2ee36a",
      "title_kr": "코어사이언티픽, 텍사스 전력망에서 1.4GW 전력 승인 및 AI 데이터센터 전환 가속",
      "url": "https://www.jemin.com/news/articleView.html?idxno=853378",
      "date": "2026-12-20"
-    },
-    {
-     "hash": "0b8c8c7fd5475165",
-     "title_kr": "미국 AI 데이터센터용 가스발전소 계획 76% 급증…온실가스 우려 제기",
-     "url": "https://www.dt.co.kr/article/12101440",
-     "date": "2026-12-20"
-    },
-    {
-     "hash": "78028f9a4feb11ba",
-     "title_kr": "미국 루이지애나 당국, 메타 AI 데이터센터용 가스발전 설비 7기 승인",
-     "url": "http://coinreaders.com/280049",
-     "date": "2026-12-20"
-    },
-    {
-     "hash": "16e9cf86f651213a",
-     "title_kr": "엔비디아, 데이터센터 자금조달 차질 및 전력 부족 리스크 경고",
-     "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38963",
-     "date": "2026-12-19"
     }
    ]
   },
   {
    "keyword": "SMR",
-   "count_now": 118,
-   "count_prev": 130,
-   "direction": "미국과 폴란드 등 해외에서는 석탄화력발전소 및 원전 부지를 활용한 SMR 도입 프로젝트와 예비허가 신청이 추진되고 있다. 국내에서는 공기업과 민간 기업들이 해양 SMR 부유식 발전선 개발 및 관련 사업 조직 정비를 통해 에너지 기반 확장에 나서고 있다.",
+   "count_now": 127,
+   "count_prev": 128,
+   "direction": "미국 내 아마존의 원전 부지 SMR 투자 추진과 함께 국내 한화오션의 해양 SMR 부유식 발전선 개발 협약 체결 등 기술 상용화와 협력이 다변화되고 있다.",
    "evidence": [
+    {
+     "hash": "51f0359e2997633b",
+     "title_kr": "아마존, 미국 비버밸리 원전에 SMR 12기 건설 투자 추진",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfYTZuRTdSWkF1QVhjbU9fWFRyaG5sMjlWcXZBZDByUzRhbHRTbTBnU3lfbEpONE94S2x4RVBHemptcWdMY2xwcmxoS3k0dTQzRU9DaW1kcGQ1ZnVCY3ctTGtvc2o?oc=5",
+     "date": "2026-12-21"
+    },
     {
      "hash": "8078430a4655b2ef",
      "title_kr": "아마존, 비스트라 에너지 비버밸리 원전 부지 X-Energy SMR 도입 추진",
@@ -57,59 +57,73 @@
      "title_kr": "한화오션, 한국전력기술과 '반디' SMR 적용 부유식 원자력 발전선 공동개발 협약 체결",
      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318039",
      "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "keyword": "한미정상회담",
+   "count_now": 104,
+   "count_prev": 5,
+   "direction": "이재명 대통령과 도널드 트럼프 미국 대통령이 마러라고 회담을 갖고 핵추진 잠수함 및 우라늄 농축·재처리 관련 협의를 가속화하기로 합의했다.",
+   "evidence": [
+    {
+     "hash": "5a9da718ed8b403a",
+     "title_kr": "한미 정상, 핵추진 잠수함 및 원자력 협정 개정 실무협상 재개 합의",
+     "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292751.html",
+     "date": "2026-12-20"
     },
     {
-     "hash": "3b0fa193d6290c3b",
-     "title_kr": "울산시, 2026년 시정 결산…부유식 해상풍력·수소·SMR로 에너지 기반 확장",
-     "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075540",
-     "date": "2026-12-18"
+     "hash": "cabdef3792da2d1e",
+     "title_kr": "한미 정상, 마러라고 회담서 핵추진잠수함·원자력 분야 안보협력 논의",
+     "url": "http://kor.theasian.asia/archives/426658",
+     "date": "2026-12-20"
     },
     {
-     "hash": "4116324bbce28fb0",
-     "title_kr": "폴란드 신토스, 퐁트누프 석탄화력발전소 부지에 SMR 6기 건설 예비허가 신청",
-     "url": "https://www.ans.org/news/2026-12-17/article-8674/european-nuclear-power-news-from-poland-belgium-the-netherlands",
-     "date": "2026-12-18"
+     "hash": "0373456c51fb0fca",
+     "title_kr": "한미 정상, 마러라고 회담서 핵추진잠수함 및 원자력협정 개정 협의 가속화 합의",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001837_37012.html",
+     "date": "2026-12-20"
     }
    ]
   },
   {
    "keyword": "한수원",
-   "count_now": 97,
-   "count_prev": 119,
-   "direction": "한국수력원자력은 체코와 사우디 등 대형 프로젝트를 넘어 국내외에서 해상풍력 사업 협약 체결과 신재생에너지 협력을 이어가고 있다. 또한 원전 건설 현장의 AI 로보틱스 훈련 도입과 자체 생성형 AI 플랫폼 인증 획득 등 기술 역량 강화도 함께 이루어지고 있다.",
+   "count_now": 101,
+   "count_prev": 122,
+   "direction": "한국수력원자력은 신한울원전 2호기 계획예방정비에 착수하고 자체 AI 플랫폼 인증을 획득하는 한편, 사이버 공격으로 임직원 개인정보가 유출되는 사건이 발생했다.",
    "evidence": [
     {
-     "hash": "2ca9827580381ca8",
-     "title_kr": "국내 공기업, 원전·전력·물관리 기술 앞세워 글로벌 해외시장 공략 가속",
-     "url": "https://www.ziksir.com/news/articleView.html?idxno=157554",
-     "date": "2026-12-19"
+     "hash": "897b2e6a1e0cd1aa",
+     "title_kr": "한국수력원자력, 사이버 공격으로 임직원 1만7천명 개인정보 유출",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001973_37012.html",
+     "date": "2026-12-21"
     },
     {
-     "hash": "801fa65184d8db57",
-     "title_kr": "한수원, 생성형 AI 플랫폼 '하이누리' ISO 42001 국제인증 획득",
-     "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94088",
-     "date": "2026-12-19"
+     "hash": "7386716e9b2b43e8",
+     "title_kr": "한국수력원자력 신한울원전 2호기, 제2차 계획예방정비 돌입",
+     "url": "https://www.seoul.co.kr/news/society/2026/12/20/20261220500029?wlog_tag3=naver",
+     "date": "2026-12-20"
     },
     {
-     "hash": "f030713d4d791f0f",
-     "title_kr": "한수원 컨소시엄, 7조원 규모 서남권 해상풍력 사업 협약 체결",
-     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505874",
-     "date": "2026-12-18"
-    },
-    {
-     "hash": "bb2bcc4e472bcba8",
-     "title_kr": "한수원, 신한울 원전 건설 현장서 AI 로보틱스 기술 활용 사고 대응 훈련 진행",
-     "url": "https://zdnet.co.kr/view?no=20261218101759",
-     "date": "2026-12-18"
+     "hash": "1a3450bb43dacdf0",
+     "title_kr": "한국수력원자력, 생성형 AI 플랫폼 '하이누리' ISO/IEC 42001 인증 획득",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=734556",
+     "date": "2026-12-20"
     }
    ]
   },
   {
    "keyword": "전력수급기본계획",
-   "count_now": 96,
-   "count_prev": 45,
-   "direction": "원전공론화위원회가 2040년 전력수요 급증에 대응하여 원전 발전 비중을 30% 이상 50% 미만으로 설정하는 권고안을 기후에너지환경부에 제출했다. 시민 공론화 과정에서 원전 유지 여론이 확인되면서 제12차 전력수급기본계획 수립 과정에 반영되고 있다.",
+   "count_now": 87,
+   "count_prev": 57,
+   "direction": "제12차 전력수급기본계획 수립을 위해 원전 공론화위원회가 2040년 원전 비중을 30~50%로 설정하는 권고안을 정부에 제출했다.",
    "evidence": [
+    {
+     "hash": "8190f58c29e3a386",
+     "title_kr": "전력수급기본계획 원전 공론화위, 시민참여단 79.3%가 '2040년 원전 비중 30% 이상' 권고",
+     "url": "https://www.dailian.co.kr/news/view/1729044?sc=Naver",
+     "date": "2026-12-21"
+    },
     {
      "hash": "d04607a40768ead5",
      "title_kr": "원전공론화위원회, 제12차 전기본 2040년 원전 비중 30~50% 권고안 제출",
@@ -121,76 +135,32 @@
      "title_kr": "원전공론화위원회, 2040년 원전 비중 30~50% 권고안 김성환 장관에게 전달",
      "url": "https://www.newsis.com/view/NISX20261218_0003915520",
      "date": "2026-12-19"
-    },
-    {
-     "hash": "53c6d7bea3dd3858",
-     "title_kr": "전력수급기본계획 공론화 결과 원전 유지 여론 확인",
-     "url": "https://www.chosun.com/economy/economy_general/2026/12/18/73AI6HXM7ZFXDOQZUZ7AGAYCF4",
-     "date": "2026-12-18"
-    },
-    {
-     "hash": "f54c192a54507ab9",
-     "title_kr": "원전 공론화위, 2040년 원전 발전 비중 30~50% 조건부 확대 권고",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bkN4dXdaMTVJX1lGQTg2LWM3Q2N3QS1raW1zUnFxejdnb0c4eUtHQ3JZWkhOSDFuSENsYm5OeGlUSFdMR1AtZ1h1T3FGd0pERlV3cEVNYTFwamhpNDVHRHJxUGl6YXNOdVpsRlhySDF5dw?oc=5",
-     "date": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "keyword": "한미정상회담",
-   "count_now": 90,
-   "count_prev": 3,
-   "direction": "한미 양국 정상이 마러라고 회담을 개최하여 핵추진 잠수함 도입과 우라늄 농축·재처리 권한 확보를 위한 안보 실무협의 재개에 합의했다. 이번 회담에서는 민간 원자력 협력 및 대미 투자 성과 등이 주요 쟁점과 논의 대상이 되었다.",
-   "evidence": [
-    {
-     "hash": "5a9da718ed8b403a",
-     "title_kr": "한미 정상, 핵추진 잠수함 및 원자력 협정 개정 실무협상 재개 합의",
-     "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292751.html",
-     "date": "2026-12-20"
-    },
-    {
-     "hash": "e1b1909279083d5b",
-     "title_kr": "한미 정상회담서 민간 원자력 농축·재처리 및 조선 협력 방안 논의",
-     "url": "https://view.asiae.co.kr/article/2026122001245680610",
-     "date": "2026-12-20"
-    },
-    {
-     "hash": "0373456c51fb0fca",
-     "title_kr": "한미 정상, 마러라고 회담서 핵추진잠수함 및 원자력협정 개정 협의 가속화 합의",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001837_37012.html",
-     "date": "2026-12-20"
-    },
-    {
-     "hash": "72dc8ce9e0e14ad0",
-     "title_kr": "백악관, 한미 정상회담 앞두고 3500억 달러 대미 투자 성과 부각",
-     "url": "https://www.chosun.com/international/us/2026/12/19/YE7I2UUNUVBXBJA65HFZOJZIIY",
-     "date": "2026-12-19"
     }
    ]
   },
   {
    "keyword": "우라늄농축",
-   "count_now": 53,
-   "count_prev": 18,
-   "direction": "한미 정상회담을 계기로 한국의 우라늄 농축 및 재처리 권한 확대를 위한 실무협의가 내년 초 재개되기로 합의되었다. 한편 미국과 사우디 간 123원자력 협정은 사우디의 우라늄 농축 추진에 대한 미 의회의 통제와 우려로 인해 난항을 겪고 있다.",
+   "count_now": 55,
+   "count_prev": 22,
+   "direction": "한미 정상회담에서 우라늄 농축 및 사용후핵연료 재처리 권한 확보를 위한 실무 협의를 내년 초 본격 재개하기로 합의했다.",
    "evidence": [
     {
-     "hash": "a92dbb5007ee8e69",
-     "title_kr": "미·사우디 123원자력 협정, 미 의회 견제와 핵확산 우려로 난항",
-     "url": "https://www.mt.co.kr/world/2026/12/20/2026121822345246743",
+     "hash": "1c52c317975f62f2",
+     "title_kr": "한·미, 핵추진 잠수함 및 원자력 협력 내년 초 실무협의 재개",
+     "url": "https://www.mt.co.kr/politics/2026/12/21/2026122019200883088",
+     "date": "2026-12-21"
+    },
+    {
+     "hash": "7cba33c230392a87",
+     "title_kr": "한미 정상, 마러라고 회담서 우라늄 농축 및 재처리 협의",
+     "url": "https://www.hankookilbo.com/news/article/A2026122010110003557?did=NA",
      "date": "2026-12-20"
     },
     {
-     "hash": "7b1038f70f455df3",
-     "title_kr": "이재명 대통령, 트럼프와 마러라고 정상회담…핵잠·우라늄 농축 재처리 협력 당부",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/19/5RJ5TZPTJFBCLCTFVZL7ANZMYU",
-     "date": "2026-12-19"
-    },
-    {
-     "hash": "361caad6d12d1b8e",
-     "title_kr": "한미 정상, 내년 초 핵추진잠수함 및 우라늄 농축·재처리 실무협의 개최 합의",
-     "url": "https://www.mk.co.kr/article/12238392",
-     "date": "2026-12-19"
+     "hash": "fbf37be016245c68",
+     "title_kr": "한미 정상, 핵추진잠수함 및 우라늄 농축·재처리 협의 속도 합의",
+     "url": "https://www.fnnews.com/news/202612200638266707",
+     "date": "2026-12-20"
     }
    ]
   }
