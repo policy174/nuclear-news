@@ -1,25 +1,6 @@
 {
  "items": [
   {
-   "hash": "of-a2bb01c14b72",
-   "date": "2026-12-14",
-   "end_date": "2026-12-14",
-   "kind": "point",
-   "label": "기후위기 시대 탈탄소 전력계획의 조건",
-   "title": "기후위기 시대 탈탄소 전력계획의 조건",
-   "notice_title": "",
-   "time": "14:00",
-   "host": "서왕진 의원실, 그린피스, 화석연료를넘어서",
-   "organizer": "서왕진 의원실, 그린피스, 화석연료를넘어서",
-   "place": "의원회관 제5간담회의실(208호)",
-   "url": "https://ampos.nanet.go.kr:7443/seminarList.do",
-   "publisher": "국회",
-   "source_id": "assembly_events",
-   "origin": "official",
-   "source_kind": "official",
-   "first_seen": "2026-12-11"
-  },
-  {
    "hash": "of-7b8731bc18d4",
    "date": "2026-12-16",
    "end_date": "2026-12-16",
@@ -232,25 +213,24 @@
  "state": {},
  "last_checked": {
   "assembly_events": {
-   "at": "2026-12-21T00:41:51+09:00",
-   "ok": true,
-   "new": 0,
-   "parsed": 3
+   "at": "2026-12-22T01:00:38+09:00",
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='ampos.nanet.go.kr', port=7443): Max retries exceeded with url: /seminarScheduleListInner.do?searchGubun=cal&curPage=1&curMonth=&fileNo=&searchType=&queryText="
   },
   "kaif_calendar": {
-   "at": "2026-12-21T00:41:51+09:00",
+   "at": "2026-12-22T01:00:38+09:00",
    "ok": true,
    "new": 40,
    "parsed": 40
   },
   "kaif_notice": {
-   "at": "2026-12-21T00:41:51+09:00",
+   "at": "2026-12-22T01:00:38+09:00",
    "ok": true,
    "new": 1,
    "parsed": 3
   },
   "kns_notice": {
-   "at": "2026-12-21T00:41:51+09:00",
+   "at": "2026-12-22T01:00:38+09:00",
    "ok": true,
    "new": 1,
    "parsed": 1
