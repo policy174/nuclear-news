@@ -3536,6 +3536,20 @@
       "reason": "독일 VVER 연료 생산 승인",
       "same_event": true
     },
+    "issue-5c2bacca3c027152--0b3993f90d": {
+      "issue_title": "삼성물산, 폴란드 SGE 주도 영국 SMR 14기 건설사업 참여…2034년 첫 발전 목표",
+      "keei_item": "폴란드 SGE, 영국 내 BWRX-300 14기 건설 위한 신청서 제출",
+      "prompt_version": 1,
+      "reason": "동일한 영국 SMR 14기 건설 사업임",
+      "same_event": true
+    },
+    "issue-5c2bacca3c027152--9c9e8d0333": {
+      "issue_title": "삼성물산, 폴란드 SGE 주도 영국 SMR 14기 건설사업 참여…2034년 첫 발전 목표",
+      "keei_item": "폴란드 SGE, 자국·영국 BWRX-300 사업별 합작사 설립 추진",
+      "prompt_version": 1,
+      "reason": "건설사업 참여와 합작사 설립 추진은 다른 사안임",
+      "same_event": false
+    },
     "issue-5d1cf0b4c7f1c44a--d65bac9c4d": {
       "issue_title": "대구시, 차세대 SMR 유치 경쟁 본격화…군위 내륙형 2호기 목표",
       "keei_item": "한수원, 신규 대형원전 및 SMR 부지로 각각 경북 영덕군과 부산 기장군 선정",
@@ -6889,6 +6903,13 @@
       "reason": "국가 및 대상 기업 상이",
       "same_event": false
     },
+    "issue-bc6dc04fae130a24--61254680a8": {
+      "issue_title": "한수원 월성원전 4호기, 감속재펌프 정지로 원자로 출력 자동 감소",
+      "keei_item": "한국, 월성원전 2·3·4호기 계속운전 추진계획 국무회의 의결",
+      "prompt_version": 1,
+      "reason": "출력 감소 고장과 계속운전 추진은 다른 사안임",
+      "same_event": false
+    },
     "issue-bca1920d907255cd--249f1333d0": {
       "issue_title": "두산에너빌리티, 오만 가스복합발전소 9281억 원 수주 및 SMR 협력 확대",
       "keei_item": "미국, 아시아 지역 SMR 도입 위해 한국·일본과 협력각서 체결 및 지원 확대",
@@ -8463,6 +8484,20 @@
       "prompt_version": 1,
       "reason": "IAEA ATLAS 해양 원자력 이니셔티브 출범 동일 사건임",
       "same_event": true
+    },
+    "issue-e518decc9ecc9e6a--23a6f604ae": {
+      "issue_title": "일본 정부, 2035년 데이터센터 전력 30GW 확보 위해 원전·해상풍력 확대",
+      "keei_item": "일본, 원전 전력 기반 AI 데이터센터 등 GX 산업단지 조성 본격화",
+      "prompt_version": 1,
+      "reason": "데이터센터 전력 공급을 위한 원전 확대 정책임",
+      "same_event": true
+    },
+    "issue-e518decc9ecc9e6a--b4fdb7b6fd": {
+      "issue_title": "일본 정부, 2035년 데이터센터 전력 30GW 확보 위해 원전·해상풍력 확대",
+      "keei_item": "일본 경제산업성, 1차 GX 전략 지역 확정",
+      "prompt_version": 1,
+      "reason": "데이터센터 전력 확보와 GX 전략 지역 확정은 다름",
+      "same_event": false
     },
     "issue-e53a1ba2dfe73d05--6445d0b3c3": {
       "issue_title": "TRISO-X 연료 시설 건설 지속을 위한 신규 보조금 확보",
