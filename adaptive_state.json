@@ -316,6 +316,22 @@
       "type": "plant",
       "until": "2027-01-03T15:39:04.620855+00:00"
     },
+    "규모epr2": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-22T21:39:14.442575+00:00",
+      "term": "규모 EPR2",
+      "type": "plant",
+      "until": "2027-01-05T21:39:14.442575+00:00"
+    },
+    "규모의epr2": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-22T21:39:14.442575+00:00",
+      "term": "규모의 EPR2",
+      "type": "plant",
+      "until": "2027-01-05T21:39:14.442575+00:00"
+    },
     "규모의지하": {
       "new_articles": 1,
       "reason": "기간 만료",
@@ -771,6 +787,14 @@
       "term": "실증 완료로",
       "type": "plant",
       "until": "2026-12-16T19:09:12.487707+00:00"
+    },
+    "싼먼": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-22T21:39:14.442575+00:00",
+      "term": "싼먼",
+      "type": "plant",
+      "until": "2027-01-05T21:39:14.442575+00:00"
     },
     "싼아오": {
       "new_articles": 0,
@@ -1446,7 +1470,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 9,
     "date": "2026-12-23"
   },
   "terms": {
@@ -1464,14 +1488,14 @@
           "title": "한수원, 웹페이지 취약점 해킹으로 임직원 1만7천명 개인정보 유출"
         }
       ],
-      "expires_at": "2026-12-22T15:54:19.321122+00:00",
+      "expires_at": "2026-12-23T21:39:17.187540+00:00",
       "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-21T22:22:31.610996+00:00",
-      "new_articles": 42,
+      "last_result_count": 1,
+      "last_run": "2026-12-22T21:39:17.187540+00:00",
+      "new_articles": 43,
       "origin": "auto",
-      "planned_at": "2026-12-21T22:22:29.480669+00:00",
-      "queries_run": 5,
+      "planned_at": "2026-12-22T21:39:14.442575+00:00",
+      "queries_run": 6,
       "query": "개인정보가 유출되었으나 원전",
       "score": 3.6,
       "status": "promote_candidate",
@@ -1481,74 +1505,11 @@
       "yield_days": [
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
-      "yields": 4,
-      "zero_streak": 1
-    },
-    "규모epr2": {
-      "articles": 1,
-      "created_at": "2026-12-21T20:43:45.665451+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "1602a4f591c53cb5",
-          "importance": "must_read",
-          "title": "프랑스전력공사 EDF, 120억 유로 규모 EPR2 원전 토목공사 계약 체결"
-        }
-      ],
-      "expires_at": "2026-12-22T20:43:45.665451+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-22T18:40:26.901751+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-22T18:40:24.371436+00:00",
-      "queries_run": 2,
-      "query": "규모 EPR2 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "규모 EPR2",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
-    "규모의epr2": {
-      "articles": 1,
-      "created_at": "2026-12-21T20:43:45.665451+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "1602a4f591c53cb5",
-          "importance": "must_read",
-          "title": "프랑스전력공사 EDF, 120억 유로 규모 EPR2 원전 토목공사 계약 체결"
-        }
-      ],
-      "expires_at": "2026-12-22T20:43:45.665451+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-21T20:43:47.730444+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-21T20:43:45.665451+00:00",
-      "queries_run": 1,
-      "query": "규모의 EPR2 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "규모의 EPR2",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
+      "yields": 5,
+      "zero_streak": 0
     },
     "닌투언2호기": {
       "articles": 1,
@@ -1676,38 +1637,6 @@
       "yields": 0,
       "zero_streak": 1
     },
-    "싼먼": {
-      "articles": 1,
-      "created_at": "2026-12-21T20:43:45.665451+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "3378b2ae28edb71f",
-          "importance": "must_read",
-          "title": "중국 싼먼 원전 3호기, 40년 운영허가 취득 후 핵연료 장적 개시"
-        }
-      ],
-      "expires_at": "2026-12-22T20:43:45.665451+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-21T20:43:47.730444+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-21T20:43:45.665451+00:00",
-      "queries_run": 1,
-      "query": "싼먼 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "싼먼",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
-    },
     "원자력안전특별위원회": {
       "articles": 3,
       "created_at": "2026-12-22T02:32:49.538451+00:00",
@@ -1804,12 +1733,12 @@
       ],
       "expires_at": "2026-12-22T22:22:31.610996+00:00",
       "importance": "must_read",
-      "last_result_count": 1,
-      "last_run": "2026-12-21T22:22:31.610996+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-22T21:39:17.187540+00:00",
       "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-21T22:22:29.480669+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-22T21:39:14.442575+00:00",
+      "queries_run": 3,
       "query": "증가를 전제로 원전",
       "score": 3.6,
       "status": "extended",
@@ -1820,7 +1749,7 @@
         "2026-12-22"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "펜실베이니아주비버밸리": {
       "articles": 2,
@@ -1845,12 +1774,12 @@
       ],
       "expires_at": "2026-12-22T22:22:31.610996+00:00",
       "importance": "must_read",
-      "last_result_count": 6,
-      "last_run": "2026-12-21T22:22:31.610996+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-22T21:39:17.187540+00:00",
       "new_articles": 7,
       "origin": "auto",
-      "planned_at": "2026-12-21T22:22:29.480669+00:00",
-      "queries_run": 4,
+      "planned_at": "2026-12-22T21:39:14.442575+00:00",
+      "queries_run": 5,
       "query": "펜실베이니아주 비버밸리 원전",
       "score": 5.3,
       "status": "extended",
@@ -1862,7 +1791,7 @@
         "2026-12-22"
       ],
       "yields": 2,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "한국철도공사": {
       "articles": 3,
