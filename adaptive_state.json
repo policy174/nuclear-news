@@ -228,14 +228,6 @@
       "type": "org",
       "until": "2026-12-31T05:39:22.005943+00:00"
     },
-    "건설공사": {
-      "new_articles": 3,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-23T03:00:33.493433+00:00",
-      "term": "건설공사",
-      "type": "org",
-      "until": "2026-11-06T03:00:33.493433+00:00"
-    },
     "건설기술연구원": {
       "new_articles": 1,
       "reason": "기간 만료",
@@ -643,6 +635,14 @@
       "term": "브런즈윅",
       "type": "plant",
       "until": "2026-12-19T09:32:30.020767+00:00"
+    },
+    "비버밸리": {
+      "new_articles": 1,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-22T07:08:56.227953+00:00",
+      "term": "비버밸리",
+      "type": "plant",
+      "until": "2027-01-05T07:08:56.227953+00:00"
     },
     "비핵가원탈": {
       "new_articles": 0,
@@ -1598,40 +1598,6 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
-    },
-    "비버밸리": {
-      "articles": 1,
-      "created_at": "2026-12-20T19:54:17.201325+00:00",
-      "domains": [
-        "esnews.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "esnews.kr",
-          "hash": "51f0359e2997633b",
-          "importance": "must_read",
-          "title": "아마존, 미국 비버밸리 원전에 SMR 12기 건설 투자 추진"
-        }
-      ],
-      "expires_at": "2026-12-22T06:54:07.171412+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-21T20:09:06.568216+00:00",
-      "new_articles": 1,
-      "origin": "auto",
-      "planned_at": "2026-12-21T20:09:04.851843+00:00",
-      "queries_run": 3,
-      "query": "비버밸리 원전",
-      "score": 3.6,
-      "status": "extended",
-      "term": "비버밸리",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-21"
-      ],
-      "yields": 1,
       "zero_streak": 1
     },
     "싼먼": {
