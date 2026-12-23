@@ -644,6 +644,14 @@
       "type": "plant",
       "until": "2027-01-05T07:08:56.227953+00:00"
     },
+    "비스트라의비버밸리": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-23T21:54:14.685136+00:00",
+      "term": "비스트라의 비버밸리",
+      "type": "plant",
+      "until": "2027-01-06T21:54:14.685136+00:00"
+    },
     "비핵가원탈": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1462,7 +1470,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 9,
     "date": "2026-12-24"
   },
   "terms": {
@@ -1482,12 +1490,12 @@
       ],
       "expires_at": "2026-12-23T21:39:17.187540+00:00",
       "importance": "must_read",
-      "last_result_count": 1,
-      "last_run": "2026-12-22T21:39:17.187540+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-23T21:54:14.685037+00:00",
       "new_articles": 43,
       "origin": "auto",
-      "planned_at": "2026-12-22T21:39:14.442575+00:00",
-      "queries_run": 6,
+      "planned_at": "2026-12-23T21:54:11.799367+00:00",
+      "queries_run": 7,
       "query": "개인정보가 유출되었으나 원전",
       "score": 3.6,
       "status": "promote_candidate",
@@ -1501,7 +1509,7 @@
         "2026-12-23"
       ],
       "yields": 5,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "공급대규모": {
       "articles": 1,
@@ -1597,14 +1605,14 @@
           "title": "한국원자력연구원, 베트남 페트로베트남 대학과 원전 도입 정책 교육 개최"
         }
       ],
-      "expires_at": "2026-12-24T16:09:23.227595+00:00",
+      "expires_at": "2026-12-24T21:54:14.685037+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-23T00:59:03.121302+00:00",
-      "new_articles": 2,
+      "last_result_count": 1,
+      "last_run": "2026-12-23T21:54:14.685037+00:00",
+      "new_articles": 3,
       "origin": "auto",
-      "planned_at": "2026-12-23T00:59:00.285354+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-23T21:54:11.799367+00:00",
+      "queries_run": 3,
       "query": "대학과 협력해 원전",
       "score": 4.6,
       "status": "extended",
@@ -1612,10 +1620,11 @@
       "ttl_hours": 48,
       "type": "plant",
       "yield_days": [
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
-      "yields": 1,
-      "zero_streak": 1
+      "yields": 2,
+      "zero_streak": 0
     },
     "만에닌투언": {
       "articles": 1,
@@ -1680,52 +1689,6 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
-    },
-    "비스트라의비버밸리": {
-      "articles": 3,
-      "created_at": "2026-12-22T16:09:23.227595+00:00",
-      "domains": [
-        "mediapen.com",
-        "yna.co.kr",
-        "dealsitetv.com"
-      ],
-      "evidence": [
-        {
-          "domain": "mediapen.com",
-          "hash": "3c34aeb2e94926ae",
-          "importance": "nice_to_know",
-          "title": "미국 X에너지·비스트라, 아마존과 비버밸리 원전 전력 구매 및 SMR 건설 계약 체결"
-        },
-        {
-          "domain": "yna.co.kr",
-          "hash": "05fefc88816198a9",
-          "importance": "nice_to_know",
-          "title": "아마존, 비스트라 원전 전력 20년 구매 계약 및 SMR 건설 타당성 평가 지원"
-        },
-        {
-          "domain": "dealsitetv.com",
-          "hash": "fa234436a8b278ed",
-          "importance": "nice_to_know",
-          "title": "아마존, 비버밸리 원전 20년 전력 구매 및 엑스에너지 SMR 건설 평가 지원"
-        }
-      ],
-      "expires_at": "2026-12-24T16:09:23.227595+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-23T00:59:03.121302+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-23T00:59:00.285354+00:00",
-      "queries_run": 2,
-      "query": "비스트라의 비버밸리 원전",
-      "score": 4.6,
-      "status": "tracking",
-      "term": "비스트라의 비버밸리",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     },
     "원자력안전특별위원회": {
       "articles": 3,
