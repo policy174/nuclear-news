@@ -19492,6 +19492,16 @@
       "right_title": "EU 집행위원회, 체코 두코바니 원전 2기 국가보조금 최종 승인",
       "same_event": false
     },
+    "07a5a2e6d2dd2a05--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8439,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시운전정비공사 계약과 EU 국가보조금 승인은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "EU 집행위원회, 체코 두코바니 원전 2기 국가보조금 최종 승인",
+      "same_event": false
+    },
     "07a5a2e6d2dd2a05--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.8536,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -32440,6 +32450,26 @@
       "reason": "수주 급증 vs 동박 공급 부족",
       "reviewed_at": "2026-08-10T03:14:00.269593+00:00",
       "right_title": "동박 공급이 부족해진다…롯데에너지머티리얼즈, 판가 인상 수혜 기대",
+      "same_event": false
+    },
+    "0dd6f266ccc1a1ad--56a434cc6178d60e": {
+      "embedding_similarity": 0.8416,
+      "left_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵연료·시공사 입찰 건과 EU 보조금 승인은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "EU 집행위원회, 체코 두코바니 원전 국가보조금 및 저금리 대출 승인",
+      "same_event": false
+    },
+    "0dd6f266ccc1a1ad--5c8c7ab6aafc9d3c": {
+      "embedding_similarity": 0.8418,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 건설 차질 없는 추진 및 제3국 협력 재확인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "추진 재확인과 EU 승인은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "EU 집행위원회, 체코 두코바니 원전 국가보조금 및 저금리 대출 승인",
       "same_event": false
     },
     "0dd6f266ccc1a1ad--99cdbbb3cc7244a2": {
@@ -73402,6 +73432,76 @@
       "right_title": "과학기술정보통신부, 내년 SMR 포함 7대 SEED 예산 1조3000억원 편성",
       "same_event": false
     },
+    "208050689d9c3bc0--53e20d31b4fe1bbe": {
+      "embedding_similarity": 0.8532,
+      "left_title": "윤석열 대통령, 체코 프라하서 한수원 두코바니 원전 수주 계기 전략적 공조 강조",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대통령 순방 외교 성과와 보조기기 사전공고는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
+      "same_event": false
+    },
+    "208050689d9c3bc0--56a434cc6178d60e": {
+      "embedding_similarity": 0.8836,
+      "left_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵연료/시공사 입찰 조율과 보조기기 사전공고는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
+      "same_event": false
+    },
+    "208050689d9c3bc0--5c8c7ab6aafc9d3c": {
+      "embedding_similarity": 0.8761,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 건설 차질 없는 추진 및 제3국 협력 재확인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "제3국 협력 재확인과 보조기기 사전공고는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
+      "same_event": false
+    },
+    "208050689d9c3bc0--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8548,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설인허가 검토회의와 보조기기 사전공고는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
+      "same_event": false
+    },
+    "208050689d9c3bc0--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8675,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시운전정비공사 계약과 보조기기 사전공고는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
+      "same_event": false
+    },
+    "208050689d9c3bc0--d8c36b6bbc2a5f97": {
+      "embedding_similarity": 0.8511,
+      "left_title": "두산에너빌리티, 체코 두코바니 원전 5.6조원 기자재 계약 유지",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "두산 기자재 계약 유지와 보조기기 사전공고는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
+      "same_event": false
+    },
+    "208050689d9c3bc0--e063d5cce644311e": {
+      "embedding_similarity": 0.8567,
+      "left_title": "산업통상부, 제4차 한·체코 장관급 두코바니 이행점검 협의체 개최 및 13건 협약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "장관급 협의체 개최와 보조기기 사전공고는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
+      "same_event": false
+    },
     "2084f96e3a7716d6--55310b118c5e4bb0": {
       "embedding_similarity": 0.8555,
       "left_title": "정부, 제12차 전기본 앞두고 신규 원전 확대 공론화 추진",
@@ -105592,6 +105692,16 @@
       "right_title": "산업통상부, 제4차 장관급 두코바니 이행점검 협의체 개최",
       "same_event": false
     },
+    "321369332333ac62--8ab48bd2d1280ab4": {
+      "embedding_similarity": 0.8425,
+      "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰 공고와 장관급 협의체는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "산업통상부, 제4차 장관급 두코바니 이행점검 협의체 개최",
+      "same_event": false
+    },
     "321369332333ac62--974dd20ad50afe4f": {
       "embedding_similarity": 0.8415,
       "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
@@ -114849,6 +114959,16 @@
       "prompt_version": 1,
       "reason": "본계약 체결과 공급망 협약은 별개",
       "reviewed_at": "2026-12-10T02:26:00.473290+00:00",
+      "right_title": "한·체코 원전기업, 1조1500억원 규모 공급망 협약 및 시운전 정비 계약 체결",
+      "same_event": false
+    },
+    "3669448ee7355101--fcb9eddae7070345": {
+      "embedding_similarity": 0.8444,
+      "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 협약 체결은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
       "right_title": "한·체코 원전기업, 1조1500억원 규모 공급망 협약 및 시운전 정비 계약 체결",
       "same_event": false
     },
@@ -158802,6 +158922,26 @@
       "right_title": "두산에너빌리티 5만4800원으로 하락…체코 두코바니 지원안 EU 승인",
       "same_event": false
     },
+    "50f098a466f357a2--5c8c7ab6aafc9d3c": {
+      "embedding_similarity": 0.8417,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 건설 차질 없는 추진 및 제3국 협력 재확인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "추진 재확인과 주가/승인은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티 5만4800원으로 하락…체코 두코바니 지원안 EU 승인",
+      "same_event": false
+    },
+    "50f098a466f357a2--8ab48bd2d1280ab4": {
+      "embedding_similarity": 0.8446,
+      "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰 공고와 EU 승인은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티 5만4800원으로 하락…체코 두코바니 지원안 EU 승인",
+      "same_event": false
+    },
     "50f098a466f357a2--cd0acfddbb0fc531": {
       "embedding_similarity": 0.9192,
       "left_title": "유럽집행위원회, 체코 두코바니 신규 원전 2기 정부 지원 승인",
@@ -171322,6 +171462,16 @@
       "right_title": "한국수력원자력, 체코 두코바니 원전 신규 시공사 선정을 위한 사전설명회 개최",
       "same_event": false
     },
+    "56a434cc6178d60e--576824193fb567da": {
+      "embedding_similarity": 0.8409,
+      "left_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵연료·시공사 입찰 건과 EU 보조금 승인은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "유럽연합 집행위원회, 체코 두코바니 원전 국가보조금 승인",
+      "same_event": false
+    },
     "56a434cc6178d60e--580cbc0775b1267e": {
       "embedding_similarity": 0.858,
       "left_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
@@ -171530,6 +171680,16 @@
       "reason": "원전 사업 절차와 양국 투자 동향 구분",
       "reviewed_at": "2026-12-15T22:05:30.953346+00:00",
       "right_title": "한국, 체코 신규 투자서 독일 추월…현대차·한수원 동시 부상",
+      "same_event": false
+    },
+    "56a434cc6178d60e--92d0b04f77c1d4e8": {
+      "embedding_similarity": 0.8444,
+      "left_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵연료 조율과 업계 전망은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "국내 원전업계, 체코 두코바니 본궤도 속 내년 해외 수주 성과 주목",
       "same_event": false
     },
     "56a434cc6178d60e--93100406163bbd8e": {
@@ -172462,6 +172622,26 @@
       "right_title": "정부 '전기국가' 전략 추진 속 K배터리, AI 데이터센터 ESS 시장 공략",
       "same_event": false
     },
+    "56f358bb54811a46--cd0acfddbb0fc531": {
+      "embedding_similarity": 0.8439,
+      "left_title": "유럽집행위원회, 체코 두코바니 신규 원전 2기 정부 지원 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 주가 동향은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티, EU 체코 원전 금융지원 승인 소식에 상승",
+      "same_event": false
+    },
+    "56f358bb54811a46--fcb9eddae7070345": {
+      "embedding_similarity": 0.8417,
+      "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 보조금 승인 보도 및 이에 따른 주가 반응",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티, EU 체코 원전 금융지원 승인 소식에 상승",
+      "same_event": true
+    },
     "56f48df2b4225e64--67356821492f5a39": {
       "embedding_similarity": 0.8961,
       "left_title": "한수원, 체코 두코바니 원전 새 시공사 내년 7월 공개경쟁 선출",
@@ -173380,6 +173560,16 @@
       "reason": "서로 다른 기업 및 품목의 공략 동향",
       "reviewed_at": "2026-10-24T16:28:59.103737+00:00",
       "right_title": "AI 시대, K-광케이블, 美 데이터센터 시장 공략 확대",
+      "same_event": false
+    },
+    "576824193fb567da--5c8c7ab6aafc9d3c": {
+      "embedding_similarity": 0.8441,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 건설 차질 없는 추진 및 제3국 협력 재확인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "추진 재확인과 EU 승인은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "유럽연합 집행위원회, 체코 두코바니 원전 국가보조금 승인",
       "same_event": false
     },
     "576824193fb567da--6cf6152d97e4a307": {
@@ -178642,6 +178832,16 @@
       "right_title": "두산에너빌리티, 체코 두코바니 원전 지원안 EU 승인 및 가스터빈 수주 확대",
       "same_event": false
     },
+    "59bb1150675ce6a9--6cf6152d97e4a307": {
+      "embedding_similarity": 0.845,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 검토와 EU 승인은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티, 체코 두코바니 원전 지원안 EU 승인 및 가스터빈 수주 확대",
+      "same_event": false
+    },
     "59bb1150675ce6a9--8ab48bd2d1280ab4": {
       "embedding_similarity": 0.8467,
       "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
@@ -178661,6 +178861,16 @@
       "reviewed_at": "2026-12-24T01:25:24.369054+00:00",
       "right_title": "두산에너빌리티, 체코 두코바니 원전 지원안 EU 승인 및 가스터빈 수주 확대",
       "same_event": true
+    },
+    "59bb1150675ce6a9--e063d5cce644311e": {
+      "embedding_similarity": 0.8405,
+      "left_title": "산업통상부, 제4차 한·체코 장관급 두코바니 이행점검 협의체 개최 및 13건 협약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "장관급 협의체 개최와 두산의 EU승인/가스터빈 수주는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티, 체코 두코바니 원전 지원안 EU 승인 및 가스터빈 수주 확대",
+      "same_event": false
     },
     "59bb1150675ce6a9--fcb9eddae7070345": {
       "embedding_similarity": 0.9137,
@@ -207310,6 +207520,16 @@
       "reason": "개별 회의와 일반 투자 동향으로 다름",
       "reviewed_at": "2026-12-16T19:13:29.015586+00:00",
       "right_title": "한국, 체코 신규 투자서 독일 추월…현대차·한수원 동시 부상",
+      "same_event": false
+    },
+    "6cf6152d97e4a307--92d0b04f77c1d4e8": {
+      "embedding_similarity": 0.8411,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설인허가 회의와 원전업계 전반 전망은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "국내 원전업계, 체코 두코바니 본궤도 속 내년 해외 수주 성과 주목",
       "same_event": false
     },
     "6cf6152d97e4a307--9393f615ede19ad9": {
@@ -245422,6 +245642,26 @@
       "right_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
       "same_event": false
     },
+    "8ab48bd2d1280ab4--9da2010e86253db5": {
+      "embedding_similarity": 0.8416,
+      "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "보조기기 입찰 공고와 대우건설 수주 동향은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "대우건설, 목동8단지 재건축 수주로 연간 수주액 6조원 돌파 및 체코 원전 재도전 추진",
+      "same_event": false
+    },
+    "8ab48bd2d1280ab4--9f7e5f47fdb1fd32": {
+      "embedding_similarity": 0.843,
+      "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰 공고와 정비계약은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력·한전KPS, 체코 두코바니 원전 시운전 정비계약 체결",
+      "same_event": false
+    },
     "8ab48bd2d1280ab4--a753103f5cee28ea": {
       "embedding_similarity": 0.8537,
       "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
@@ -245430,6 +245670,16 @@
       "reason": "보조기기 입찰과 장관급 화상면담은 다름",
       "reviewed_at": "2026-12-24T12:42:58.526089+00:00",
       "right_title": "김정관 산업장관·체코 하블리첵 부총리 화상 면담…두코바니 사업 신뢰 재확인",
+      "same_event": false
+    },
+    "8ab48bd2d1280ab4--a850ad1d1c7bc340": {
+      "embedding_similarity": 0.8421,
+      "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "입찰 공고와 장관 방한은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "카렐 하블리첵 체코 산업통상부 장관, 방한해 두코바니 원전 준비 논의",
       "same_event": false
     },
     "8ab48bd2d1280ab4--a8727ef69819e479": {
@@ -245470,6 +245720,16 @@
       "reason": "보조기기 입찰과 건설허가 신청 추진은 다름",
       "reviewed_at": "2026-12-24T12:42:58.526089+00:00",
       "right_title": "한수원, 체코 두코바니 원전 시공사 공백 우려 일축…내년 4월 건설허가 신청 추진",
+      "same_event": false
+    },
+    "8ab48bd2d1280ab4--bb12750055fa7db9": {
+      "embedding_similarity": 0.8437,
+      "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "보조기기 공고와 설명회는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 1차 설명회 개최 및 시공사 선정 돌입",
       "same_event": false
     },
     "8ab48bd2d1280ab4--bb9c0ed6271c12a8": {
@@ -245672,6 +245932,16 @@
       "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
       "same_event": false
     },
+    "8ab48bd2d1280ab4--eaa1a5a53bc154ea": {
+      "embedding_similarity": 0.8411,
+      "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "보조기기 입찰 공고와 팀코리아 CEO 간담회는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한국수력원자력, 체코 원전 사업 팀코리아 CEO 간담회 개최",
+      "same_event": false
+    },
     "8ab48bd2d1280ab4--ecc95667bff77e7a": {
       "embedding_similarity": 0.8719,
       "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
@@ -245690,6 +245960,16 @@
       "reason": "보조기기 입찰 공고와 EU의 지원 승인은 별개",
       "reviewed_at": "2026-12-24T09:58:48.624924+00:00",
       "right_title": "EU 집행위, 체코 두코바니 신규 원전 2기 국가보조금 지원계획 최종 승인",
+      "same_event": false
+    },
+    "8ab48bd2d1280ab4--f08c283e328a298b": {
+      "embedding_similarity": 0.841,
+      "left_title": "한수원, 체코 두코바니 신규원전 첫 보조기기 입찰 사전공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "보조기기 입찰 공고와 시운전정비공사 계약은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한전KPS, 한수원과 체코 두코바니 원전 5·6호기 시운전정비공사 계약 체결",
       "same_event": false
     },
     "8ab48bd2d1280ab4--f60203c53a4b9604": {
@@ -254912,6 +255192,16 @@
       "right_title": "AI·반도체 전력수요 폭증 속 원전 역할과 탄소중립 과제 논의",
       "same_event": false
     },
+    "92d0b04f77c1d4e8--99cdbbb3cc7244a2": {
+      "embedding_similarity": 0.8451,
+      "left_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 업계 전망은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "국내 원전업계, 체코 두코바니 본궤도 속 내년 해외 수주 성과 주목",
+      "same_event": false
+    },
     "92d0b04f77c1d4e8--cd0acfddbb0fc531": {
       "embedding_similarity": 0.8487,
       "left_title": "유럽집행위원회, 체코 두코바니 신규 원전 2기 정부 지원 승인",
@@ -254929,6 +255219,16 @@
       "prompt_version": 1,
       "reason": "기자재 계약과 업계 동향",
       "reviewed_at": "2026-12-24T15:52:43.875433+00:00",
+      "right_title": "국내 원전업계, 체코 두코바니 본궤도 속 내년 해외 수주 성과 주목",
+      "same_event": false
+    },
+    "92d0b04f77c1d4e8--fcb9eddae7070345": {
+      "embedding_similarity": 0.8423,
+      "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 업계 전망은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
       "right_title": "국내 원전업계, 체코 두코바니 본궤도 속 내년 해외 수주 성과 주목",
       "same_event": false
     },
@@ -263192,6 +263492,16 @@
       "right_title": "체코 정부, 시공사 계약 불발에도 한수원·한국 정부 신뢰 재확인",
       "same_event": false
     },
+    "99cdbbb3cc7244a2--bb12750055fa7db9": {
+      "embedding_similarity": 0.8443,
+      "left_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 건설 지원 승인과 1차 설명회 개최는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 1차 설명회 개최 및 시공사 선정 돌입",
+      "same_event": false
+    },
     "99cdbbb3cc7244a2--bb9c0ed6271c12a8": {
       "embedding_similarity": 0.8476,
       "left_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
@@ -263210,6 +263520,16 @@
       "reason": "EU 승인과 장관의 지지 표명은 별개",
       "reviewed_at": "2026-12-22T22:23:29.658685+00:00",
       "right_title": "체코 산업부 장관, 한수원 두코바니 원전 사업 지지 표명",
+      "same_event": false
+    },
+    "99cdbbb3cc7244a2--c5b7b08cf730d456": {
+      "embedding_similarity": 0.8439,
+      "left_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 건설 지원 승인과 현지 기자재 생산 협의는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS와 두코바니 원전 기자재 현지 생산 협의",
       "same_event": false
     },
     "99cdbbb3cc7244a2--cdb615d3a0e55082": {
@@ -263280,6 +263600,16 @@
       "reason": "EU 보조금 승인과 기업 간 현지 협력 강화는 별개 사안",
       "reviewed_at": "2026-12-23T18:49:35.242777+00:00",
       "right_title": "두산에너빌리티, 스코다JS와 체코 두코바니 원전 기자재 현지 협력 강화",
+      "same_event": false
+    },
+    "99cdbbb3cc7244a2--e4d63d851b3f24d9": {
+      "embedding_similarity": 0.844,
+      "left_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 건설 지원 승인과 체코 정부 입장은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "체코 정부, 두코바니 원전 시공사 교체에도 '팀 코리아' 신뢰 재확인",
       "same_event": false
     },
     "99cdbbb3cc7244a2--e6d021d7d755c16d": {
@@ -278192,6 +278522,16 @@
       "right_title": "김정관 산업장관·체코 하블리첵 부총리 화상 면담…두코바니 사업 신뢰 재확인",
       "same_event": false
     },
+    "a753103f5cee28ea--fcb9eddae7070345": {
+      "embedding_similarity": 0.8445,
+      "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 장관 면담은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "김정관 산업장관·체코 하블리첵 부총리 화상 면담…두코바니 사업 신뢰 재확인",
+      "same_event": false
+    },
     "a753103f5cee28ea--fcd5fd87a4550d13": {
       "embedding_similarity": 0.8968,
       "left_title": "한국수력원자력, 체코 두코바니 원전 시운전 정비 계약 및 시공사 선정 절차 착수",
@@ -292582,6 +292922,16 @@
       "right_title": "체코 정부, 시공사 계약 불발에도 한수원·한국 정부 신뢰 재확인",
       "same_event": false
     },
+    "b9183cf3f65b6517--fcb9eddae7070345": {
+      "embedding_similarity": 0.8443,
+      "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 체코 정부 신뢰는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "체코 정부, 시공사 계약 불발에도 한수원·한국 정부 신뢰 재확인",
+      "same_event": false
+    },
     "b9183cf3f65b6517--fcd5fd87a4550d13": {
       "embedding_similarity": 0.9024,
       "left_title": "한국수력원자력, 체코 두코바니 원전 시운전 정비 계약 및 시공사 선정 절차 착수",
@@ -294652,6 +295002,16 @@
       "right_title": "두산에너빌리티, 체코 스코다JS와 협력 강화…시공 협상 결렬과 무관",
       "same_event": false
     },
+    "bb9c0ed6271c12a8--fcb9eddae7070345": {
+      "embedding_similarity": 0.8433,
+      "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 스코다 협력은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS와 협력 강화…시공 협상 결렬과 무관",
+      "same_event": false
+    },
     "bb9c0ed6271c12a8--fcd5fd87a4550d13": {
       "embedding_similarity": 0.8892,
       "left_title": "한국수력원자력, 체코 두코바니 원전 시운전 정비 계약 및 시공사 선정 절차 착수",
@@ -296479,6 +296839,16 @@
       "prompt_version": 1,
       "reason": "팀코리아 점검회의와 기업 개별 동향",
       "reviewed_at": "2026-12-20T15:51:52.794426+00:00",
+      "right_title": "두산그룹, SK실트론 인수 완료 및 체코 원전 시공사 재선정 대응 본격화",
+      "same_event": false
+    },
+    "be0f9d2cf2d3c6aa--cd0acfddbb0fc531": {
+      "embedding_similarity": 0.8431,
+      "left_title": "유럽집행위원회, 체코 두코바니 신규 원전 2기 정부 지원 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 그룹 인수/대응은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
       "right_title": "두산그룹, SK실트론 인수 완료 및 체코 원전 시공사 재선정 대응 본격화",
       "same_event": false
     },
@@ -303992,6 +304362,16 @@
       "right_title": "두산에너빌리티, 체코 스코다JS와 두코바니 원전 기자재 현지 생산 협의",
       "same_event": false
     },
+    "c5b7b08cf730d456--fcb9eddae7070345": {
+      "embedding_similarity": 0.8408,
+      "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 보조금 승인과 현지 생산 협의는 별개 사안",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS와 두코바니 원전 기자재 현지 생산 협의",
+      "same_event": false
+    },
     "c5b7b08cf730d456--fcd5fd87a4550d13": {
       "embedding_similarity": 0.8866,
       "left_title": "한국수력원자력, 체코 두코바니 원전 시운전 정비 계약 및 시공사 선정 절차 착수",
@@ -307760,6 +308140,16 @@
       "reason": "EU 승인 소식과 팀코리아 간담회는 별개 사건",
       "reviewed_at": "2026-12-24T09:58:48.624924+00:00",
       "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
+      "same_event": false
+    },
+    "cd0acfddbb0fc531--f9b06a7b61de282a": {
+      "embedding_similarity": 0.8445,
+      "left_title": "유럽집행위원회, 체코 두코바니 신규 원전 2기 정부 지원 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 시공 경쟁은 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
+      "right_title": "체코 두코바니 원전 시공권 확보를 위한 경쟁 구도 대두",
       "same_event": false
     },
     "cd0acfddbb0fc531--fd9c08b4684a5c07": {
@@ -317609,6 +317999,16 @@
       "prompt_version": 1,
       "reason": "본계약 체결과 시공사 교체 대응은 별개",
       "reviewed_at": "2026-12-10T09:19:55.223060+00:00",
+      "right_title": "체코 정부, 두코바니 원전 시공사 교체에도 '팀 코리아' 신뢰 재확인",
+      "same_event": false
+    },
+    "e4d63d851b3f24d9--fcb9eddae7070345": {
+      "embedding_similarity": 0.8424,
+      "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 체코 정부 신뢰는 별개",
+      "reviewed_at": "2026-12-24T18:28:18.065710+00:00",
       "right_title": "체코 정부, 두코바니 원전 시공사 교체에도 '팀 코리아' 신뢰 재확인",
       "same_event": false
     },
