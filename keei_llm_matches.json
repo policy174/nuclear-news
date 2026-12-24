@@ -57,6 +57,13 @@
       "reason": "지원 국가와 대상 기관이 서로 다름",
       "same_event": false
     },
+    "issue-013ae7cc0c1e490b--d89aed7e90": {
+      "issue_title": "핵융합 스타트업 헬리온, 상무부로부터 1억 7500만 달러 규모 반도체 연구 자금 확보",
+      "keei_item": "일본, 핵융합에너지 연구개발 및 이용 촉진법 제정",
+      "prompt_version": 1,
+      "reason": "국가와 핵융합 관련 사안이 다름",
+      "same_event": false
+    },
     "issue-0156d86dd33ceb01--3156a605c7": {
       "issue_title": "미국 하원, 핵연료 재활용 인허가 간소화 목표 'Nuclear REFUEL Act' 통과",
       "keei_item": "미 하원 에너지상무위, 원자력 인허가·연료주기 관련 6개 법안 본회의 회부",
@@ -77,6 +84,13 @@
       "prompt_version": 1,
       "reason": "대상 프로젝트와 계약 내용이 다름",
       "same_event": false
+    },
+    "issue-01ab12c74b3350e2--6adbf7f358": {
+      "issue_title": "한국수출입은행, 두산에너빌리티 SMR 전용공장 신설에 7000억 원 지원",
+      "keei_item": "한국수출입은행, 두산에너빌리티 SMR 전용 생산설비에 7천억 원 지원 계획",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티 SMR 지원 내용 일치",
+      "same_event": true
     },
     "issue-02a4ae90b447d0fb--249f1333d0": {
       "issue_title": "사우디에 이어 한국도 미국에 우라늄 농축권한 요청",
@@ -1436,6 +1450,13 @@
       "reason": "주체(프랑스 vs 미 에너지부)가 다름",
       "same_event": false
     },
+    "issue-29ebce6efa6f2fc1--d89aed7e90": {
+      "issue_title": "정부, 핵융합 및 해양용 용융염원자로(MSR) 등 미래 에너지 기술 R&D에 2조1675억원 투자 확정",
+      "keei_item": "일본, 핵융합에너지 연구개발 및 이용 촉진법 제정",
+      "prompt_version": 1,
+      "reason": "한국의 R&D 투자와 일본의 법 제정",
+      "same_event": false
+    },
     "issue-2a04570e1ac9c15e--a33621429d": {
       "issue_title": "한수원, 시운전 재개 이틀 만에 배관 누설로 새울 3호기 수동 정지",
       "keei_item": "중국, Changjiang 3호기 상업운전 시작",
@@ -1525,6 +1546,13 @@
       "keei_item": "스웨덴 Studsvik 등, 연이어 신규 원전 사업 국가보조 신청",
       "prompt_version": 1,
       "reason": "개별 기업 파트너십 vs 다수 기업 보조금 신청",
+      "same_event": false
+    },
+    "issue-2b1e5570e1a565f4--0169ea31eb": {
+      "issue_title": "美 보그틀 원전, 비현실적 일정·품질 미준수로 지연 발생",
+      "keei_item": "미 NRC, AP1000 설계인증 갱신·변경을 위한 직접최종규칙 철회",
+      "prompt_version": 1,
+      "reason": "보그틀 지연과 NRC 설계인증 철회는 별개",
       "same_event": false
     },
     "issue-2b1e5570e1a565f4--3253cf7bb8": {
@@ -1798,6 +1826,13 @@
       "keei_item": "미국 빅테크, 기존 원전 전력구매 및 출력증강 지원 확대",
       "prompt_version": 1,
       "reason": "빅테크의 원전 전력구매 일반 동향과 개별 사안임",
+      "same_event": false
+    },
+    "issue-32b3464da5fc545e--d8baba5223": {
+      "issue_title": "프랑스 EDF, 140억 유로 규모 원전 건설 계약 최종 확정 임박",
+      "keei_item": "프랑스 EDF, 원전 부품 단조공장 Forge+ 건설에 약 10억 유로 투자 승인",
+      "prompt_version": 1,
+      "reason": "원전 건설 계약과 단조공장 투자는 별개",
       "same_event": false
     },
     "issue-3378b2ae28edb71f--a33621429d": {
@@ -3053,6 +3088,13 @@
       "reason": "미국과 일본의 서로 다른 규제 정책 추진 사안임",
       "same_event": false
     },
+    "issue-4f7d0139d81c99ae--9f38a30287": {
+      "issue_title": "네덜란드 정부, 신규 원전 2기 건설 후보지로 테르뇌젠 선정",
+      "keei_item": "네덜란드 정부, 신규 대형원전 2기 건설 우선 후보지로 Terneuzen 선정",
+      "prompt_version": 1,
+      "reason": "네덜란드 신규 원전 후보지 테르뇌젠 선정",
+      "same_event": true
+    },
     "issue-4f846ba326db50d2--dc799316ad": {
       "issue_title": "일본 정부, 안보 3문서 개정…원자력 잠수함 도입 검토 공식화",
       "keei_item": "원자력안전위원회, 연중 상시 정기검사 허용 위한 법령 개정안 의결",
@@ -3065,6 +3107,13 @@
       "keei_item": "프랑스 감사원, 전력 가격 하락 시 EPR2 6기 건설자금 조달난 우려",
       "prompt_version": 1,
       "reason": "A는 예산 반영, B는 자금 조달 우려",
+      "same_event": false
+    },
+    "issue-505ed33f9999cc06--8fc157ab64": {
+      "issue_title": "현대엔지니어링, 불가리아 코즐로두이 원전 7·8호기 BOP·Yard 설계하도용역 수행",
+      "keei_item": "불가리아, Westinghouse·현대건설과 Kozloduy 7·8호기 추가 설계 계약 체결",
+      "prompt_version": 1,
+      "reason": "설계 하도용역과 추가 설계 계약 체결 주체 다름",
       "same_event": false
     },
     "issue-50a0450c20bee9ac--230f7960b4": {
@@ -3907,6 +3956,13 @@
       "reason": "캐나다 SMR 동향과 스웨덴-한미 BWRX-300 협약은 별개 사건",
       "same_event": false
     },
+    "issue-63013dbe7e59bcc8--0d4e9c2451": {
+      "issue_title": "미국 상원, 사우디아라비아 원자력협력협정 반대 결의안 부결… 14일 발효",
+      "keei_item": "미 상원, 미·사우디 원자력 협력협정 반대 결의안 심의 않기로",
+      "prompt_version": 1,
+      "reason": "결의안 부결과 심의 거부로 내용 다름",
+      "same_event": false
+    },
     "issue-63013dbe7e59bcc8--9a0229abcf": {
       "issue_title": "미국 상원, 사우디 원자력 협정 저지 결의안 표결 임박",
       "keei_item": "미국·사우디아라비아, 123 협정 체결",
@@ -4417,6 +4473,13 @@
       "prompt_version": 1,
       "reason": "캐나다 OPG, 피커링 원전 설비 개선",
       "same_event": true
+    },
+    "issue-7237e0b2777bb512--6adbf7f358": {
+      "issue_title": "영국 정부, 가정 난방 수소 계획 철회 및 2030년 수소 생산 10GW 목표 폐기",
+      "keei_item": "한국수출입은행, 두산에너빌리티 SMR 전용 생산설비에 7천억 원 지원 계획",
+      "prompt_version": 1,
+      "reason": "영국 수소 정책과 두산에너빌리티 지원 사업",
+      "same_event": false
     },
     "issue-724a3270a5cb5092--2f256ca9b0": {
       "issue_title": "한국, 미국에 APR1400 2기 포함 신규 원전 8기 건설 합의",
@@ -6266,6 +6329,13 @@
       "reason": "미국 원전 PPA 계약과 네덜란드 원전 FEED 계약으로 별개",
       "same_event": false
     },
+    "issue-a4cff403d7cd67f3--d8baba5223": {
+      "issue_title": "프랑스 EDF, 부이그·에파주·빈치와 EPR2 원전 건설 14조 원 계약 체결 임박",
+      "keei_item": "프랑스 EDF, 원전 부품 단조공장 Forge+ 건설에 약 10억 유로 투자 승인",
+      "prompt_version": 1,
+      "reason": "EPR2 건설 계약과 단조공장 투자는 별개",
+      "same_event": false
+    },
     "issue-a4cff403d7cd67f3--ee5c3e62bc": {
       "issue_title": "프랑스 에마뉘엘 마크롱 대통령, 8기 신규 EPR2 원전 건설 부지 발표",
       "keei_item": "프랑스 감사원, 전력 가격 하락 시 EPR2 6기 건설자금 조달난 우려",
@@ -7162,6 +7232,13 @@
       "reason": "주체, 대상, 국가 모두 다름",
       "same_event": false
     },
+    "issue-bf197f383061ad63--f9cdf7f46b": {
+      "issue_title": "대만 전력공사, 제2원전 구오성 재가동 공식 계획 제출",
+      "keei_item": "대만 Taipower, Kuosheng 1·2호기 운영허가 갱신 신청 및 재가동 계획 제출",
+      "prompt_version": 1,
+      "reason": "대만 구오성 2원전 재가동 계획 제출",
+      "same_event": true
+    },
     "issue-c04e061c59541a01--dc799316ad": {
       "issue_title": "원안위, 원자력발전소 고급관리자 임명 규칙 개정안 심의·의결",
       "keei_item": "원자력안전위원회, 연중 상시 정기검사 허용 위한 법령 개정안 의결",
@@ -7426,6 +7503,13 @@
       "keei_item": "폴란드 OSGE, 자국 내 BWRX-300 14기 건설 관련 CfD 지원 신청",
       "prompt_version": 1,
       "reason": "폴란드 내 BWRX-300 건설 추진 관련 동일 사안",
+      "same_event": true
+    },
+    "issue-c8e0ce8083321cf0--8fc157ab64": {
+      "issue_title": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약 체결…본계약 2027년 연기",
+      "keei_item": "불가리아, Westinghouse·현대건설과 Kozloduy 7·8호기 추가 설계 계약 체결",
+      "prompt_version": 1,
+      "reason": "불가리아 코즐로두이 원전 추가 설계 계약",
       "same_event": true
     },
     "issue-c9f1242ff12ab32a--8fce4c09fa": {
@@ -7776,6 +7860,13 @@
       "keei_item": "미국 Urenco USA, New Mexico 우라늄 농축시설 증설사업 기공식 개최",
       "prompt_version": 1,
       "reason": "Urenco USA 뉴멕시코 증설.",
+      "same_event": true
+    },
+    "issue-d06a57b159bfe217--0169ea31eb": {
+      "issue_title": "미국 원자력규제위원회, 웨스팅하우스 AP1000 설계인증 갱신 최종규칙 철회",
+      "keei_item": "미 NRC, AP1000 설계인증 갱신·변경을 위한 직접최종규칙 철회",
+      "prompt_version": 1,
+      "reason": "미 NRC의 AP1000 설계인증 갱신 최종규칙 철회",
       "same_event": true
     },
     "issue-d06a57b159bfe217--3253cf7bb8": {
@@ -8309,6 +8400,13 @@
       "prompt_version": 1,
       "reason": "개별 사건과 동향/전망",
       "same_event": false
+    },
+    "issue-ddb11f5156a7a1c5--2c6b7fc4af": {
+      "issue_title": "미국 규제위원회, 프레리 아일랜드 원전 계속운전 신청서 접수",
+      "keei_item": "미 NRC, Prairie Island 원전 1·2호기 2차 계속운전 신청서 접수",
+      "prompt_version": 1,
+      "reason": "프레리 아일랜드 원전 2차 계속운전 신청서 접수",
+      "same_event": true
     },
     "issue-ddd7d2806859e642--841ceedbf0": {
       "issue_title": "태국, 2050년 넷제로 목표로 건물 에너지 효율 및 전력망 현대화 추진",
@@ -9064,6 +9162,13 @@
       "keei_item": "미국, 세 번째 선진 원자로 임계 도달로 대통령 행정명령 목표 달성",
       "prompt_version": 1,
       "reason": "정책 동향과 기술 성과",
+      "same_event": false
+    },
+    "issue-f8a238233e10ee27--9f38a30287": {
+      "issue_title": "신규 대형원전 후보지에 경북 영덕군·SMR 후보지에 부산 기장군 선정",
+      "keei_item": "네덜란드 정부, 신규 대형원전 2기 건설 우선 후보지로 Terneuzen 선정",
+      "prompt_version": 1,
+      "reason": "한국 지자체 선정과 네덜란드 후보지 선정",
       "same_event": false
     },
     "issue-f8a238233e10ee27--d65bac9c4d": {
