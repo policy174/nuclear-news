@@ -692,6 +692,16 @@
       "right_title": "산업통상자원부 차관, 체코 원전 사업 점검 및 역량 있는 시공사 선정 강조",
       "same_event": false
     },
+    "008e7e0864752ea7--99cdbbb3cc7244a2": {
+      "embedding_similarity": 0.8413,
+      "left_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 산자부 차관 점검 구분",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "산업통상자원부 차관, 체코 원전 사업 점검 및 역량 있는 시공사 선정 강조",
+      "same_event": false
+    },
     "008e7e0864752ea7--adc1b7fb0d1e5785": {
       "embedding_similarity": 0.8605,
       "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
@@ -17789,6 +17799,16 @@
       "prompt_version": 1,
       "reason": "보조기기 입찰과 시공사 설명회는 다른 사안",
       "reviewed_at": "2026-12-24T01:25:24.369054+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 시공사 선정 사전설명회 개최 및 한전KPS와 시운전 정비 계약 체결",
+      "same_event": false
+    },
+    "075df05f0dd60cbf--99cdbbb3cc7244a2": {
+      "embedding_similarity": 0.842,
+      "left_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 시공사 사전설명회는 별개",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
       "right_title": "한국수력원자력, 체코 두코바니 원전 시공사 선정 사전설명회 개최 및 한전KPS와 시운전 정비 계약 체결",
       "same_event": false
     },
@@ -73482,6 +73502,16 @@
       "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
       "same_event": false
     },
+    "208050689d9c3bc0--adc1b7fb0d1e5785": {
+      "embedding_similarity": 0.8433,
+      "left_title": "팀코리아, 체코 원전사업 차질 없이 적기 준공 약속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "이행 약속과 입찰 공고로 사안 다름",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 개시",
+      "same_event": false
+    },
     "208050689d9c3bc0--d8c36b6bbc2a5f97": {
       "embedding_similarity": 0.8511,
       "left_title": "두산에너빌리티, 체코 두코바니 원전 5.6조원 기자재 계약 유지",
@@ -81511,6 +81541,16 @@
       "reviewed_at": "2026-11-28T09:36:57.201932+00:00",
       "right_title": "원자력정책센터, 제12차 전기본 반영 위해 대형원전 10기 추가 제안",
       "same_event": false
+    },
+    "252a567038857e7a--9ca50009aacbab17": {
+      "embedding_similarity": 0.844,
+      "left_title": "제12차 전기본 원전 공론화위 파행…3대 메가 프로젝트 전력 차질 우려",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "12차 전기본 공론화 지연 다룬 동일 사안",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "제12차 전력수급기본계획 수립 지연…원전 비중 공론화로 해 넘길 듯",
+      "same_event": true
     },
     "252a567038857e7a--9cce19dd41d832cd": {
       "embedding_similarity": 0.8792,
@@ -94942,6 +94982,16 @@
       "right_title": "미셸 스틸 주한미국대사, \"한미 원자력협력은 에너지 안보 강화\"",
       "same_event": true
     },
+    "2b66f80ab8e75451--55310b118c5e4bb0": {
+      "embedding_similarity": 0.8409,
+      "left_title": "정부, 제12차 전기본 앞두고 신규 원전 확대 공론화 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "12차 전기본 원전과 11차 LNG 구분",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "기후에너지환경부, 11차 전기본 LNG 용량시장 정규사업 설명회 개최",
+      "same_event": false
+    },
     "2b66f80ab8e75451--5edec3aed9034230": {
       "embedding_similarity": 0.9111,
       "left_title": "기후에너지환경부, 제11차 전기본 반영 신규 LNG 열병합발전소 용량시장 입찰 추진",
@@ -94951,6 +95001,16 @@
       "reviewed_at": "2026-12-23T16:42:33.415991+00:00",
       "right_title": "11차 전기본 LNG 용량시장 개막 눈앞…열 부문 비가격평가 40점으로 확대",
       "same_event": true
+    },
+    "2b66f80ab8e75451--8c76a67de3114777": {
+      "embedding_similarity": 0.8415,
+      "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄 폐지 로드맵과 LNG 설명회 구분",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "기후에너지환경부, 11차 전기본 LNG 용량시장 정규사업 설명회 개최",
+      "same_event": false
     },
     "2b849451365073d1--3a27f429c8871e1c": {
       "embedding_similarity": 0.8826,
@@ -117652,6 +117712,16 @@
       "right_title": "한국 정부, 미국에 원전 8기 건설 추진…2기는 한국형 원자로 검토",
       "same_event": false
     },
+    "374506be971374ed--55310b118c5e4bb0": {
+      "embedding_similarity": 0.8416,
+      "left_title": "정부, 제12차 전기본 앞두고 신규 원전 확대 공론화 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화 추진과 해외 동향 전망 구분",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "프랑스·대만 원전 회귀 속 한국 제12차 전기본 공론화 지연 우려",
+      "same_event": false
+    },
     "3747695f9e8d6855--3e6f540d9bebb188": {
       "embedding_similarity": 0.9194,
       "left_title": "한수원, 체코 두코바니 원전 시공사 협약 종료 후 2027년 7월 재계약 추진",
@@ -127019,6 +127089,16 @@
       "prompt_version": 1,
       "reason": "한수원 입장의 발표와 대우건설 검토는 별개",
       "reviewed_at": "2026-12-22T22:23:29.658685+00:00",
+      "right_title": "대우건설, 체코 원전 재입찰 참여 검토 및 투트랙 행보",
+      "same_event": false
+    },
+    "3b553911ccaf704c--6cf6152d97e4a307": {
+      "embedding_similarity": 0.8433,
+      "left_title": "한전원자력연료, 체코 두코바니 5·6호기 건설인허가 검토회의 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "인허가 회의와 건설사 재입찰 검토",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
       "right_title": "대우건설, 체코 원전 재입찰 참여 검토 및 투트랙 행보",
       "same_event": false
     },
@@ -164762,6 +164842,16 @@
       "right_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
       "same_event": false
     },
+    "53e20d31b4fe1bbe--56ab1d70700a671b": {
+      "embedding_similarity": 0.8433,
+      "left_title": "윤석열 대통령, 체코 프라하서 한수원 두코바니 원전 수주 계기 전략적 공조 강조",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대통령 프라하 순방과 입찰설명회 구분",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 신규 시공사 선정을 위한 사전설명회 개최",
+      "same_event": false
+    },
     "53e20d31b4fe1bbe--59802c9e63acb7da": {
       "embedding_similarity": 0.8504,
       "left_title": "두산에너빌리티, 체코 스코다JS CEO 창원공장 방문…원전 기자재 협력 논의",
@@ -164922,6 +165012,16 @@
       "right_title": "한국수력원자력, 체코 두코바니 원전 팀코리아 CEO 간담회 개최",
       "same_event": false
     },
+    "53e20d31b4fe1bbe--90e6f82f73fd5f43": {
+      "embedding_similarity": 0.8417,
+      "left_title": "윤석열 대통령, 체코 프라하서 한수원 두코바니 원전 수주 계기 전략적 공조 강조",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대통령 순방 행보와 시공사 설명회",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 신규 시공사 선정 위한 입찰설명회 개최",
+      "same_event": false
+    },
     "53e20d31b4fe1bbe--91791e76f4c3d026": {
       "embedding_similarity": 0.8569,
       "left_title": "윤석열 대통령, 체코 프라하서 한수원 두코바니 원전 수주 계기 전략적 공조 강조",
@@ -164960,6 +165060,16 @@
       "reason": "대통령 발언과 한전KPS 계약 체결로 다름",
       "reviewed_at": "2026-12-16T10:18:52.807456+00:00",
       "right_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "same_event": false
+    },
+    "53e20d31b4fe1bbe--99cdbbb3cc7244a2": {
+      "embedding_similarity": 0.843,
+      "left_title": "윤석열 대통령, 체코 프라하서 한수원 두코바니 원전 수주 계기 전략적 공조 강조",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대통령 순방 발언과 EU 승인은 별개",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
       "same_event": false
     },
     "53e20d31b4fe1bbe--9f7e5f47fdb1fd32": {
@@ -165330,6 +165440,16 @@
       "reason": "대통령 외교활동과 팀코리아 간담회는 별개",
       "reviewed_at": "2026-12-22T21:56:01.412373+00:00",
       "right_title": "한국수력원자력, 체코 원전 사업 팀코리아 CEO 간담회 개최",
+      "same_event": false
+    },
+    "53e20d31b4fe1bbe--eefdb71f2d201383": {
+      "embedding_similarity": 0.8418,
+      "left_title": "윤석열 대통령, 체코 프라하서 한수원 두코바니 원전 수주 계기 전략적 공조 강조",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대통령 발언과 EU 보조금 승인 구분",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "EU 집행위, 체코 두코바니 신규 원전 2기 국가보조금 지원계획 최종 승인",
       "same_event": false
     },
     "53e20d31b4fe1bbe--f5633f3690c356c2": {
@@ -167971,6 +168091,16 @@
       "reviewed_at": "2026-12-20T22:32:15.209858+00:00",
       "right_title": "전력수급기본계획 원전 공론화위, 시민참여단 79.3%가 '2040년 원전 비중 30% 이상' 권고",
       "same_event": true
+    },
+    "55310b118c5e4bb0--84899d46c848aa19": {
+      "embedding_similarity": 0.8435,
+      "left_title": "정부, 제12차 전기본 앞두고 신규 원전 확대 공론화 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화 추진 발표와 토론회 개최 구분",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "원전 공론화위원회, 제12차 전기본 반영 위한 시민참여단 숙의토론회 개최",
+      "same_event": false
     },
     "55310b118c5e4bb0--88be752e2b5f466a": {
       "embedding_similarity": 0.8427,
@@ -171530,6 +171660,16 @@
       "reason": "핵연료·시공사 입찰과 보조기기 사전공고는 별개",
       "reviewed_at": "2026-12-24T15:52:43.875433+00:00",
       "right_title": "한수원, 체코 두코바니 신규원전 보조기기 입찰 사전공고 실시",
+      "same_event": false
+    },
+    "56a434cc6178d60e--61d8002becbcce1f": {
+      "embedding_similarity": 0.8406,
+      "left_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵연료 조율과 보조기기 입찰 구분",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 개시",
       "same_event": false
     },
     "56a434cc6178d60e--62c5b923a217ebe8": {
@@ -178322,6 +178462,16 @@
       "right_title": "추경호 대구시장, 주한 체코대사와 두코바니 원전 연계 산업협력 논의",
       "same_event": false
     },
+    "59802c9e63acb7da--99cdbbb3cc7244a2": {
+      "embedding_similarity": 0.8413,
+      "left_title": "두산에너빌리티, 체코 스코다JS CEO 창원공장 방문…원전 기자재 협력 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업 간 회동과 EU 승인은 별개",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "same_event": false
+    },
     "59802c9e63acb7da--9a0edfde07f61de8": {
       "embedding_similarity": 0.8783,
       "left_title": "두산에너빌리티, 체코 스코다JS CEO 창원공장 방문…원전 기자재 협력 논의",
@@ -183530,6 +183680,16 @@
       "reason": "한수원의 사업 추진과 두산의 기업 간 협력은 별개",
       "reviewed_at": "2026-12-13T00:41:20.477036+00:00",
       "right_title": "두산에너빌리티, 체코 스코다JS와 협력 강화…시공 협상 결렬과 무관",
+      "same_event": false
+    },
+    "5c8c7ab6aafc9d3c--bd0d67004605afe4": {
+      "embedding_similarity": 0.8431,
+      "left_title": "한국수력원자력, 체코 두코바니 원전 건설 차질 없는 추진 및 제3국 협력 재확인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "사업 추진 표명과 특정 협약 체결",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "한수원, 한전KPS와 체코 원전 시공사 선정 및 시운전 정비 협약 체결",
       "same_event": false
     },
     "5c8c7ab6aafc9d3c--bda6c876bce02fbe": {
@@ -211760,6 +211920,16 @@
       "reason": "체코 사업 정상화 논의와 원전수출진흥법 발의",
       "reviewed_at": "2026-12-12T16:35:45.675164+00:00",
       "right_title": "정부, 팀코리아 갈등 방지 위한 '원전수출진흥법' 이달 발의 추진",
+      "same_event": false
+    },
+    "70e8b3a8c2001404--d1e53e41ab4e7a02": {
+      "embedding_similarity": 0.8411,
+      "left_title": "정부, 팀코리아 갈등 방지 위한 '원전수출진흥법' 이달 발의 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "법안 발의 추진과 시공사 재선정",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "한수원, 체코 두코바니 원전 시공사 재선정 추진 및 2029년 본공사 착공 계획",
       "same_event": false
     },
     "70e8b3a8c2001404--d8531177505bee02": {
@@ -256352,6 +256522,16 @@
       "right_title": "EU 집행위원회, 한수원 수주 체코 두코바니 신규 원전 2기 국가보조금 최종 승인",
       "same_event": false
     },
+    "9393f615ede19ad9--d8c36b6bbc2a5f97": {
+      "embedding_similarity": 0.8433,
+      "left_title": "두산에너빌리티, 체코 두코바니 원전 5.6조원 기자재 계약 유지",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업 기자재 계약과 EU 승인은 별개",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "EU 집행위원회, 한수원 수주 체코 두코바니 신규 원전 2기 국가보조금 최종 승인",
+      "same_event": false
+    },
     "9393f615ede19ad9--e063d5cce644311e": {
       "embedding_similarity": 0.856,
       "left_title": "산업통상부, 제4차 한·체코 장관급 두코바니 이행점검 협의체 개최 및 13건 협약 체결",
@@ -261662,6 +261842,16 @@
       "right_title": "IAEA, 한국 정부의 원자력 추진 잠수함 도입 의향 통보 확인",
       "same_event": true
     },
+    "98dbd81a71e24041--adcb04ebd5867d56": {
+      "embedding_similarity": 0.8419,
+      "left_title": "기후에너지환경부, 제12차 전력수급기본계획 수립 위한 원전 공론화 추진계획 국무회의 보고",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기본 국무회의 보고와 LNG 입찰",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "기후에너지환경부, 내년 1월 1.3GW LNG열병합발전소 입찰 공고 실시",
+      "same_event": false
+    },
     "98dbdc1dfb622363--bbd2a88f54b9ebf1": {
       "embedding_similarity": 0.8987,
       "left_title": "한·미, 미국 내 대형원전 건설 추진 및 웨스팅하우스 지분 투자 협상 임박",
@@ -263620,6 +263810,16 @@
       "reason": "시공사 재선정과 EU의 보조금 승인으로 별개",
       "reviewed_at": "2026-12-22T16:23:13.488426+00:00",
       "right_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "same_event": false
+    },
+    "99cdbbb3cc7244a2--e7bad47572b06d4f": {
+      "embedding_similarity": 0.8432,
+      "left_title": "유럽연합 집행위원회, 체코 두코바니 원전 2기 건설 지원계획 승인",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 승인과 간담회 개최는 별개 사안",
+      "reviewed_at": "2026-12-24T21:51:46.847715+00:00",
+      "right_title": "한국수력원자력, 체코 두코바니 원전 성공 위해 '팀코리아' CEO 간담회 개최",
       "same_event": false
     },
     "99cdbbb3cc7244a2--fd9c08b4684a5c07": {
