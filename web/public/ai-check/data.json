@@ -1,5 +1,5 @@
 {
-"as_of": "2026.12.25.",
+"as_of": "2026.12.26.",
 "signal_note": "첫 조회를 기준으로 삼았습니다. 다음 조회부터 달라진 답변과 공식 자료 변경을 여기에 표시합니다.",
 "signals": [
 {
@@ -476,30 +476,34 @@
 }
 ],
 "news": {
-"as_of": "2026.12.25.",
+"as_of": "2026.12.26.",
 "rows": [
 {
 "name": "입지·지역 부담",
-"count": 122,
+"count": 108,
 "top": [
 {
-"t": "창원시의회, 방위·원자력 거점 창원 배제한 공공기관 이전계획 재검토 촉구",
-"u": "https://view.asiae.co.kr/article/2026122423412477696"
+"t": "주낙영 경주시장, 원전도시 경주 소외 지적하며 공공기관 이전 재고 촉구",
+"u": "https://www.kbsm.net/news/view.php?idx=547480"
 },
 {
-"t": "한수원 월성원자력본부, 연말연시 맞아 지역 복지시설에 후원금 전달",
-"u": "https://www.segye.com/newsView/20261224515514?OutUrl=naver"
+"t": "한수원 월성원자력본부, 경주지역 복지시설에 연말 후원금 전달",
+"u": "https://www.kbsm.net/news/view.php?idx=547498"
 },
 {
-"t": "한국수력원자력, 경북 성주 소성리 3.5MW 주민참여형 태양광발전소 착공",
-"u": "https://www.kbsm.net/news/view.php?idx=547464"
+"t": "한울원전 사용후핵연료 저장고 2031년 포화 전망…부지내 건식저장 추진",
+"u": "https://dgmbc.com/NewsArticle/880792"
 }
 ]
 },
 {
 "name": "전력수요",
-"count": 85,
+"count": 72,
 "top": [
+{
+"t": "대형 건설사, 주택 침체 속 원전·AI 데이터센터로 사업구조 재편",
+"u": "https://www.newsway.co.kr/news/view?ud=2026122316254004758"
+},
 {
 "t": "대형 원전 8기 맞먹는 전력 소비…AI 데이터센터 인프라 확충 과제",
 "u": "https://www.chosun.com/economy/tech_it/2026/12/25/BQMSWARQ4FHDDPBFURHXBE2O2Y"
@@ -507,17 +511,17 @@
 {
 "t": "제11차 전력수급기본계획 신규 원전 건설 보류 관련 칼럼",
 "u": "https://www.donga.com/news/Opinion/article/all/20261224/135264834/2"
-},
-{
-"t": "LS증권 수석연구원, 반도체 팹·원전 등 에너지 인프라 건설 업종 유망",
-"u": "https://ilyo.co.kr/?ac=article_view&entry_id=514236"
 }
 ]
 },
 {
 "name": "안전",
-"count": 84,
+"count": 67,
 "top": [
+{
+"t": "경북도, 한국원자력안전재단 등 12개 공공기관 이전 추진",
+"u": "https://www.newsis.com/view/NISX20261224_0003922887"
+},
 {
 "t": "DL이앤씨, 안전감독원 이사회 직할 격상 및 엑스에너지 SMR 표준화 설계 추진",
 "u": "https://www.consumernews.co.kr/news/articleView.html?idxno=771339"
@@ -525,17 +529,35 @@
 {
 "t": "해양수산부·원안위, 해양 SMR 및 원자력 추진선 규제 협력 업무협약 체결",
 "u": "https://www.g-enews.com/view.php?ud=20261224150154315124debea800_1"
+}
+]
 },
 {
-"t": "해양수산부·원자력안전위원회, 해양 SMR 추진선 안전 기준 마련 업무협약",
-"u": "https://www.klnews.co.kr/news/articleView.html?idxno=324269"
+"name": "사용후핵연료",
+"count": 44,
+"top": [
+{
+"t": "한울원전 사용후핵연료 저장고 2031년 포화 전망…부지내 건식저장 추진",
+"u": "https://dgmbc.com/NewsArticle/880792"
+},
+{
+"t": "원자력진흥위원회, 제3차 고준위 방폐물 관리 기본계획 의결",
+"u": "https://www.casenews.co.kr/news/articleView.html?idxno=20335"
+},
+{
+"t": "전북환경운동연합, 한빛원전 건식저장 갈등 포함 7대 환경뉴스 선정",
+"u": "https://news.skbroadband.com/news/articleView.html?idxno=246942"
 }
 ]
 },
 {
 "name": "정보·절차 신뢰",
-"count": 60,
+"count": 38,
 "top": [
+{
+"t": "한국일보, 원전 정책 공론화와 에너지 안보 과제 지적",
+"u": "https://www.hankookilbo.com/news/article/A2026122410120000931?did=NA"
+},
 {
 "t": "전력수급기본계획 원전 공론화 숙의토론회 개최 배경과 집단지성 의의 해설",
 "u": "https://h21.hani.co.kr/arti/culture/science/60315.html"
@@ -543,34 +565,12 @@
 {
 "t": "제12차 전력수급기본계획 원전 공론화 숙의토론회 충남 천안 개최",
 "u": "https://h21.hani.co.kr/arti/culture/science/60315.html"
-},
-{
-"t": "기후에너지환경부, 11차 전기본 LNG 용량시장 정규사업 설명회 개최",
-"u": "http://www.e-platform.net/news/articleView.html?idxno=108196"
-}
-]
-},
-{
-"name": "사용후핵연료",
-"count": 43,
-"top": [
-{
-"t": "전북환경운동연합, 한빛원전 건식저장 갈등 포함 7대 환경뉴스 선정",
-"u": "https://news.skbroadband.com/news/articleView.html?idxno=246942"
-},
-{
-"t": "정부, 73조원 규모 제3차 고준위 방폐물 관리 기본계획 수립",
-"u": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53443"
-},
-{
-"t": "정부, 제13차 원자력진흥위원회 서면 개최…제3차 고준위 방폐물 관리 기본계획 의결",
-"u": "https://www.energydaily.co.kr/news/articleView.html?idxno=206495"
 }
 ]
 },
 {
 "name": "대안 비교",
-"count": 23,
+"count": 21,
 "top": [
 {
 "t": "한국수력원자력, 경북 성주 소성리 3.5MW 주민참여형 태양광발전소 착공",
@@ -602,17 +602,8 @@
 },
 {
 "name": "전기요금·비용",
-"count": 2,
-"top": [
-{
-"t": "대우건설, 체코 원전 주설비공사 재도전…내년 1월 선투입 비용 정산 목표",
-"u": "https://www.newsway.co.kr/news/view?ud=2026121717002584227"
-},
-{
-"t": "언론 사설, 신규 원전 건설 확대에 따른 비용 및 부지 부담 지적",
-"u": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087544"
-}
-]
+"count": 0,
+"top": []
 }
 ]
 },
