@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-25T07:07:23.797945+09:00",
+ "generated_at": "2026-12-25T12:00:36.110179+09:00",
  "window": "7d",
  "items": [
   {
    "keyword": "데이터센터",
-   "count_now": 157,
+   "count_now": 166,
    "count_prev": 141,
-   "direction": "AI 확산으로 국내외 데이터센터 증설과 막대한 전력 수급 과제가 대두되는 가운데, 관련 인프라 투자가 이어지고 있다. 이에 발맞춰 배터리 및 발전설비 등 연관 산업의 공급망 재편과 계약 체결이 활발하게 전개되고 있다.",
+   "direction": "국내외에서 인공지능 산업 성장과 맞물려 막대한 전력 수급 과제가 부각되는 가운데, 수소연료전지 및 소형 모듈 원자로 등 비주택 에너지 인프라를 활용한 전력 공급 사업 추진이 다수 확인된다.",
    "evidence": [
     {
      "hash": "5b01146490b7be72",
@@ -15,25 +15,37 @@
      "date": "2026-12-25"
     },
     {
-     "hash": "1130e8efbe955199",
-     "title_kr": "뉴에라 에너지&디지털, 텍사스 AI 데이터센터 180MW 15년 임대 계약 체결",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854712",
-     "date": "2026-12-24"
+     "hash": "e694ffd1ff73757d",
+     "title_kr": "대우건설, 보령시와 AI 데이터센터 전력 공급용 수소연료전지 사업 협약",
+     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315901",
+     "date": "2026-12-25"
     },
     {
-     "hash": "f82511671e175559",
-     "title_kr": "배터리 3사, AI 데이터센터 및 전력망 ESS 수요 대응 위해 생산라인 전환",
-     "url": "https://www.news2day.co.kr/article/20261223500202",
-     "date": "2026-12-24"
+     "hash": "49ef6c9aa00df48b",
+     "title_kr": "엑스에너지, 데이터센터 전력 공급용 SMR 시장 겨냥",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZOEtGc0lBTlJ6b3FiR1pjV21wXzRlZUN1M3I1ZUdoY2xUX2R2SWVZeS1UT29KbHdvM20yQk55cktLeXluUkIteFRCeW5QOVU2TTk0V3lhem11bDhzd2RXSVVfckpfNERrUnh1ei14aEw0dlhpRkdr?oc=5",
+     "date": "2026-12-25"
     }
    ]
   },
   {
    "keyword": "SMR",
-   "count_now": 140,
+   "count_now": 142,
    "count_prev": 109,
-   "direction": "미국 내 SMR 개발사와 전력 유틸리티 간의 장기 전력구매계약 및 상용화 추진이 이어지고 있다. 국내에서는 조선·해운 분야의 부유식 원전 개념승인 획득과 지자체의 산업 육성 움직임이 맞물려 전개되고 있다.",
+   "direction": "미국 SMR 개발사들이 데이터센터 전력 공급을 목표로 상용화와 터빈 공급 계약 및 전력구매계약을 체결하고 있으며, 국내에서도 부유식 원자력 발전설비 개념승인과 지자체 산단 육성 움직임이 나타나고 있다.",
    "evidence": [
+    {
+     "hash": "49ef6c9aa00df48b",
+     "title_kr": "엑스에너지, 데이터센터 전력 공급용 SMR 시장 겨냥",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZOEtGc0lBTlJ6b3FiR1pjV21wXzRlZUN1M3I1ZUdoY2xUX2R2SWVZeS1UT29KbHdvM20yQk55cktLeXluUkIteFRCeW5QOVU2TTk0V3lhem11bDhzd2RXSVVfckpfNERrUnh1ei14aEw0dlhpRkdr?oc=5",
+     "date": "2026-12-25"
+    },
+    {
+     "hash": "bae5efbcc464d640",
+     "title_kr": "오쿠로 '헤르메스 2' SMR 터빈 공급 계약 체결",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uNFE2WHcwY09ISGJ6N1BQaEc3VVBJQnh6cFN4LXFtbEtoVTNsLTNjR2EwcFRXSkZtRjR6RXlfSE9PbVRqSTM3UjVQb2NfNGZVNHNWWlJBTUNmTGotRllsRHlHWENSVzlBWlhuR01sVlpORV9r?oc=5",
+     "date": "2026-12-25"
+    },
     {
      "hash": "d763c29c4faeef1c",
      "title_kr": "한국선급·HD현대, 120MW급 부유식 원자력 발전설비 개념승인 획득",
@@ -41,15 +53,15 @@
      "date": "2026-12-24"
     },
     {
-     "hash": "644dd62ceefe7196",
-     "title_kr": "카이로스 파워, 헤르메스 2 원전용 옴테라 증기터빈 제조 슬롯 확보",
-     "url": "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant",
-     "date": "2026-12-24"
-    },
-    {
      "hash": "6bd002a1e908319b",
      "title_kr": "미국 비스트라, 아마존·엑스에너지와 20년 SMR PPA 체결",
      "url": "https://www.newspim.com/news/view/20261223000744",
+     "date": "2026-12-24"
+    },
+    {
+     "hash": "2f4f7d4387632784",
+     "title_kr": "한국선급·HD현대, 120MW급 부유식 원전 개념승인 획득",
+     "url": "https://www.sedaily.com/article/20130536",
      "date": "2026-12-24"
     }
    ]
@@ -58,7 +70,7 @@
    "keyword": "한수원",
    "count_now": 119,
    "count_prev": 99,
-   "direction": "한국수력원자력 새울원자력본부의 신임 본부장 취임과 월성본부의 지역 봉사활동이 진행되었다. 이와 함께 EU 집행위원회의 체코 두코바니 신규 원전 국가보조금 최종 승인과 국가핵심기반 재난관리평가 대통령 표창 수상 소식이 겹쳤다.",
+   "direction": "한국수력원자력은 새울원자력본부장 취임 및 월성본부의 지역 봉사활동 등 현장 경영을 이어가는 한편, EU 집행위원회로부터 체코 두코바니 신규 원전 국가보조금 최종 승인을 획득했다.",
    "evidence": [
     {
      "hash": "c6520f33cf148932",
@@ -67,29 +79,29 @@
      "date": "2026-12-25"
     },
     {
-     "hash": "6c11778a08c1e2af",
-     "title_kr": "한수원, EU 집행위원회로부터 체코 두코바니 5·6호기 국가보조금 최종 승인 획득",
-     "url": "https://www.cstimes.com/news/articleView.html?idxno=733215",
+     "hash": "d8f9863817bf8dc9",
+     "title_kr": "한수원 월성본부, 경주 감포읍 전촌1리 벽화 봉사 및 주민 초청 영화 상영",
+     "url": "https://www.segye.com/newsView/20261223516264?OutUrl=naver",
      "date": "2026-12-24"
     },
     {
-     "hash": "cd4adb4764055d12",
-     "title_kr": "한국수력원자력, 국가핵심기반 재난관리평가 대통령 표창 수상",
-     "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?bbsNo=71&integrDeptCode=&key=2289&nttNo=78443&pageIndex=1&searchCnd=all&searchCtgry=&searchKrwd=",
+     "hash": "6c11778a08c1e2af",
+     "title_kr": "한수원, EU 집행위원회로부터 체코 두코바니 5·6호기 국가보조금 최종 승인 획득",
+     "url": "https://www.cstimes.com/news/articleView.html?idxno=733215",
      "date": "2026-12-24"
     }
    ]
   },
   {
    "keyword": "한미정상회담",
-   "count_now": 99,
+   "count_now": 100,
    "count_prev": 44,
-   "direction": "한미 정상회담 후속 조치와 통상 및 안보 압박에 대응하기 위해 정부의 대미 현안 점검 회의와 외교장관 간 통화가 이어졌다. 일각에서는 이번 정상회담 계기에 원자력 및 핵추진 잠수함 등 안보 현안에 대한 실질적 진전이 제한적이었다는 평가가 제기되었다.",
+   "direction": "이재명 대통령이 대미 현안 점검 회의를 주재하여 통상 및 안보 압박 대응 방안을 논의했으며, 마러라고 정상회담 후속 조치를 위한 외교장관 간 통화와 텍사스 발전소 추가 송금 의결 등이 이어졌다.",
    "evidence": [
     {
-     "hash": "b43035f62f1dead9",
-     "title_kr": "미 싱크탱크 전문가들, 한미정상회담 계기 원자력 추진 잠수함 협상 당분간 진전 어려울 것 전망",
-     "url": "https://www.munhwa.com/article/11640965",
+     "hash": "5e9eb6ec715d28fe",
+     "title_kr": "임웅순 외교부 장관, 美루비오 장관과 첫 통화…마러라고 후속조치 논의",
+     "url": "https://www.newsis.com/view/NISX20261224_0003922256",
      "date": "2026-12-24"
     },
     {
@@ -99,10 +111,10 @@
      "date": "2026-12-24"
     },
     {
-     "hash": "706c3d3dfbcf1094",
-     "title_kr": "이재명 대통령, 외교·안보·경제 부처 참석 속 대미 현안 점검 회의 주재",
-     "url": "https://www.yna.co.kr/view/AKR20261224163600001?input=1195m",
-     "date": "2026-12-24"
+     "hash": "c94e8148fe43ba46",
+     "title_kr": "한미 정상회담 앞서 텍사스 발전소 76억달러 추가 송금 의결…안보·통상 연계 과제",
+     "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02043446645681472",
+     "date": "2026-12-23"
     }
    ]
   },
@@ -110,7 +122,7 @@
    "keyword": "핵추진잠수함",
    "count_now": 64,
    "count_prev": 14,
-   "direction": "국방부가 핵추진잠수함 범정부협의체 회의를 개최하고 내년 상세설계 및 건조 착수를 추진하는 가운데, 관련 국방 예산이 확정되었다. 한편 미국과의 핵연료 확보 협상은 지연 양상을 보이며 범정부적 대응 필요성이 제기되고 있다.",
+   "direction": "2027년도 국방 예산안 통과로 장보고 N사업 예산이 확정되었고 국방부가 범정부협의체 회의를 열어 내년 상세설계 및 건조 착수를 추진하는 반면, 한미 간 핵연료 협상은 지연되고 있다.",
    "evidence": [
     {
      "hash": "f234cc39f7db51b0",
@@ -136,14 +148,8 @@
    "keyword": "전력시장",
    "count_now": 61,
    "count_prev": 20,
-   "direction": "미국 전력망 운영사의 용량경매 공급 부족과 국내의 산업용 전기요금 지역별 차등제 시행 발표가 이어졌다. 아울러 전력 수급 불안과 전력 거버넌스 개편 필요성이 국내외 전력 시장의 주요 현안으로 다뤄지고 있다.",
+   "direction": "미국 최대 전력망 PJM의 용량경매 연속 실패 등 AI 전력난이 지속되는 가운데, 국내에서는 내년 4월부터 산업용 전기요금 지역별 차등제가 시행되고 분산에너지 특화지역 지정이 추진된다.",
    "evidence": [
-    {
-     "hash": "e84b720c0196472c",
-     "title_kr": "서울경제 사설, 중국 30년 만의 전력법 개정 계기로 국내 전력 거버넌스 개혁 촉구",
-     "url": "https://www.sedaily.com/article/20130964",
-     "date": "2026-12-25"
-    },
     {
      "hash": "8f049353b52f7208",
      "title_kr": "정부, 내년 4월부터 산업용 전기요금 지역별 차등제 시행…철강업계 부담 완화",
@@ -155,6 +161,24 @@
      "title_kr": "미국 최대 전력망 PJM, AI 전력난 속 전력 확보 3회 연속 실패",
      "url": "https://biz.sbs.co.kr/article_hub/20000354763?division=NAVER",
      "date": "2026-12-24"
+    },
+    {
+     "hash": "ab1d11aa53166c36",
+     "title_kr": "정부, 강원 지역 전력 자급자족 위한 분산에너지 특화지역 지정 추진",
+     "url": "https://biz.heraldcorp.com/article/10979218",
+     "date": "2026-12-24"
+    },
+    {
+     "hash": "ba73dc7baea2a24e",
+     "title_kr": "미국 PJM, 2029/2030년 인도년도 용량경매에서 16.3GW 공급 부족 기록",
+     "url": "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target",
+     "date": "2026-12-24"
+    },
+    {
+     "hash": "082251b74311f27c",
+     "title_kr": "기후에너지환경부, 내년 4월부터 산업용 지역별 차등요금제 시행",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/23/ZIDKTD33F5E6DAWHQ3CKRPMLXQ",
+     "date": "2026-12-23"
     }
    ]
   }
