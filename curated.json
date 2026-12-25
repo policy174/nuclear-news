@@ -264079,5 +264079,691 @@
     "feed": "SMR",
     "domain": "mediapen.com",
     "matched": "SMR"
+  },
+  "dc7c92156a16efad": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "기후에너지환경부, 12차 전기본 수립 총괄위 2040년 최대 전력수요 165GW로 재산정",
+    "summary": "기후에너지환경부 12차 전기본 총괄위원회가 2040년 최대 전력수요를 기존보다 최대 26.8GW 늘어난 158.4~165GW로 재산정했다.",
+    "detail": "기후에너지환경부 산하 12차 전력수급기본계획 수립 총괄위원회가 2040년 국내 최대 전력수요를 158.4~165GW로 재산정했다. 이는 지난 4월 제시한 131.8~138.2GW에서 최대 26.8GW 늘어난 수치로, 대형 원전 약 19기 설비용량에 해당한다. 정부의 3대 메가프로젝트 반영으로 반도체 분야 전력수요가 20.6GW 늘었고 데이터센터 수요도 14.2GW로 확대됐다. 그러나 올해 1~8월 데이터센터 전기사용 신청 철회가 39건에 달해 과잉 추계 우려도 제기된다.",
+    "implication": "AI 데이터센터와 반도체 투자계획을 선별 반영했으나 향후 수요 실현 속도에 따라 대규모 설비 과잉이나 수급 불안 리스크가 상존한다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#12차전기본",
+      "#전력수요",
+      "#데이터센터"
+    ],
+    "related_reports": [],
+    "event_date": "2026-08-01",
+    "event_date_type": "announcement",
+    "event_date_precision": "month",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "[격변 2026] 12차 전기본에 쏠린 눈…AI 전력수요 전망 또 바뀔까",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvNkRTek56Rl9Uai1VbmdJNUcyUWpqdUkxbmZsWTc4YlFPaTN2cTltYlRrdE1ZNEhCX1E3NWZxMnpmQ3ozczNMQzJHSFF3NkNrelFQUg?oc=5",
+    "feed": "정책",
+    "domain": "dailian.co.kr",
+    "matched": "국내 원자력 보도"
+  },
+  "6c8a57950015df97": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "market",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "fuel_cycle",
+      "finance"
+    ],
+    "countries": [],
+    "article_type": "news",
+    "title_kr": "로이터, 엘리베이트 우라늄 주가 및 최신 동향 제공",
+    "summary": "로이터가 엘리베이트 우라늄(Elevate Uranium)의 주가와 관련 최신 시장 동향 정보를 제공했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#우라늄",
+      "#주가시황"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "Elevate Uranium Ltd (ELVUF.PK) | Stock Price & Latest News",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVNXMyVlpCVUcwUHdmVGxhUzM4SURLNmdQN21JdmstX25HdXBjTTlDMUNIQ2x3Ukx6c002b2RwSVhNOGp0OVNOUTJFNVVISjViWDlOcTV5Y0I4SXhraDh3dU5lUlFtT3NNOGs5ZlN3?oc=5",
+    "feed": "정책",
+    "domain": "reuters.com",
+    "matched": "Reuters 원자력"
+  },
+  "706213d1ce88bdb2": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "market",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "smr",
+      "finance"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "로이터, 딥 피션 주가 및 최신 시장 동향 보도",
+    "summary": "로이터가 딥 피션(Deep Fission)의 주가 정보와 최신 기업 동향을 보도했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#SMR",
+      "#주가시황"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "Deep Fission, Inc (FISN.OQ) | Stock Price & Latest News",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DQm84eGt3WjVNU0tvSFN5cllTOU0tU1RJMExpclR0dFlodnBfcWJuR0tZVE9TNG5RRTNNaThGSkhBbGllVzBJVDc3MU9Kc1ptMlo0WEVUUDA4bFZTcklRTWFTWHc5VVNhRWpXVl9pQQ?oc=5",
+    "feed": "정책",
+    "domain": "reuters.com",
+    "matched": "Reuters 원자력"
+  },
+  "848aa8a691815c91": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [
+      "security_trade"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "policy",
+    "title_kr": "외교부, 미국 무역적자 압박 대응해 한미 안보협상 분리 투트랙 추진",
+    "summary": "외교부가 미국의 대한국 무역적자 문제 제기와 한미 안보협상을 분리하는 투트랙 대응에 착수했다.",
+    "detail": "임웅순 외교부 장관이 마코 루비오 미국 국무부 장관과 통화하고 미국의 무역적자 문제 제기에 대응해 안보협상과 분리하는 투트랙 전략을 추진한다. 트럼프 미국 대통령이 한미 정상회담에서 900억 달러 규모의 대한국 무역적자를 거론하며 주한미군 철수 가능성을 언급한 데 따른 후속 조치다. 정부는 대미 투자 이행과 에너지 구매 확대로 무역적자 우려를 해소하면서 핵추진잠수함 및 우라늄 농축·사용후핵연료 권한 확보 등 안보 협의를 진전시키려 하고 있다. 임 장관은 내년 1월 워싱턴DC를 방문해 조인트팩트시트 이행을 논의할 예정이다.",
+    "implication": "미국의 통상 압박과 핵연료주기·안보 현안이 연계되면서 대미 협상의 불확실성이 커지고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한미동맹",
+      "#핵연료주기",
+      "#에너지안보"
+    ],
+    "related_reports": [],
+    "event_date": "2026-01-01",
+    "event_date_type": "scheduled",
+    "event_date_precision": "month",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "'무역적자' 꺼낸 트럼프…한미 안보협상과 분리 대응 시험대",
+    "link": "https://www.mt.co.kr/politics/2026/12/25/2026122416531938916",
+    "feed": "정책",
+    "domain": "mt.co.kr",
+    "matched": "사용후핵연료"
+  },
+  "a3b2ab15b371a29d": {
+    "features": {
+      "event_type": "project_milestone",
+      "korea_relevance": 0,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "규제",
+    "topics": [],
+    "countries": [
+      "GB"
+    ],
+    "article_type": "news",
+    "title_kr": "Nuclear submarine recycled in UK first",
+    "summary": "영국에서 원자력 잠수함 해체 및 재활용 작업이 처음으로 진행됐다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "Nuclear submarine recycled in UK first",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wYnJSd1FQMHNZckszWnlDZUY4blM4ejdQbXNJa1duVzJRQUt2ZFBpTkRrX2NiN0p0eUNkSklLTklXQlhRQ0VfT1pMdUIzRDRQLUhFWURpRUZEaHpQR2RVMmhvZHV1R3VJQmpoN01UOUhEdmt5TlR5OGxUTVY?oc=5",
+    "feed": "정책",
+    "domain": "neimagazine.com",
+    "matched": "Nuclear Engineering International"
+  },
+  "6533cd4ad7446f27": {
+    "features": {
+      "event_type": "project_milestone",
+      "korea_relevance": 1,
+      "market_materiality": 0,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "규제",
+    "topics": [
+      "newbuild"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "article_type": "news",
+    "title_kr": "중국 산먼 원전 3호기, 첫 핵연료 장전 착수",
+    "summary": "중국 산먼 원전 3호기가 운영 전 첫 핵연료 장전 절차에 돌입했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#원전건설",
+      "#핵연료장전"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "Sanmen 3 begins first fuel loading",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VRWUxUndsXy1JM05UWFlNSEExek96WlFmSk5yQTgtNHhDcUpDbWF4Q2hQV1JVdGFGUTRMTlJVTm5wTy1iY05lUW16X1RWeUhzVEN0dFNGYVJ2ZVI3bENSX0gzaGMzMU1YbncwQmlZZmhzTG5UQ2U0?oc=5",
+    "feed": "정책",
+    "domain": "neimagazine.com",
+    "matched": "Nuclear Engineering International"
+  },
+  "3821daaad642de76": {
+    "features": {
+      "event_type": "project_milestone",
+      "korea_relevance": 0,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "fusion"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "Colorado coal site eyes fusion future",
+    "summary": "미국 콜로라도주의 석탄화력발전소 부지가 핵융합 발전 시설 부지로 검토되고 있다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "Colorado coal site eyes fusion future",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FZ0tvQmNtbkhlYnhVdDRldmJaT3dnZWdOS3N1Vnp4UEZvdldJRHNtYXpUeFFqQTc5ZHdLMnVHVTMzQlVyUldUZC02eFIwMHVUazN2emMxVE4zV1l5TEFjaEhTelIwdFEwazdhZ2NLSGhXbUM2MHlZV2dGZw?oc=5",
+    "feed": "정책",
+    "domain": "neimagazine.com",
+    "matched": "Nuclear Engineering International"
+  },
+  "b9d0d135c1bded55": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 0,
+      "market_materiality": 0,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "기술",
+    "topics": [
+      "smr"
+    ],
+    "countries": [
+      "RU"
+    ],
+    "article_type": "corporate",
+    "title_kr": "러시아 로사톰, 고온가스냉각로용 흑연 소재 개발",
+    "summary": "러시아 로사톰이 고온가스냉각로(HTGR)에 적용할 수 있는 특수 흑연 소재를 개발했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#HTGR",
+      "#흑연소재"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "Rosatom develops graphite for HTGR",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YNS1TX0E5ZWdiQnNWOE1mOFkwM196dTA5bDNraktwNjhGbVRRU2RKZFNNQ1lRSDR1RFlnUFp6N3k3bHdjeXZ4cWRBRTM0MTdEbS1qWXhMVFhOR0xyT3ZrMHFVOXFyN3JMS3lYTy1QRmlnTDIzZDVn?oc=5",
+    "feed": "정책",
+    "domain": "neimagazine.com",
+    "matched": "Nuclear Engineering International"
+  },
+  "e8a6f021b7b65be9": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "market",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "analysis",
+    "title_kr": "AI 데이터센터 확대로 전력 인프라 및 전력기기 업종 수혜 전망",
+    "summary": "인공지능 데이터센터 증가로 전력 공급과 냉각, 전력변환 장치 관련 전력기기 업종 투자가 확대되고 있다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#전력인프라",
+      "#전력기기"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "코스피 1만 시대 다시 거론…삼성전자·SK하이닉스 상승 이어갈까",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517889",
+    "feed": "정책",
+    "domain": "pinpointnews.co.kr",
+    "matched": "데이터센터 전력"
+  },
+  "7bbdc96b4c743ab1": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "LG그룹, 파주 AI 데이터센터 임차인으로 구글 확보해 내년 6월 가동",
+    "summary": "LG그룹이 경기 파주에 조성하는 수전용량 200MW 규모의 AI 데이터센터 임차인으로 구글을 확보해 내년 6월 첫 전산동 가동에 나선다.",
+    "detail": "LG그룹이 3조원을 투입해 경기도 파주에 구축 중인 AI 데이터센터의 임차인으로 구글을 확보했다. 전체 수전용량은 약 200MW이며, 50MW 규모의 첫 번째 전산동은 내년 6월 가동을 앞두고 있다. 구글은 생성형 AI 서비스 제미나이와 클라우드 고객이 집중된 수도권의 안정적인 통신 환경을 고려해 파주를 선택했다. LG는 10~15년 장기 임대사업을 통해 안정적인 현금흐름을 창출하고 그룹의 통신 및 공조 기술을 결합할 계획이다.",
+    "implication": "수도권 내 대규모 AI 전력 수요가 현실화되면서 송배전망 및 발전설비 연계 인프라 확충의 필요성이 커지고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#AI수요",
+      "#수도권전력"
+    ],
+    "related_reports": [],
+    "event_date": "2026-06-01",
+    "event_date_type": "scheduled",
+    "event_date_precision": "month",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "[AI 시프트] 구광모의 파주 AI 승부수…구글은 수도권 10년 선점",
+    "link": "https://dealsite.co.kr/articles/175238",
+    "feed": "정책",
+    "domain": "dealsite.co.kr",
+    "matched": "데이터센터 전력"
+  },
+  "38d2077d0c35bd20": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 2,
+      "market_materiality": 1,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "analysis",
+    "title_kr": "AI 산업 성장에 따른 전력기기 및 발전설비 중요성 부각",
+    "summary": "AI 산업 성장에 따른 대규모 데이터센터와 전력 인프라 수요 증가로 전력기기 및 발전설비의 역할이 커지고 있다.",
+    "detail": "크리스마스 조명 등 연말 풍경을 지탱하는 안정적인 전력 공급의 중요성을 조명하며, 최근 인공지능(AI) 산업 성장으로 데이터센터와 전력망 설비 수요가 급증하고 있다고 분석한다. 초고압 변압기와 배전반을 다루는 HD현대일렉트릭, LS일렉트릭, 효성중공업뿐만 아니라 가스터빈과 원전 주기기, SMR 등을 공급하는 두산에너빌리티 등 발전설비 기업들의 역할이 커지고 있다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "루돌프 코가 빛나도 전기는 필요하다…크리스마스의 진짜 조명 담당",
+    "link": "https://theviewers.co.kr/View.aspx?No=4372638",
+    "feed": "정책",
+    "domain": "theviewers.co.kr",
+    "matched": "송전망 건설"
+  },
+  "7c46dffd8780db4f": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 2,
+      "market_materiality": 0,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "regulation"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "경북도, 한국원자력안전재단 등 12개 공공기관 이전 추진",
+    "summary": "경상북도가 한국원자력안전재단을 비롯한 12개 공공기관의 이전을 추진하며 지역 인프라 확충에 나선다.",
+    "detail": "경북도가 이전 대상인 2차 공공기관 12곳을 확정했다. 원자력 분야의 한국원자력안전재단을 비롯해 도로·교통, 우편·물류, 임업, 말산업 분야 기관들이 포함됐다. 총 근무자 수는 1만4141명이며, 한국원자력안전재단에는 78명이 근무하고 있다. 경북도는 이들 기관 이전을 통해 각 분야별 지역 거점을 육성하고 시너지를 창출할 방침이다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "경북 오는 공공기관 12곳 어떤 곳?…\"물류·임·말산업 활성\"",
+    "link": "https://www.newsis.com/view/NISX20261224_0003922887",
+    "feed": "정책",
+    "domain": "newsis.com",
+    "matched": "원자력 정책"
+  },
+  "c6493b3b098e2d64": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 0,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "power_market",
+      "datacenter_ai",
+      "finance"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "미국 11월 핵심 자본재 주문 1.5% 감소…AI 투자 지속성 시험대",
+    "summary": "미국의 11월 핵심 자본재 주문이 예상치와 달리 감소한 가운데 자금 조달 부담과 데이터센터 건설 반발로 AI 투자 지속성이 시험대에 올랐다.",
+    "detail": "미국 상무부 인구조사국이 항공기를 제외한 11월 비국방 핵심 자본재 신규 주문액이 전월 대비 1.5% 감소했다고 발표했다. 로이터 전망치인 0.7% 증가를 밑돈 수치다. 반면 3분기 장비 투자는 연율 22% 성장했다. 한편 모도에너지가 공개한 자료에 따르면 11월까지 미국에서 중단·취소·철회된 데이터센터 사업은 232건에 달하며 이 중 62%가 지역사회 반대와 건설 유예에 기인한 것으로 나타났다.",
+    "implication": "자금 조달 압박과 지역 수용성 갈등이 데이터센터 구축 속도를 제약하며 전력 인프라 투자 흐름에 변수로 작용하고 있다.",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#미국경제",
+      "#데이터센터",
+      "#설비투자"
+    ],
+    "related_reports": [],
+    "event_date": "2025-11-01",
+    "event_date_type": "occurrence",
+    "event_date_precision": "month",
+    "event_date_source": "article_text",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "질주하던 美 설비투자에 제동 신호…AI 투자 지속성 시험대",
+    "link": "https://www.g-enews.com/view.php?ud=202612250815158667fda4f5ab74_1",
+    "feed": "정책",
+    "domain": "g-enews.com",
+    "matched": "데이터센터 전력"
+  },
+  "f8e2a3248528f96f": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 0,
+      "market_materiality": 2,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "finance"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "analysis",
+    "title_kr": "2027년 미국증시 전망 엇갈려…AI 인프라에서 소프트웨어로 관심 이동",
+    "summary": "2027년 미국 S&P500 지수 전망이 엇갈리는 가운데 AI 투자 중심이 인프라에서 수익 창출 기업으로 이동하고 있다.",
+    "detail": "블룸버그가 집계한 월가 전문가들의 2027년 말 S&P500 지수 전망치가 도이체방크 9000에서 스티펠 7000까지 큰 격차를 보였다. AI 초기 성장 과정에서 수혜를 입은 반도체와 전력 설비 등 인프라 공급 기업에서 실제 매출과 이익을 창출하는 소프트웨어 및 클라우드 기업으로 투자자들의 관심이 이동할 가능성이 제기되고 있다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "2027년 미국증시 전망 극과 극…AI 성장에도 반도체주 불안한 이유",
+    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309139",
+    "feed": "정책",
+    "domain": "topstarnews.net",
+    "matched": "데이터센터 전력"
+  },
+  "faf5e2d0940580b2": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 2
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR",
+      "JP"
+    ],
+    "article_type": "analysis",
+    "title_kr": "SK하이닉스 일본 후공정 공장 검토…용인 클러스터 전력·용수 과제 대두",
+    "summary": "SK하이닉스가 일본 미야기현에 반도체 후공정 공장 신설을 검토 중인 가운데 국내 용인 클러스터의 대규모 전력·용수 확보가 과제로 지적됐다.",
+    "detail": "SK하이닉스가 일본 미야기현에 수천억 엔을 투자해 반도체 후공정 공장을 짓는 방안을 추진 중이다. 성사될 경우 한국 반도체 기업의 첫 일본 제조 거점이 된다. SK하이닉스는 확정된 바 없다는 입장이나, 생성형 AI 확산에 따른 고대역폭메모리(HBM) 수요 폭증으로 첨단 패키징 병목 현상을 해소하기 위한 전략적 포석으로 분석된다. 한편 정상 가동 시 15GW 이상의 전력이 필요한 용인 반도체 메가 클러스터는 장거리 송전선로 구축과 주민 수용성, 수자원 확보가 핵심 과제로 꼽힌다.",
+    "implication": "",
+    "why_important": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#SK하이닉스",
+      "#용인클러스터",
+      "#반도체전력"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "cached_at": "2026-12-25T01:02:23.889479+00:00",
+    "title": "[청년발언대] SK하이닉스 일본 거점 검토 둘러싼 시선…산업공학으로 읽...",
+    "link": "https://www.youthdaily.co.kr/news/article.html?no=231625",
+    "feed": "정책",
+    "domain": "youthdaily.co.kr",
+    "matched": "반도체 클러스터 전력"
   }
 }
