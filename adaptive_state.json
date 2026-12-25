@@ -1492,6 +1492,14 @@
       "type": "plant",
       "until": "2026-12-26T00:49:26.506964+00:00"
     },
+    "해수부": {
+      "new_articles": 3,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-25T21:54:03.726577+00:00",
+      "term": "해수부",
+      "type": "org",
+      "until": "2027-01-08T21:54:03.726577+00:00"
+    },
     "해안감시기동대대와": {
       "new_articles": 1,
       "reason": "성과 없음",
@@ -1550,58 +1558,9 @@
     }
   },
   "spent": {
-    "count": 2,
+    "count": 3,
     "date": "2026-12-26"
   },
-  "terms": {
-    "해수부": {
-      "articles": 3,
-      "created_at": "2026-12-23T16:24:08.673570+00:00",
-      "domains": [
-        "nssc.go.kr",
-        "etoday.co.kr",
-        "dongascience.com"
-      ],
-      "evidence": [
-        {
-          "domain": "nssc.go.kr",
-          "hash": "f99cb8894704bf48",
-          "importance": "nice_to_know",
-          "title": "해양수산부·원자력안전위원회, 해양 SMR 규제체계 구축 업무협약 체결"
-        },
-        {
-          "domain": "etoday.co.kr",
-          "hash": "76676a6b5f268426",
-          "importance": "must_read",
-          "title": "해수부·원안위, 해양 SMR 추진선 상용화 대비 안전 규제 협약 체결"
-        },
-        {
-          "domain": "dongascience.com",
-          "hash": "2198ab7aaf123f9c",
-          "importance": "must_read",
-          "title": "정부, 2035년 원자력 추진선 건조 착수 목표로 해양 SMR 규제 정비"
-        }
-      ],
-      "expires_at": "2026-12-26T16:24:08.673570+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-25T15:54:02.569172+00:00",
-      "new_articles": 3,
-      "origin": "auto",
-      "planned_at": "2026-12-25T15:54:00.948005+00:00",
-      "queries_run": 4,
-      "query": "해수부 원자력",
-      "score": 6.6,
-      "status": "extended",
-      "term": "해수부",
-      "ttl_hours": 72,
-      "type": "org",
-      "yield_days": [
-        "2026-12-24"
-      ],
-      "yields": 1,
-      "zero_streak": 2
-    }
-  },
+  "terms": {},
   "version": 1
 }
