@@ -444,6 +444,14 @@
       "type": "plant",
       "until": "2026-12-25T04:09:12.936468+00:00"
     },
+    "대학과협력해": {
+      "new_articles": 3,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-25T00:39:13.383373+00:00",
+      "term": "대학과 협력해",
+      "type": "plant",
+      "until": "2027-01-08T00:39:13.383373+00:00"
+    },
     "두와이힌": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1494,7 +1502,7 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 12,
     "date": "2026-12-25"
   },
   "terms": {
@@ -1556,11 +1564,11 @@
       "expires_at": "2026-12-26T15:39:05.689065+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-24T15:39:07.935898+00:00",
+      "last_run": "2026-12-25T00:39:15.503536+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-24T15:39:05.689065+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-25T00:39:13.383373+00:00",
+      "queries_run": 2,
       "query": "구오성 원전",
       "score": 5.3,
       "status": "tracking",
@@ -1569,7 +1577,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "규모의닌투언": {
       "articles": 1,
@@ -1587,12 +1595,12 @@
       ],
       "expires_at": "2026-12-25T01:06:25.835349+00:00",
       "importance": "must_read",
-      "last_result_count": 3,
-      "last_run": "2026-12-24T01:06:25.835349+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-25T00:39:15.503536+00:00",
       "new_articles": 3,
       "origin": "auto",
-      "planned_at": "2026-12-24T01:06:23.479880+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-25T00:39:13.383373+00:00",
+      "queries_run": 3,
       "query": "규모의 닌투언 원전",
       "score": 3.6,
       "status": "extended",
@@ -1603,7 +1611,7 @@
         "2026-12-24"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "대만전력이탈": {
       "articles": 1,
@@ -1622,11 +1630,11 @@
       "expires_at": "2026-12-25T15:39:05.689065+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-24T15:39:07.935898+00:00",
+      "last_run": "2026-12-25T00:39:15.503536+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-24T15:39:05.689065+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-25T00:39:13.383373+00:00",
+      "queries_run": 2,
       "query": "대만전력이 탈 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1635,56 +1643,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
-    },
-    "대학과협력해": {
-      "articles": 3,
-      "created_at": "2026-12-22T16:09:23.227595+00:00",
-      "domains": [
-        "e-platform.net",
-        "kaeri.re.kr",
-        "epj.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "e-platform.net",
-          "hash": "fed4d52daf84dac4",
-          "importance": "nice_to_know",
-          "title": "한국원자력연구원, 베트남 페트로베트남 대학 대상 원전 도입 정책 과정 개최"
-        },
-        {
-          "domain": "kaeri.re.kr",
-          "hash": "dde7917d262b5c35",
-          "importance": "nice_to_know",
-          "title": "한국원자력연구원, 페트로베트남 대학과 협력해 원전 도입 정책과정 개최"
-        },
-        {
-          "domain": "epj.co.kr",
-          "hash": "4fbfd80c998d0f83",
-          "importance": "nice_to_know",
-          "title": "한국원자력연구원, 베트남 페트로베트남 대학과 원전 도입 정책 교육 개최"
-        }
-      ],
-      "expires_at": "2026-12-24T21:54:14.685037+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-24T18:13:53.554884+00:00",
-      "new_articles": 3,
-      "origin": "auto",
-      "planned_at": "2026-12-24T18:13:51.406861+00:00",
-      "queries_run": 4,
-      "query": "대학과 협력해 원전",
-      "score": 4.6,
-      "status": "extended",
-      "term": "대학과 협력해",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "yields": 2,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "코람코": {
       "articles": 5,
