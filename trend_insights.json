@@ -1,24 +1,36 @@
 {
- "generated_at": "2026-12-26T11:54:42.362204+09:00",
+ "generated_at": "2026-12-27T07:23:21.326266+09:00",
  "window": "7d",
  "items": [
   {
    "keyword": "데이터센터",
-   "count_now": 157,
+   "count_now": 160,
    "count_prev": 151,
-   "direction": "미국 빅테크 기업들의 AI 인프라 투자 확대로 관련 자본지출과 전력 설비 구축이 급증하는 한편, 현장에서는 전력 공급 및 자금 조달 난항에 따른 건설 지연 사례가 동반되고 있다.",
+   "direction": "국내에서는 지자체 중심의 AI 데이터센터 육성과 기업의 전력 효율 기술 공개가 이어지는 한편, 미국에서는 전력 요금 분리 부과 법안 제정과 규제 강화 움직임이 나타났다.",
    "evidence": [
     {
-     "hash": "9f8f6b64972040e0",
-     "title_kr": "미국 빅테크, AI 투자 급증으로 2027년 차입액 1000조원 전망",
-     "url": "https://www.thepublic.kr/news/articleView.html?idxno=333208",
-     "date": "2026-12-26"
+     "hash": "e910c8e9b745bc61",
+     "title_kr": "미국 뉴욕주, 대형 데이터센터 전력요금 분리 부과 법안 서명",
+     "url": "https://www.g-enews.com/view.php?ud=2026122619214261939a1f309431_1",
+     "date": "2026-12-27"
     },
     {
-     "hash": "e7a40d8804247044",
-     "title_kr": "미국 AI 데이터센터 건설 잇단 차질…전력 공급 및 자금 조달 난항",
-     "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89758",
-     "date": "2026-12-26"
+     "hash": "7ade34cd4e3fac14",
+     "title_kr": "전남광주통합특별시, 800조 반도체 및 대규모 AI 데이터센터 육성 본격화",
+     "url": "https://www.yna.co.kr/view/AKR20261222102700054?input=1195m",
+     "date": "2026-12-27"
+    },
+    {
+     "hash": "bcee1f0d3aa7ab9f",
+     "title_kr": "삼성전자, CES 2027서 AI 서버 전력 효율 극대화 메모리 공개",
+     "url": "http://www.popcornnews.net/news/articleView.html?idxno=144950",
+     "date": "2026-12-27"
+    },
+    {
+     "hash": "142b8b54a32cb9c5",
+     "title_kr": "우상호 강원지사, 동해 GS AI 데이터센터 착공 계기로 AI 데이터센터 특구 육성 표명",
+     "url": "https://www.yna.co.kr/view/AKR20261224157500062?input=1195m",
+     "date": "2026-12-27"
     }
    ]
   },
@@ -26,8 +38,14 @@
    "keyword": "SMR",
    "count_now": 121,
    "count_prev": 116,
-   "direction": "미국 SMR 개발사들이 데이터센터 전력 공급을 목표로 터빈 제조 계약을 체결하고 상용화를 추진하는 가운데, 국내 기업들도 생산공장 투자와 부유식 원자력 발전설비 개념승인 획득 등 사업 다각화에 나서고 있다.",
+   "direction": "미국에서는 대형 전력공급업체와 SMR 개발사들이 데이터센터 전력 공급 등을 겨냥한 건설 검토와 터빈 계약을 추진하고 있으며, 국내 지자체와 기업들도 생산공장 투자 및 사업 다각화에 나서고 있다.",
    "evidence": [
+    {
+     "hash": "3d4b9325f90d4afa",
+     "title_kr": "미국 비스트라·아마존, 펜실베이니아주 960MW SMR 건설 검토",
+     "url": "https://www.g-enews.com/view.php?ud=2026122622295635198c1ed9d56c_1",
+     "date": "2026-12-27"
+    },
     {
      "hash": "1f5ac65313287bca",
      "title_kr": "HD현대중공업, SMR 생산공장 투자 추진하며 에너지 사업 확대",
@@ -41,38 +59,50 @@
      "date": "2026-12-25"
     },
     {
-     "hash": "d763c29c4faeef1c",
-     "title_kr": "한국선급·HD현대, 120MW급 부유식 원자력 발전설비 개념승인 획득",
-     "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891833",
-     "date": "2026-12-24"
+     "hash": "8622739ad2a797a6",
+     "title_kr": "미국 카이로스 파워, 옴테라와 증기 터빈 제조 슬롯 예약 계약 체결",
+     "url": "https://www.g-enews.com/view.php?ud=2026122514375853028c1ed9d56c_1",
+     "date": "2026-12-25"
     }
    ]
   },
   {
    "keyword": "한수원",
    "count_now": 98,
-   "count_prev": 98,
-   "direction": "한국수력원자력은 국가핵심기반 재난관리평가에서 최우수 기관으로 선정되는 한편, 홍천 양수발전소 하부댐 예정지 벌목 착수에 반발하는 주민과 시민단체의 백지화 촉구에 직면해 있다.",
+   "count_prev": 97,
+   "direction": "한국수력원자력은 재난관리평가 최우수 기관 선정 및 체코 원전 보도금 승인 소식이 전해진 가운데, 불용 장비 매각과 전자조달시스템 보안 점검 과정에서 개인정보 유출이 확인되어 대조를 이뤘다.",
    "evidence": [
     {
-     "hash": "b9c08d04a615c665",
-     "title_kr": "홍천 양수발전소 하부댐 예정지 벌목 착수… 주민·시민단체 백지화 촉구",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3460745",
+     "hash": "4a9c99c033a93edd",
+     "title_kr": "한수원, 불용 전산장비 감정가 16.5배인 6680만 원에 매각",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/24/SUKENCRIHBFKHPTWWKAF73HLKQ",
      "date": "2026-12-26"
     },
     {
-     "hash": "f8b3cc2e89817cd5",
-     "title_kr": "한국수력원자력, 국가핵심기반 재난관리평가 최우수 기관 선정",
-     "url": "https://www.kbsm.net/news/view.php?idx=547497",
-     "date": "2026-12-25"
+     "hash": "8e249b1ecf998cc6",
+     "title_kr": "한수원, 전자조달시스템 보안 점검서 임직원 개인정보 유출 확인",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2124957",
+     "date": "2026-12-26"
+    },
+    {
+     "hash": "7931aac69228354b",
+     "title_kr": "코스피 상승세 속 외국인 11조원 순매도…체코 원전 보도금 승인 주목",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=762285",
+     "date": "2026-12-26"
+    },
+    {
+     "hash": "7a81a6f578eed942",
+     "title_kr": "한수원, 행안부 주관 2026년 국가핵심기반 재난관리평가 대통령 표창 수상",
+     "url": "https://www.cstimes.com/news/articleView.html?idxno=733386",
+     "date": "2026-12-26"
     }
    ]
   },
   {
    "keyword": "한미정상회담",
-   "count_now": 85,
-   "count_prev": 62,
-   "direction": "한미 정상회담을 계기로 안보협의 재개와 후속 조치 논의가 진행되는 과정에서, 미국 측의 무역적자 연계 압박이 이어지고 원자력 및 핵잠수함 협력의 구체적 진전 여부를 두고 다양한 평가가 제기되고 있다.",
+   "count_now": 62,
+   "count_prev": 84,
+   "direction": "한미 정상회담 이후 미국 측의 무역적자 및 주한미군 분담금 압박이 이어지는 가운데, 국내에서는 원자력 및 핵추진잠수함 협력의 후속 진전 여부와 협상력 평가를 두고 다양한 제언이 제기됐다.",
    "evidence": [
     {
      "hash": "89aa2af20dcc3720",
@@ -81,68 +111,80 @@
      "date": "2026-12-26"
     },
     {
-     "hash": "210079f914239724",
-     "title_kr": "한미 안보협의 재개 합의 속 무역적자 변수 부상",
-     "url": "https://www.yna.co.kr/view/AKR20261224170500504?input=1195m",
-     "date": "2026-12-25"
-    },
-    {
      "hash": "51a60138cbb0905d",
      "title_kr": "미 의회조사국 보고서, 한미 정상회담 후속 협의 지연 및 현안 진전 부재 지적",
      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590048.html",
      "date": "2026-12-25"
+    },
+    {
+     "hash": "0fce1886436f88fd",
+     "title_kr": "신범철 전 차관, 대미 투자와 핵잠 협상 미연계 지적하며 정상회담 비판",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/25/2026122550010.html",
+     "date": "2026-12-25"
+    },
+    {
+     "hash": "b43035f62f1dead9",
+     "title_kr": "미 싱크탱크 전문가들, 한미정상회담 계기 원자력 추진 잠수함 협상 당분간 진전 어려울 것 전망",
+     "url": "https://www.munhwa.com/article/11640965",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "keyword": "전력망",
+   "count_now": 58,
+   "count_prev": 47,
+   "direction": "국내에서는 변전소 확충 지연과 한전의 변압기 입찰 유찰 등으로 전력망 적기 구축에 차질이 우려되는 반면, 관련 기업들은 AI 데이터센터 증설과 노후 전력망 교체 수요에 대응하고 있다.",
+   "evidence": [
+    {
+     "hash": "ebb6f85425f0c5b4",
+     "title_kr": "한전 154㎸ 변압기 입찰 60% 유찰…전력망 적기 구축 차질 우려",
+     "url": "http://www.inews24.com/view/9991914",
+     "date": "2026-12-26"
+    },
+    {
+     "hash": "257bfb66e314d62e",
+     "title_kr": "정부, 변전소 확충 지연 속 재생에너지 연계 차질 지적",
+     "url": "https://www.segye.com/newsView/20261225504206?OutUrl=naver",
+     "date": "2026-12-26"
+    },
+    {
+     "hash": "47b71120fb4fde91",
+     "title_kr": "LS전선, AI 데이터센터 증설과 노후 전력망 교체로 수주잔고 10조원 달성",
+     "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480",
+     "date": "2026-12-26"
     }
    ]
   },
   {
    "keyword": "전력시장",
-   "count_now": 58,
-   "count_prev": 23,
-   "direction": "전력 수요 급증과 도매가격 변동성에 대응하여 국내외에서 전력 거버넌스 개편 및 지역별 차등요금제 시행 준비가 추진되는 동시에, 해외에서는 전력망 확보 난항과 발전설비 계약 사례가 나타나고 있다.",
+   "count_now": 57,
+   "count_prev": 24,
+   "direction": "정부는 송전 비용과 전력 자급률을 반영한 산업용 지역별 차등요금제의 내년 4월 시행과 함께 가정용 전기요금 인상 검토에 착수했으며, 국내외 전력 거버넌스 개편 및 가격 변동성이 주요 화두로 다뤄졌다.",
    "evidence": [
+    {
+     "hash": "9a8a5dc1d1e8b1bc",
+     "title_kr": "정부, 내년 4월부터 산업용 지역별 차등요금제 시행",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/27/NOLY7SSG4ZC5NOYRVBPWSCPR2I",
+     "date": "2026-12-27"
+    },
+    {
+     "hash": "7634bc4407916a87",
+     "title_kr": "정부, 2027년 상반기 가정용 전기요금 인상 검토… 전력 구조 개편 도마 위",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3RHJSSWVwYzZRVXVCN0ZMRWNEWHllaU56bWhCbDczNEdyMDJLRnFfbk5KNWNCM3lpT0xKVWtXLUVxamxjMWlxcWoxMVZKVGdaYVhmUy1hTkxncWFJQVhCdEoyMHVRQTRSTjJr?oc=5",
+     "date": "2026-12-26"
+    },
+    {
+     "hash": "e84b720c0196472c",
+     "title_kr": "서울경제 사설, 중국 30년 만의 전력법 개정 계기로 국내 전력 거버넌스 개혁 촉구",
+     "url": "https://www.sedaily.com/article/20130964",
+     "date": "2026-12-25"
+    },
     {
      "hash": "8f049353b52f7208",
      "title_kr": "정부, 내년 4월부터 산업용 전기요금 지역별 차등제 시행…철강업계 부담 완화",
      "url": "http://www.ferrotimes.com/news/articleView.html?idxno=52258",
      "date": "2026-12-24"
-    },
-    {
-     "hash": "67d1bb3b4db4f3e2",
-     "title_kr": "미국 최대 전력망 PJM, AI 전력난 속 전력 확보 3회 연속 실패",
-     "url": "https://biz.sbs.co.kr/article_hub/20000354763?division=NAVER",
-     "date": "2026-12-24"
-    },
-    {
-     "hash": "ab1d11aa53166c36",
-     "title_kr": "정부, 강원 지역 전력 자급자족 위한 분산에너지 특화지역 지정 추진",
-     "url": "https://biz.heraldcorp.com/article/10979218",
-     "date": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "keyword": "핵추진잠수함",
-   "count_now": 56,
-   "count_prev": 24,
-   "direction": "2027년도 국방 예산안 통과로 장보고 N사업 예산이 확정되고 정부의 범정부협의체 회의에서 상세설계 착수 계획이 재확인된 가운데, 한미 간 원자력 현안 협력의 실질적 진전을 위한 외교적 과제와 제언이 이어지고 있다.",
-   "evidence": [
-    {
-     "hash": "14da80f31de46e61",
-     "title_kr": "정부, 2027년 8000t급 핵추진 잠수함 상세설계 착수",
-     "url": "https://www.g-enews.com/view.php?ud=202612251836089869fbbec65dfb_1",
-     "date": "2026-12-26"
-    },
-    {
-     "hash": "f234cc39f7db51b0",
-     "title_kr": "국회 본회의, 2027년도 국방 예산안 통과로 장보고 N사업 본격 착수",
-     "url": "https://www.joongang.co.kr/article/25490429",
-     "date": "2026-12-24"
-    },
-    {
-     "hash": "2d83a7d221a22a31",
-     "title_kr": "국방부, 핵추진잠수함 범정부협의체 3차 회의 개최…내년 상세설계·건조 착수 추진",
-     "url": "https://www.hani.co.kr/arti/politics/defense/1293381.html",
-     "date": "2026-12-23"
     }
    ]
   }
