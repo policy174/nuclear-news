@@ -1,19 +1,5 @@
 {
   "sent": {
-    "b18444dab5938ea3": "2026-12-12T22:46:01.628432+00:00",
-    "958ff0e39fa52a88": "2026-12-12T22:46:01.628432+00:00",
-    "c177569cdbd902d6": "2026-12-12T22:46:01.628432+00:00",
-    "82f2ffec90ef5276": "2026-12-12T22:46:01.628432+00:00",
-    "7311c2dac88ea5f6": "2026-12-12T22:46:01.628432+00:00",
-    "8abf09ba92c6197a": "2026-12-12T22:46:01.628432+00:00",
-    "3a559f312749e83c": "2026-12-12T22:46:01.628432+00:00",
-    "ff3dde1614dd88f0": "2026-12-12T22:46:01.628432+00:00",
-    "938ecb539ed1d5c3": "2026-12-12T22:46:01.628432+00:00",
-    "9c4b9cc46db1ffd6": "2026-12-12T22:46:01.628432+00:00",
-    "89e53dd1e212cce0": "2026-12-12T22:46:01.628432+00:00",
-    "0f80c2dfe2c64572": "2026-12-12T22:46:01.628432+00:00",
-    "4f9c9113387c9f0a": "2026-12-12T22:46:01.628432+00:00",
-    "9e5c8877a46b742a": "2026-12-12T22:46:01.628432+00:00",
     "ec14af6d338d29ff": "2026-12-13T00:31:26.591921+00:00",
     "8e984505b38b55ce": "2026-12-13T00:31:26.591921+00:00",
     "dfab1783360cfc69": "2026-12-13T00:31:26.591921+00:00",
@@ -5763,12 +5749,15 @@
     "2dada870c3c8efb4": "2026-12-26T22:17:21.152815+00:00",
     "5309bf13a7d46fbd": "2026-12-26T22:17:21.152815+00:00",
     "142b8b54a32cb9c5": "2026-12-26T22:17:21.152815+00:00",
-    "9531c397da3132db": "2026-12-26T22:17:21.152815+00:00"
+    "9531c397da3132db": "2026-12-26T22:17:21.152815+00:00",
+    "12835dd37b96edbc": "2026-12-26T22:47:46.207116+00:00",
+    "f9af4b93a31d8f67": "2026-12-26T22:47:46.207116+00:00",
+    "36c52a1869a8536f": "2026-12-26T22:47:46.207116+00:00"
   },
   "source_yield": {
-    "at": "2026-12-26T22:19:36+00:00",
+    "at": "2026-12-26T22:49:52+00:00",
     "counts": {
-      "한수원 보도자료": 0,
+      "한수원 보도자료": 10,
       "원안위 보도자료": 0,
       "산업부 보도자료": 0,
       "원자력연구원 보도자료": 10,
@@ -5786,23 +5775,19 @@
       "한국원자력통제기술원": 0,
       "한전원자력연료": 1,
       "혁신형 SMR 기술개발사업단": 0,
-      "Reuters 원자력": 4,
-      "La Tribune 원자력": 6,
+      "Reuters 원자력": 5,
+      "La Tribune 원자력": 5,
       "POWER Magazine": 10,
       "Le Monde 에너지": 20,
       "FT 원자력": 5,
       "Les Échos 원자력": 2,
       "E&E News 원자력": 0,
-      "Nuclear Engineering International": 14,
+      "Nuclear Engineering International": 15,
       "Euractiv 원자력": 0,
-      "국내 원자력 보도": 3
+      "국내 원자력 보도": 2
     },
-    "kept": {
-      "한국원자력환경공단": 1,
-      "La Tribune 원자력": 1
-    },
+    "kept": {},
     "errors": {
-      "한수원 보도자료": "ConnectTimeout: HTTPSConnectionPool(host='www.khnp.co.kr', port=443): Max retries exceeded with url: /main/selectBbsNttList.do?bbsNo=71&key=2289 (Caused by Conn",
       "원안위 보도자료": "ConnectTimeout: HTTPSConnectionPool(host='www.nssc.go.kr', port=443): Max retries exceeded with url: /ajaxf/FR_BBS_SVC/BBSViewList.do (Caused by ConnectTimeoutE",
       "산업부 보도자료": "ConnectTimeout: HTTPSConnectionPool(host='www.motir.go.kr', port=443): Max retries exceeded with url: /kor/article/ATCL3f49a5a8c/rss (Caused by ConnectTimeoutEr"
     }
