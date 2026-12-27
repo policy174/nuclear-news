@@ -1,49 +1,61 @@
 {
- "generated_at": "2026-12-27T11:27:37.858883+09:00",
+ "generated_at": "2026-12-28T07:47:01.418621+09:00",
  "window": "7d",
  "items": [
   {
    "keyword": "데이터센터",
-   "count_now": 162,
+   "count_now": 151,
    "count_prev": 151,
-   "direction": "미국 뉴욕주의 전력요금 분리 부과 법안 제정과 미 상무부의 중국 AI 연산자원 규제 강화가 이어지는 가운데, 국내외에서는 AI 데이터센터 투자 확대와 전력 제약 요인이 동시에 부각되고 있다.",
+   "direction": "미국 뉴욕주의 대형 데이터센터 신규 건설 모라토리엄 연장 및 전력요금 분리 부과 법안 제정과 함께, 미국과 일본 등지에서 주민 반대와 지방정부 허가 중단이 사업 추진의 주요 제약 요인으로 작용하고 있다.",
    "evidence": [
     {
-     "hash": "2bcb2d86d710a199",
-     "title_kr": "2027년 AI 데이터센터 투자, 전력 부족과 자금 조달이 성패 좌우",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923027",
-     "date": "2026-12-27"
+     "hash": "6328c19b2a591762",
+     "title_kr": "일본 도쿄 아키시마시, 대규모 데이터센터 건설 반대 주민 소송 제기",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/28/BCMK7GS6FJCRBGUQXKZ5JQIDZM",
+     "date": "2026-12-28"
+    },
+    {
+     "hash": "5a618dc8f26b1b3d",
+     "title_kr": "모도에너지 보고서, 미국 데이터센터 중단 원인의 62%가 주민 반대와 허가 중단",
+     "url": "https://www.g-enews.com/view.php?ud=20261227174521510fbbec65dfb_1",
+     "date": "2026-12-28"
+    },
+    {
+     "hash": "60ea3764dedcdd10",
+     "title_kr": "미국 뉴욕주, 36MW 이상 대형 데이터센터 신규 건설 모라토리엄 2027년까지 연장",
+     "url": "https://www.wikitree.co.kr/articles/1186811",
+     "date": "2026-12-28"
     },
     {
      "hash": "e910c8e9b745bc61",
      "title_kr": "미국 뉴욕주, 대형 데이터센터 전력요금 분리 부과 법안 서명",
      "url": "https://www.g-enews.com/view.php?ud=2026122619214261939a1f309431_1",
      "date": "2026-12-27"
-    },
-    {
-     "hash": "5309bf13a7d46fbd",
-     "title_kr": "미 상무부, 중국의 AI 연산자원 접근 차단 위해 국내외 데이터센터 규제 확대",
-     "url": "https://www.dailian.co.kr/news/view/1731934?sc=Naver",
-     "date": "2026-12-27"
     }
    ]
   },
   {
    "keyword": "SMR",
-   "count_now": 122,
-   "count_prev": 116,
-   "direction": "미국 비스트라와 아마존의 펜실베이니아주 SMR 건설 검토를 비롯해 국내 주요 그룹과 지자체들이 SMR 사업 조직 신설 및 국책사업 육성을 본격화하는 흐름을 보이고 있다.",
+   "count_now": 116,
+   "count_prev": 123,
+   "direction": "한국원자력안전기술원의 안전성 심사 착수와 부산 기장군 부지 선정 등 국내 SMR 도입 절차가 구체화되는 동시에, 미국 내 대규모 SMR 건설 검토와 국내 대기업 및 지자체의 관련 조직 신설 및 투자가 이어지고 있다.",
    "evidence": [
+    {
+     "hash": "a28c864c993e0f38",
+     "title_kr": "한국원자력안전기술원, SMR 안전성 심사 본격 착수… 부산 기장군 부지 평가",
+     "url": "https://www.news2day.co.kr/article/20261227500031",
+     "date": "2026-12-28"
+    },
+    {
+     "hash": "85173d76593f0895",
+     "title_kr": "박완수 경남지사, SMR 및 주력산업 고도화 등 경남 미래 50년 성장동력 육성 추진",
+     "url": "https://www.newspim.com/news/view/20261227000061",
+     "date": "2026-12-28"
+    },
     {
      "hash": "3d4b9325f90d4afa",
      "title_kr": "미국 비스트라·아마존, 펜실베이니아주 960MW SMR 건설 검토",
      "url": "https://www.g-enews.com/view.php?ud=2026122622295635198c1ed9d56c_1",
-     "date": "2026-12-27"
-    },
-    {
-     "hash": "9531c397da3132db",
-     "title_kr": "박완수 경남지사, SMR·우주항공·피지컬AI를 3대 미래산업으로 육성",
-     "url": "https://www.yna.co.kr/view/AKR20261223095000052?input=1195m",
      "date": "2026-12-27"
     },
     {
@@ -56,10 +68,16 @@
   },
   {
    "keyword": "한수원",
-   "count_now": 98,
-   "count_prev": 97,
-   "direction": "한국수력원자력은 체코 두코바니 원전 사업 보조금 승인과 국가핵심기반 재난관리평가 대통령 표창 수상 등이 이뤄진 동시에, 하부댐 예정지 벌목 착수 반발과 전자조달시스템 개인정보 유출 문제에 직면했다.",
+   "count_now": 91,
+   "count_prev": 98,
+   "direction": "한수원은 국가핵심기반 재난관리평가 대통령 표창을 수상하고 체코 두코바니 원전 사업 보조금을 승인받은 한편, 홍천 양수발전소 하부댐 예정지 벌목 착수에 따른 주민 반발과 전자조달시스템 개인정보 유출 문제가 함께 나타났다.",
    "evidence": [
+    {
+     "hash": "46788c2fc8c209fe",
+     "title_kr": "한국수력원자력, 행정안전부 주관 국가핵심기반 재난관리평가서 '대통령 표창' 수상",
+     "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569570",
+     "date": "2026-12-27"
+    },
     {
      "hash": "b9c08d04a615c665",
      "title_kr": "홍천 양수발전소 하부댐 예정지 벌목 착수… 주민·시민단체 백지화 촉구",
@@ -83,47 +101,21 @@
      "title_kr": "한수원, 행안부 주관 2026년 국가핵심기반 재난관리평가 대통령 표창 수상",
      "url": "https://www.cstimes.com/news/articleView.html?idxno=733386",
      "date": "2026-12-26"
-    },
-    {
-     "hash": "f8b3cc2e89817cd5",
-     "title_kr": "한국수력원자력, 국가핵심기반 재난관리평가 최우수 기관 선정",
-     "url": "https://www.kbsm.net/news/view.php?idx=547497",
-     "date": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "keyword": "한미정상회담",
-   "count_now": 62,
-   "count_prev": 84,
-   "direction": "트럼프 미국 대통령이 한미 정상회담에서 무역적자와 주한미군 문제를 연계해 압박한 가운데, 양국 간 후속 협의 지연 및 핵추진잠수함 협상 진전 여부를 두고 다양한 평가가 제기되고 있다.",
-   "evidence": [
-    {
-     "hash": "89aa2af20dcc3720",
-     "title_kr": "트럼프 美 대통령, 한미 정상회담서 무역적자와 주한미군 문제 연계 압박",
-     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398658",
-     "date": "2026-12-26"
-    },
-    {
-     "hash": "51a60138cbb0905d",
-     "title_kr": "미 의회조사국 보고서, 한미 정상회담 후속 협의 지연 및 현안 진전 부재 지적",
-     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590048.html",
-     "date": "2026-12-25"
-    },
-    {
-     "hash": "b43035f62f1dead9",
-     "title_kr": "미 싱크탱크 전문가들, 한미정상회담 계기 원자력 추진 잠수함 협상 당분간 진전 어려울 것 전망",
-     "url": "https://www.munhwa.com/article/11640965",
-     "date": "2026-12-24"
     }
    ]
   },
   {
    "keyword": "전력망",
-   "count_now": 58,
-   "count_prev": 47,
-   "direction": "한전의 변압기 입찰 유찰과 변전소 확충 지연에 따른 재생에너지 연계 차질 우려가 제기되는 한편, LS전선 등 전력기기 업계는 AI 데이터센터 증설과 노후 전력망 교체 수요에 대응하고 있다.",
+   "count_now": 52,
+   "count_prev": 43,
+   "direction": "미국의 대형 데이터센터 건설 중단 조치와 더불어, 국내에서는 변전소 확충 지연에 따른 재생에너지 연계 차질 및 한전의 변압기 입찰 유찰 등 전력망 적기 구축의 어려움이 지속되고 있다.",
    "evidence": [
+    {
+     "hash": "60ea3764dedcdd10",
+     "title_kr": "미국 뉴욕주, 36MW 이상 대형 데이터센터 신규 건설 모라토리엄 2027년까지 연장",
+     "url": "https://www.wikitree.co.kr/articles/1186811",
+     "date": "2026-12-28"
+    },
     {
      "hash": "ebb6f85425f0c5b4",
      "title_kr": "한전 154㎸ 변압기 입찰 60% 유찰…전력망 적기 구축 차질 우려",
@@ -135,20 +127,14 @@
      "title_kr": "정부, 변전소 확충 지연 속 재생에너지 연계 차질 지적",
      "url": "https://www.segye.com/newsView/20261225504206?OutUrl=naver",
      "date": "2026-12-26"
-    },
-    {
-     "hash": "47b71120fb4fde91",
-     "title_kr": "LS전선, AI 데이터센터 증설과 노후 전력망 교체로 수주잔고 10조원 달성",
-     "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480",
-     "date": "2026-12-26"
     }
    ]
   },
   {
    "keyword": "전력시장",
-   "count_now": 57,
-   "count_prev": 24,
-   "direction": "정부가 송전 비용과 전력 자급률을 반영한 산업용 전기요금 지역별 차등제를 내년 4월부터 시행하기로 하고 가정용 전기요금 인상을 검토하는 등 전력 구조 개편이 본격화하고 있다.",
+   "count_now": 51,
+   "count_prev": 32,
+   "direction": "내년 4월 시행되는 산업용 지역별 차등요금제와 분산에너지 특화지역 지정이 추진되는 한편, 한전의 재정 부담 우려와 함께 주택용 등 추가 전기요금 인상 검토가 거론되고 있다.",
    "evidence": [
     {
      "hash": "9a8a5dc1d1e8b1bc",
@@ -157,16 +143,60 @@
      "date": "2026-12-27"
     },
     {
+     "hash": "94617d9e4c51ce02",
+     "title_kr": "기후에너지환경부, 전남광주 남구·서구·북구 분산에너지 특화지역 지정",
+     "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/25/2026122550019.html",
+     "date": "2026-12-27"
+    },
+    {
+     "hash": "17fe6a775a36ff70",
+     "title_kr": "신재일 칼럼, 내년 4월 도입 산업용 전기 지역별 차등요금제와 한전 재정 부담 지적",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=735585",
+     "date": "2026-12-27"
+    },
+    {
      "hash": "7634bc4407916a87",
      "title_kr": "정부, 2027년 상반기 가정용 전기요금 인상 검토… 전력 구조 개편 도마 위",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3RHJSSWVwYzZRVXVCN0ZMRWNEWHllaU56bWhCbDczNEdyMDJLRnFfbk5KNWNCM3lpT0xKVWtXLUVxamxjMWlxcWoxMVZKVGdaYVhmUy1hTkxncWFJQVhCdEoyMHVRQTRSTjJr?oc=5",
      "date": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "keyword": "한미정상회담",
+   "count_now": 44,
+   "count_prev": 102,
+   "direction": "이재명 대통령의 핵추진잠수함 건조 절차 착수 표명과 이에 따른 핵연료 공급 협상 요구가 이어지는 가운데, 트럼프 미국 대통령의 무역적자 및 방위비 연계 압박과 후속 협의의 외교적 과제들이 대두되고 있다.",
+   "evidence": [
+    {
+     "hash": "8402458bbcc10af9",
+     "title_kr": "한국, '장보고-N' 사업단 꾸려 핵추진잠수함 독자 건조 착수",
+     "url": "https://www.hankyung.com/article/202612284449i",
+     "date": "2026-12-28"
     },
     {
-     "hash": "8f049353b52f7208",
-     "title_kr": "정부, 내년 4월부터 산업용 전기요금 지역별 차등제 시행…철강업계 부담 완화",
-     "url": "http://www.ferrotimes.com/news/articleView.html?idxno=52258",
-     "date": "2026-12-24"
+     "hash": "2569ddcec3028e6e",
+     "title_kr": "이재명 대통령, 핵추진잠수함 건조 절차 착공 표명 및 대미 협상 촉구",
+     "url": "https://www.hani.co.kr/arti/opinion/editorial/1293846.html",
+     "date": "2026-12-27"
+    },
+    {
+     "hash": "89aa2af20dcc3720",
+     "title_kr": "트럼프 美 대통령, 한미 정상회담서 무역적자와 주한미군 문제 연계 압박",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398658",
+     "date": "2026-12-26"
+    },
+    {
+     "hash": "210079f914239724",
+     "title_kr": "한미 안보협의 재개 합의 속 무역적자 변수 부상",
+     "url": "https://www.yna.co.kr/view/AKR20261224170500504?input=1195m",
+     "date": "2026-12-25"
+    },
+    {
+     "hash": "51a60138cbb0905d",
+     "title_kr": "미 의회조사국 보고서, 한미 정상회담 후속 협의 지연 및 현안 진전 부재 지적",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590048.html",
+     "date": "2026-12-25"
     }
    ]
   }
