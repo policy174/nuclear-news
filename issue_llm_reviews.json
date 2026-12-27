@@ -1922,6 +1922,16 @@
       "right_title": "미 상원, 데이터센터 인허가 개혁안 심의 개시",
       "same_event": false
     },
+    "0164b3effc4a8d58--2569ddcec3028e6e": {
+      "embedding_similarity": 0.8753,
+      "left_title": "위성락 안보실장, 방미 계기 한미 원자력협정 개정 및 핵잠 협의 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "안보실장 방미 추진과 대통령 표명으로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "이재명 대통령, 핵추진잠수함 건조 절차 착공 표명 및 대미 협상 촉구",
+      "same_event": false
+    },
     "0179181b1fac5b23--05c85509f6f0a3c0": {
       "embedding_similarity": 0.8681,
       "left_title": "미국 NRC, 신형 원전 인허가에 연방 실증 데이터 활용 허용 최종 규정 확정",
@@ -6712,6 +6722,26 @@
       "right_title": "싱가포르 장관, 한국을 SMR 등 에너지 협력 최적 파트너로 언급",
       "same_event": false
     },
+    "0373456c51fb0fca--2569ddcec3028e6e": {
+      "embedding_similarity": 0.8734,
+      "left_title": "한미 정상, 마러라고 회담서 핵추진잠수함 및 원자력협정 개정 협의 가속화 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한미정상회담 합의와 대통령의 별도 입장 표명",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "이재명 대통령, 핵추진잠수함 건조 절차 착공 표명 및 대미 협상 촉구",
+      "same_event": false
+    },
+    "0373456c51fb0fca--ac8d4998286ad3dd": {
+      "embedding_similarity": 0.8752,
+      "left_title": "한미 정상, 마러라고 회담서 핵추진잠수함 및 원자력협정 개정 협의 가속화 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한미 정상 회담 합의와 당정 합의로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "당정, 한국형 핵잠수함 특별법 합의 및 대통령 직속 컨트롤타워 추진",
+      "same_event": false
+    },
     "0375c03b0739f1dc--3936f98b28485c84": {
       "embedding_similarity": 0.8526,
       "left_title": "정부, 12차 전기본서 2040년 재생에너지 설비 220GW 확대 방안 제시",
@@ -9091,6 +9121,16 @@
       "reviewed_at": "2026-09-14T05:58:11.451279+00:00",
       "right_title": "이상일 용인시장, 반도체 산단 전력·용수 공급 갈등 해결 촉구",
       "same_event": true
+    },
+    "047525680ba56f54--e7a40d8804247044": {
+      "embedding_similarity": 0.8718,
+      "left_title": "미국 AI 데이터센터 건설 잇단 차질…전력 공급 및 자금 조달 난항",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "업계 전반 동향과 특정 기업의 공사 중단",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "미국 AI 데이터센터 인프라 기업 엔스케일, 자금 조달 지연으로 2GW 발전기 공사 중단",
+      "same_event": false
     },
     "0476e4381f700df9--076036e9576007bc": {
       "embedding_similarity": 0.8682,
@@ -15530,6 +15570,36 @@
       "reason": "다른 사안",
       "reviewed_at": "2026-08-25T09:49:39.770135+00:00",
       "right_title": "[ESGX 이슈 5] AI 데이터센터, 전력 다음은 ‘물’…구글 6000만달러 추가...",
+      "same_event": false
+    },
+    "06c962652e55686a--c2f97abfa39e04ed": {
+      "embedding_similarity": 0.8754,
+      "left_title": "정부, 200조 넘은 한전 부채 해소 위해 내년 주택용 전기요금 인상 검토",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "요금 인상 검토와 요금 동결 동향으로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "발전 연료비 50% 급등에도 전기요금 동결…한전 재정 부담 가중",
+      "same_event": false
+    },
+    "06cb8110978ec303--a69172af61c8159f": {
+      "embedding_similarity": 0.872,
+      "left_title": "효성중공업, 미국 기술기업과 AI 데이터센터용 초고압변압기 공급계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 변압기 공급계약",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "HD현대일렉트릭, 미 텍사스 엔시날 발전소 1단계 변압기 공급계약 체결",
+      "same_event": false
+    },
+    "06cb8110978ec303--fb7c0eca25159109": {
+      "embedding_similarity": 0.9091,
+      "left_title": "HD현대일렉트릭, 울산·미국 전력기기 시설에 5919억 원 투자 단행",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "설비 투자 발표와 공급계약 체결로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "HD현대일렉트릭, 미 텍사스 엔시날 발전소 1단계 변압기 공급계약 체결",
       "same_event": false
     },
     "06d19dc122234889--0a3a69c9a73e8bbe": {
@@ -35582,6 +35652,16 @@
       "right_title": "삼성물산, 스웨덴 SMR 사업 전략적 파트너 참여로 해외 시장 공략 가속화",
       "same_event": false
     },
+    "0f40ed0e5357d15b--5309bf13a7d46fbd": {
+      "embedding_similarity": 0.8729,
+      "left_title": "미 상무부, 중국의 AI 연산자원 접근 차단 위해 국내외 데이터센터 규제 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "상무부 규제와 하원 입법안은 별개 사안",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "미국 하원, 지역사회 승인권 강화 담은 AI 권리장전 공개",
+      "same_event": false
+    },
     "0f587599088da9bd--16cd80be8c21eb0f": {
       "embedding_similarity": 0.8448,
       "left_title": "한수원, 신한울원전 2호기 계획예방정비 착수…내년 2월 발전 재개",
@@ -35931,6 +36011,16 @@
       "reviewed_at": "2026-12-20T22:32:15.209858+00:00",
       "right_title": "환경단체, 제12차 전기본 현행 계획 유지 시 2038년 온실가스 목표 43% 초과 분석 발표",
       "same_event": true
+    },
+    "0f80c2dfe2c64572--9b5e11e3a0a2bbf1": {
+      "embedding_similarity": 0.8923,
+      "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "세부 수립 내용과 발표 일정 보도로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
+      "same_event": false
     },
     "0f80c2dfe2c64572--9ec845292b71df4e": {
       "embedding_similarity": 0.8534,
@@ -47730,6 +47820,16 @@
       "reason": "미 상원 법안과 뉴욕주 법안으로 주체 다름",
       "reviewed_at": "2026-12-26T21:34:13.444189+00:00",
       "right_title": "미국 뉴욕주, 대규모 AI 데이터센터 전력·환경 규제 강화 법안 서명",
+      "same_event": false
+    },
+    "142185792358937f--5309bf13a7d46fbd": {
+      "embedding_similarity": 0.8714,
+      "left_title": "미국 뉴욕주, 대규모 AI 데이터센터 전력·환경 규제 강화 법안 서명",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "뉴욕주 법안과 미 상무부 규제는 별개",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "미 상무부, 중국의 AI 연산자원 접근 차단 위해 국내외 데이터센터 규제 확대",
       "same_event": false
     },
     "142185792358937f--551424c0d3848ba9": {
@@ -74412,6 +74512,16 @@
       "right_title": "정부, 알래스카 LNG 및 미국 원전 사업성 검토를 위한 자문기관 이번 주 선정",
       "same_event": false
     },
+    "206bbc87b9e069b0--c78865a72fdee9c3": {
+      "embedding_similarity": 0.8736,
+      "left_title": "미국 애리조나주, 스페이스X 500억 달러 데이터센터 승인 불복 항소 제기",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "스페이스X 애리조나 데이터센터 승인 관련 사건",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "스페이스X, 애리조나주 500억달러 AI 캠퍼스 첫 승인 획득…최대 6GW 전력 조달 난관",
+      "same_event": true
+    },
     "207530a7b74b1572--5c7b0142bbf7bc01": {
       "embedding_similarity": 0.8499,
       "left_title": "원안위, 2027년 예산 3079억 원 확정…SMR 규제 및 R&D 확대",
@@ -83520,6 +83630,56 @@
       "reason": "AI 데이터센터 전력비 전가 vs 규제 피해 이동",
       "reviewed_at": "2026-08-17T21:36:54.783177+00:00",
       "right_title": "데이터센터, 규제 피해 선진국에서 개도국으로 이동 추세",
+      "same_event": false
+    },
+    "2569ddcec3028e6e--3b8f0d8da655d085": {
+      "embedding_similarity": 0.8795,
+      "left_title": "한미 안보협상 앞두고 우라늄 농축·재처리 권한 쟁점 부각",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "쟁점 분석 기사와 대통령 공식 표명으로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "이재명 대통령, 핵추진잠수함 건조 절차 착공 표명 및 대미 협상 촉구",
+      "same_event": false
+    },
+    "2569ddcec3028e6e--4a14ad3cd312afd8": {
+      "embedding_similarity": 0.8826,
+      "left_title": "위성락 국가안보실장, 한미 핵추진 잠수함 및 농축·재처리 협의 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "안보실장 합의 발표와 대통령 표명으로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "이재명 대통령, 핵추진잠수함 건조 절차 착공 표명 및 대미 협상 촉구",
+      "same_event": false
+    },
+    "2569ddcec3028e6e--79f6e7b1a028fa60": {
+      "embedding_similarity": 0.8862,
+      "left_title": "정부, 핵추진잠수함 사업 착수…핵연료 협상은 답보",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵추진잠수함 사업 착수 및 착공 표명",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "이재명 대통령, 핵추진잠수함 건조 절차 착공 표명 및 대미 협상 촉구",
+      "same_event": true
+    },
+    "2569ddcec3028e6e--9c42d6549abd9d2e": {
+      "embedding_similarity": 0.8767,
+      "left_title": "한미 정상, 내년 초 우라늄 농축·사용후핵연료 재처리 협의 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정상 간 합의와 대통령 개별 표명으로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "이재명 대통령, 핵추진잠수함 건조 절차 착공 표명 및 대미 협상 촉구",
+      "same_event": false
+    },
+    "2569ddcec3028e6e--cce86997ec0efd48": {
+      "embedding_similarity": 0.8897,
+      "left_title": "위성락 실장 방미 계기로 한미 핵추진잠수함 및 우라늄 농축 협의 재가동",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "안보실장 방미 협의와 대통령 표명으로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "이재명 대통령, 핵추진잠수함 건조 절차 착공 표명 및 대미 협상 촉구",
       "same_event": false
     },
     "257cd09985bc016c--b795e4f7e7503f80": {
@@ -92742,6 +92902,16 @@
       "right_title": "임웅순 외교장관, 미 루비오 국무장관과 통화…내년 1월 방미 논의",
       "same_event": true
     },
+    "2a1709700f48f37c--c51b18856ba714c1": {
+      "embedding_similarity": 0.9119,
+      "left_title": "한미 외교장관 전화 통화…동맹 현대화 및 안보 현안 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한미 외교장관 첫 전화 통화 보도",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "한·미 외교장관 첫 통화… 팩트시트 이행과 동맹 현대화 강조점 차이",
+      "same_event": true
+    },
     "2a24f61d81da9ef0--61e006648cb33b39": {
       "embedding_similarity": 0.8478,
       "left_title": "미국 정부, 한·미 핵연료 주기 협력 가능성 시사 및 123협정 개정 과제 언급",
@@ -92882,6 +93052,16 @@
       "right_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
       "same_event": false
     },
+    "2a2be1f23ad5437c--57384b50f2ade319": {
+      "embedding_similarity": 0.8752,
+      "left_title": "SK온, 북미 ESS 시장 공략 강화…네오볼타와 9GWh 배터리 팩 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "수주 기업 및 계약 내용 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "same_event": false
+    },
     "2a2be1f23ad5437c--735ba8bdac9c86ba": {
       "embedding_similarity": 0.8869,
       "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
@@ -92932,6 +93112,46 @@
       "right_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
       "same_event": false
     },
+    "2a2be1f23ad5437c--a69172af61c8159f": {
+      "embedding_similarity": 0.8741,
+      "left_title": "효성중공업, 미국 기술기업과 AI 데이터센터용 초고압변압기 공급계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 수주 건",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "same_event": false
+    },
+    "2a2be1f23ad5437c--aa1bf3ab685844e7": {
+      "embedding_similarity": 0.8748,
+      "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 실적 보도",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "가온전선, 북미 AI 데이터센터 수요 힘입어 매출 2조 겨냥",
+      "same_event": false
+    },
+    "2a2be1f23ad5437c--b56cbd443f41f6b6": {
+      "embedding_similarity": 0.8741,
+      "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업 수주와 기술 규격 전환은 다른 사안",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "엔비디아, 2027년까지 AI 데이터센터 전력 배전 800V 직류로 전환 추진",
+      "same_event": false
+    },
+    "2a2be1f23ad5437c--d27fef845188196d": {
+      "embedding_similarity": 0.8728,
+      "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 계약 수주",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "HD건설기계, 메사 파워 솔루션즈와 3800억 원 규모 가스 발전용 엔진 공급 계약 체결",
+      "same_event": false
+    },
     "2a2be1f23ad5437c--dc03d0f474d6d06f": {
       "embedding_similarity": 0.8861,
       "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
@@ -92940,6 +93160,26 @@
       "reason": "서로 다른 기업의 별개 수주 건",
       "reviewed_at": "2026-12-27T02:37:59.837745+00:00",
       "right_title": "가온전선, 미국서 1340억 원 규모 전력 인프라 수주…수주잔고 1조 돌파",
+      "same_event": false
+    },
+    "2a2be1f23ad5437c--ea1bd6f457d906aa": {
+      "embedding_similarity": 0.8727,
+      "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "누적 수주 달성과 3분기 실적 발표는 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "LS일렉트릭, 북미 배전·송전 수요 확대에 3분기 영업이익 급증",
+      "same_event": false
+    },
+    "2a2be1f23ad5437c--f10445234f3426ea": {
+      "embedding_similarity": 0.8739,
+      "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 수주 건",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "동화일렉트로라이트, 미국서 ESS용 전해액 3만톤 추가 수주",
       "same_event": false
     },
     "2a456dc6a2cf23f3--4613e502c176386a": {
@@ -141252,6 +141492,16 @@
       "right_title": "미국 뉴욕주, 20MW 이상 대형 데이터센터 규제 법안 서명",
       "same_event": false
     },
+    "4202015e34ab82c9--e7a40d8804247044": {
+      "embedding_similarity": 0.8736,
+      "left_title": "미국 민주당, 데이터센터 거부권 및 전력비용 부담 담은 AI권리장전 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정치권 법안 추진과 산업 전반 동향",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "미국 AI 데이터센터 건설 잇단 차질…전력 공급 및 자금 조달 난항",
+      "same_event": false
+    },
     "4202015e34ab82c9--e910c8e9b745bc61": {
       "embedding_similarity": 0.8612,
       "left_title": "미국 민주당, 데이터센터 거부권 및 전력비용 부담 담은 AI권리장전 추진",
@@ -152760,6 +153010,16 @@
       "reason": "서로 다른 사안 및 주체",
       "reviewed_at": "2026-11-15T00:55:39.510992+00:00",
       "right_title": "무보, 슬로바키아 수출입은행과 원전·에너지 금융협력 강화",
+      "same_event": false
+    },
+    "4b1f87db634d25b1--c2f97abfa39e04ed": {
+      "embedding_similarity": 0.874,
+      "left_title": "정부, 200조 넘은 한전 부채 해소 위해 내년 주택용 전기요금 인상 검토",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주택용 인상 검토와 지역별 차등제는 별개",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "정부, 내년 4월 지방 공장 대상 지역별 차등요금제 도입 검토",
       "same_event": false
     },
     "4b27bab8e9e2b289--c310bb0ae589199c": {
@@ -169212,6 +169472,16 @@
       "right_title": "EU 집행위원회, 역내 데이터센터 용량 5~7년 내 3배 확대 추진",
       "same_event": false
     },
+    "544fb3b9c79f124b--ac8d4998286ad3dd": {
+      "embedding_similarity": 0.8752,
+      "left_title": "당정, 한국형 핵잠수함 특별법 합의 및 대통령 직속 컨트롤타워 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "당정 합의와 국방부 TF 회의는 별개 사안",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "국방부, 핵잠 범정부 TF 3차 회의 개최…내년 상세설계 착수 목표",
+      "same_event": false
+    },
     "54546cb8c4dd7095--594cd8d4412b269d": {
       "embedding_similarity": 0.8821,
       "left_title": "美 중간선거서 AI 데이터센터 건설 규제안 44건 통과, 주민 반발 확산",
@@ -170562,6 +170832,16 @@
       "right_title": "대한전선, 호주 트랜스그리드와 450억원 규모 330kV 전력망 구축 계약 체결",
       "same_event": false
     },
+    "551424c0d3848ba9--e7a40d8804247044": {
+      "embedding_similarity": 0.8741,
+      "left_title": "미국 AI 데이터센터 건설 잇단 차질…전력 공급 및 자금 조달 난항",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "업계 전반 동향과 특정 주의 규제 발표",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "미국 뉴욕주, 2027년 말까지 대형 데이터센터 신규 허가 중단",
+      "same_event": false
+    },
     "551f451a001f0e09--742c43e9aa3d49dd": {
       "embedding_similarity": 0.8565,
       "left_title": "소프트뱅크, 美 오하이오에 9.2GW급 AI 데이터센터용 가스 발전소 추진",
@@ -171130,6 +171410,16 @@
       "reason": "정부 공론화 추진과 공론화위 협상은 별개",
       "reviewed_at": "2026-12-22T21:56:01.412373+00:00",
       "right_title": "원전 공론화위원회, 4시간 마라톤 협상에도 입장 차 좁히지 못해",
+      "same_event": false
+    },
+    "55310b118c5e4bb0--9b5e11e3a0a2bbf1": {
+      "embedding_similarity": 0.8765,
+      "left_title": "정부, 제12차 전기본 앞두고 신규 원전 확대 공론화 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화 추진과 정부안 공개 일정 차이",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
       "same_event": false
     },
     "55310b118c5e4bb0--9ec845292b71df4e": {
@@ -187961,6 +188251,16 @@
       "reviewed_at": "2026-11-11T02:56:16.486703+00:00",
       "right_title": "\"美중간선거 '블루 웨이브' 되면 AI 종목 매도세 확산 가능성\"",
       "same_event": false
+    },
+    "5d7e197ef624b27c--f64d1b2239fdd371": {
+      "embedding_similarity": 0.8733,
+      "left_title": "정부, 2차 공공기관 이전 계획 확정…한국원자력안전재단 등 경북 배정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부의 2차 공공기관 경북 이전 발표",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "정부 2차 공공기관 이전 발표… 경북에 원자력 에너지 관련 기관 배치",
+      "same_event": true
     },
     "5d7fa9672c8f5e36--959a0bd83cc42eea": {
       "embedding_similarity": 0.8619,
@@ -211292,6 +211592,16 @@
       "right_title": "원전 공론화위원회, 4시간 마라톤 협상에도 입장 차 좁히지 못해",
       "same_event": false
     },
+    "6cd520def51f9603--9b5e11e3a0a2bbf1": {
+      "embedding_similarity": 0.8639,
+      "left_title": "한수원노조, 제12차 전기본 지연 비판 및 에너지 정책 조직 개편 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "노조 입장 발표와 정부안 공개 일정 차이",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
+      "same_event": false
+    },
     "6cd520def51f9603--9ec845292b71df4e": {
       "embedding_similarity": 0.8415,
       "left_title": "한수원노조, 제12차 전기본 지연 비판 및 에너지 정책 조직 개편 촉구",
@@ -222351,6 +222661,16 @@
       "reviewed_at": "2026-12-20T15:51:52.794426+00:00",
       "right_title": "원전 공론화위원회, 4시간 마라톤 협상에도 입장 차 좁히지 못해",
       "same_event": true
+    },
+    "7405f96fe511eed8--9b5e11e3a0a2bbf1": {
+      "embedding_similarity": 0.8472,
+      "left_title": "제12차 전기본 원전 공론화 숙의토론 완료… 17일 최종 권고안 발표",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화 토론 완료와 정부안 공개 일정 차이",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
+      "same_event": false
     },
     "7405f96fe511eed8--a072c8e98323797b": {
       "embedding_similarity": 0.8945,
@@ -233430,6 +233750,16 @@
       "reason": "개별 권고안과 전반적 쟁점 동향",
       "reviewed_at": "2026-12-19T09:18:07.096008+00:00",
       "right_title": "제12차 전기본 수립 앞두고 원전 비중 확대 및 공론화 절차 쟁점화",
+      "same_event": false
+    },
+    "7b26a695cb81ca96--9b5e11e3a0a2bbf1": {
+      "embedding_similarity": 0.843,
+      "left_title": "원전 공론화위원회, 2040년 원전 비중 30~50% 확대 정책권고안 제출",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "권고안 제출과 정부안 공개 일정 차이",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
       "same_event": false
     },
     "7b26a695cb81ca96--a072c8e98323797b": {
@@ -254032,6 +254362,16 @@
       "right_title": "기후에너지환경부, 내년 1월 1.3GW LNG열병합발전소 입찰 공고 실시",
       "same_event": false
     },
+    "8c76a67de3114777--9b5e11e3a0a2bbf1": {
+      "embedding_similarity": 0.8623,
+      "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄폐지 로드맵과 정부안 공개 일정 차이",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
+      "same_event": false
+    },
     "8c76a67de3114777--adcb04ebd5867d56": {
       "embedding_similarity": 0.8753,
       "left_title": "기후에너지환경부, 제12차 전력수급기본계획 수립 위한 원전 공론화 추진계획 국무회의 보고",
@@ -257770,6 +258110,16 @@
       "reason": "대미투자 연기와 웨스팅하우스 협상",
       "reviewed_at": "2026-09-17T23:22:51.559359+00:00",
       "right_title": "한미, 웨스팅하우스 지분 협상 중 사용후핵연료 처리시설 요구",
+      "same_event": false
+    },
+    "9147c68d6bdf4107--9b5e11e3a0a2bbf1": {
+      "embedding_similarity": 0.8787,
+      "left_title": "정부, 2040년 석탄발전 폐쇄 계획 발표 속 신규 원전 규모는 미정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 폐쇄 발표와 정부안 일정으로 다름",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
       "same_event": false
     },
     "91507f1caaec5c91--d4e05d6fb5c92209": {
@@ -272380,6 +272730,36 @@
       "reason": "업계 전반의 동향을 다룬 별개 기사",
       "reviewed_at": "2026-11-16T05:13:54.919894+00:00",
       "right_title": "국내 대형 건설사, AI·반도체 인프라 및 소형모듈원전(SMR) 등 신사업 확장",
+      "same_event": false
+    },
+    "9b5e11e3a0a2bbf1--9ec845292b71df4e": {
+      "embedding_similarity": 0.8522,
+      "left_title": "전력수급기본계획 원전 공론화위, 2040년 수요 따라 원전 비중 30~50% 권고",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "위원회 권고안과 정부안 공개 일정 차이",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
+      "same_event": false
+    },
+    "9b5e11e3a0a2bbf1--eced633be71b94b3": {
+      "embedding_similarity": 0.8789,
+      "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "권고안 발표와 정부안 공개 일정 차이",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
+      "same_event": false
+    },
+    "9b5e11e3a0a2bbf1--fd905aef340742d9": {
+      "embedding_similarity": 0.8513,
+      "left_title": "임이자 의원, 제12차 전력수급기본계획 정부안 지연 원인 진단 정책토론회 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "의원 토론회 개최와 정부안 공개 일정 차이",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
       "same_event": false
     },
     "9b69e2ecf8627388--e28a111c9e78dcdb": {
@@ -307502,6 +307882,16 @@
       "right_title": "산업통상자원부, 한미 원전 프레임워크 추진으로 미국 대형원전 수출 본격화",
       "same_event": true
     },
+    "c2f97abfa39e04ed--e50fd45aee4d7363": {
+      "embedding_similarity": 0.872,
+      "left_title": "정부, 200조 넘은 한전 부채 해소 위해 내년 주택용 전기요금 인상 검토",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기요금 인상 검토와 1분기 동결은 별개",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "내년 1분기 전기요금 동결…연료비조정단가 19개 분기째 5원 유지",
+      "same_event": false
+    },
     "c3063f9f8f63424b--e05a32ae2bbea867": {
       "embedding_similarity": 0.8778,
       "left_title": "한미 대미 투자 1,200억 달러 원전 협상, 노형 배치를 두고 난항",
@@ -324920,6 +325310,16 @@
       "reason": "정비계약 착수와 이행점검은 별개",
       "reviewed_at": "2026-12-11T12:11:47.271976+00:00",
       "right_title": "산업통상부, 체코 두코바니 원전 이행점검 월 1회로 확대",
+      "same_event": false
+    },
+    "e7a40d8804247044--f84225209d71b567": {
+      "embedding_similarity": 0.8735,
+      "left_title": "미국 AI 데이터센터 건설 잇단 차질…전력 공급 및 자금 조달 난항",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "업계 전반 동향과 특정 기업의 상장 보류",
+      "reviewed_at": "2026-12-27T12:45:37.421382+00:00",
+      "right_title": "소프트뱅크, 미국 오하이오주 AI 데이터센터 자회사 상장 보류",
       "same_event": false
     },
     "e7a40d8804247044--fb8e3b870e45d3d1": {
