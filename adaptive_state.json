@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 1,
+    "count": 2,
     "date": "2026-12-29"
   },
   "retired": {
@@ -804,14 +804,6 @@
       "type": "org",
       "until": "2026-12-29T21:54:03.628096+00:00"
     },
-    "에너지에8개": {
-      "new_articles": 2,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-30T10:39:22.897272+00:00",
-      "term": "에너지에 8개",
-      "type": "plant",
-      "until": "2026-11-13T10:39:22.897272+00:00"
-    },
     "에너지파일럿": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -827,6 +819,14 @@
       "term": "연방통신위원회",
       "type": "org",
       "until": "2026-12-12T00:47:33.798221+00:00"
+    },
+    "영덕기장": {
+      "new_articles": 1,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-29T13:03:30.899093+00:00",
+      "term": "영덕·기장",
+      "type": "plant",
+      "until": "2027-01-12T13:03:30.899093+00:00"
     },
     "영흥화력5": {
       "new_articles": 0,
@@ -971,14 +971,6 @@
       "term": "잃은",
       "type": "plant",
       "until": "2026-12-10T22:17:53.091328+00:00"
-    },
-    "임산부": {
-      "new_articles": 1,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-30T10:39:22.897272+00:00",
-      "term": "임산부",
-      "type": "org",
-      "until": "2026-11-13T10:39:22.897272+00:00"
     },
     "장관에전달": {
       "new_articles": 9,
@@ -1446,7 +1438,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 8,
     "date": "2026-12-29"
   },
   "terms": {
@@ -1466,12 +1458,12 @@
       ],
       "expires_at": "2026-12-30T05:40:16.160160+00:00",
       "importance": "must_read",
-      "last_result_count": 2,
-      "last_run": "2026-12-29T05:40:16.160160+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-29T13:03:32.674751+00:00",
       "new_articles": 2,
       "origin": "auto",
-      "planned_at": "2026-12-29T05:40:14.725039+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-29T13:03:30.899093+00:00",
+      "queries_run": 3,
       "query": "상향 스탠더드앤드푸어스 원전",
       "score": 3.6,
       "status": "extended",
@@ -1482,41 +1474,55 @@
         "2026-12-29"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     },
-    "영덕기장": {
-      "articles": 1,
-      "created_at": "2026-12-28T10:46:27.892906+00:00",
+    "원전소통위원회": {
+      "articles": 3,
+      "created_at": "2026-12-29T13:03:30.899093+00:00",
       "domains": [
-        "energy-news.co.kr"
+        "kmib.co.kr",
+        "yna.co.kr",
+        "asiae.co.kr"
       ],
       "evidence": [
         {
-          "domain": "energy-news.co.kr",
-          "hash": "d84f28b26d8b4761",
-          "importance": "must_read",
-          "title": "정부, 영덕·기장 신규원전 후보지 선정 및 고리 3·4호기 계속운전 허가"
+          "domain": "kmib.co.kr",
+          "hash": "2c573f00c9ddc2ab",
+          "importance": "nice_to_know",
+          "title": "새울원자력본부, 제4차 원전소통위원회 개최해 운영 및 건설 현황 공개"
+        },
+        {
+          "domain": "yna.co.kr",
+          "hash": "e88cddbc1c6b3566",
+          "importance": "nice_to_know",
+          "title": "새울원자력본부, 원전소통위원회 열어 안전운영 및 지역상생 논의"
+        },
+        {
+          "domain": "asiae.co.kr",
+          "hash": "62cdb389054230f6",
+          "importance": "nice_to_know",
+          "title": "새울원자력본부, 2025년 마지막 원전소통위원회 개최해 현황 공유"
         }
       ],
-      "expires_at": "2026-12-29T10:46:28.660312+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-29T05:40:16.160160+00:00",
-      "new_articles": 1,
+      "expires_at": "2026-12-30T13:03:32.674751+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 7,
+      "last_run": "2026-12-29T13:03:32.674751+00:00",
+      "new_articles": 7,
       "origin": "auto",
-      "planned_at": "2026-12-29T05:40:14.725039+00:00",
-      "queries_run": 3,
-      "query": "영덕·기장 원전",
-      "score": 3.6,
+      "planned_at": "2026-12-29T13:03:30.899093+00:00",
+      "queries_run": 1,
+      "query": "원전소통위원회",
+      "score": 3.7,
       "status": "extended",
-      "term": "영덕·기장",
+      "term": "원전소통위원회",
       "ttl_hours": 24,
-      "type": "plant",
+      "type": "org",
       "yield_days": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "yields": 1,
-      "zero_streak": 2
+      "zero_streak": 0
     }
   },
   "version": 1
