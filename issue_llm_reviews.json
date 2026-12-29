@@ -21182,6 +21182,16 @@
       "right_title": "[사설] 광주 팹 속도전 최태원, 인프라도 함께 발맞춰야",
       "same_event": false
     },
+    "08c7be78010e1410--854052daada5cf8b": {
+      "embedding_similarity": 0.887,
+      "left_title": "러시아 로스아톰, 튀르키예 아쿠유 원전 1호기 물리적 가동 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 원전 호기가 다름 (1호기 vs 3호기)",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "아쿠유 원전 3호기 내부 격납건물 콘크리트 타설 완료",
+      "same_event": false
+    },
     "08cc25cd258ff60b--0d46b1a28f051e81": {
       "embedding_similarity": 0.8433,
       "left_title": "산업통상부, 지역 산업위기 대응 특별법 개정안 국회 본회의 통과 발표",
@@ -51582,6 +51592,16 @@
       "right_title": "두산에너빌리티, 체코 스코다JS 경영진 만나 원전 기자재 현지 공급 협력 강화",
       "same_event": false
     },
+    "15a7be76cb107b4b--f4d305eb5b3c0300": {
+      "embedding_similarity": 0.8868,
+      "left_title": "두산에너빌리티, 스페이스XSI AI 데이터센터용 증기터빈 체코 자회사서 제작",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "데이터센터 터빈 제작과 원전 협력으로 사안 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS 경영진 만나 원전 기자재 현지 공급 협력 강화",
+      "same_event": false
+    },
     "15a7be76cb107b4b--fcb9eddae7070345": {
       "embedding_similarity": 0.8645,
       "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
@@ -51852,6 +51872,16 @@
       "right_title": "페트로베트남, 한국원자력연구원과 닌투안 2 원전 사업 정책 교육 실시",
       "same_event": true
     },
+    "15df18524af6bf88--3dccba3a995adf82": {
+      "embedding_similarity": 0.901,
+      "left_title": "페트로베트남, 한국원자력연구원과 닌투안 2 원전 사업 정책 교육 실시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 베트남 원전 정책 교육 개최 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한국원자력연구원, 베트남 하노이서 원전 도입 정책 교육 과정 개최",
+      "same_event": true
+    },
     "15df18524af6bf88--46dace22bd40fe59": {
       "embedding_similarity": 0.8567,
       "left_title": "베트남, 닌투언 2호기 원전 사업자로 한국 선정 가닥…50조 수주 임박",
@@ -51861,6 +51891,36 @@
       "reviewed_at": "2026-12-28T22:07:55.606678+00:00",
       "right_title": "페트로베트남, 한국원자력연구원과 닌투안 2 원전 사업 정책 교육 실시",
       "same_event": false
+    },
+    "15df18524af6bf88--4fbfd80c998d0f83": {
+      "embedding_similarity": 0.9196,
+      "left_title": "페트로베트남, 한국원자력연구원과 닌투안 2 원전 사업 정책 교육 실시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 베트남 원전 정책 교육 개최 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한국원자력연구원, 베트남 페트로베트남 대학과 원전 도입 정책 교육 개최",
+      "same_event": true
+    },
+    "15df18524af6bf88--86b26fa7f1330331": {
+      "embedding_similarity": 0.9026,
+      "left_title": "페트로베트남, 한국원자력연구원과 닌투안 2 원전 사업 정책 교육 실시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 베트남 원전 정책 교육 개최 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한국원자력연구원, 베트남 현지서 원전 도입 정책 교육과정 개최",
+      "same_event": true
+    },
+    "15df18524af6bf88--dde7917d262b5c35": {
+      "embedding_similarity": 0.9067,
+      "left_title": "페트로베트남, 한국원자력연구원과 닌투안 2 원전 사업 정책 교육 실시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 베트남 원전 정책 교육 개최 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한국원자력연구원, 페트로베트남 대학과 협력해 원전 도입 정책과정 개최",
+      "same_event": true
     },
     "15df18524af6bf88--fed4d52daf84dac4": {
       "embedding_similarity": 0.885,
@@ -65632,6 +65692,16 @@
       "right_title": "한·미, 핵추진 잠수함 및 원자력 협력 내년 초 실무협의 재개",
       "same_event": true
     },
+    "1c52c317975f62f2--91110eb25b5a98b6": {
+      "embedding_similarity": 0.887,
+      "left_title": "정부, 한국형 핵추진잠수함 2027년 상세설계 및 건조 단계 진입 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국내 건조 추진과 한미 실무협의로 사안이 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한·미, 핵추진 잠수함 및 원자력 협력 내년 초 실무협의 재개",
+      "same_event": false
+    },
     "1c52c317975f62f2--ac8d4998286ad3dd": {
       "embedding_similarity": 0.8782,
       "left_title": "당정, 한국형 핵잠수함 특별법 합의 및 대통령 직속 컨트롤타워 추진",
@@ -73142,6 +73212,16 @@
       "right_title": "中 기업, 아프리카로 공장 이전…AI 연산 서비스 진출 모색",
       "same_event": false
     },
+    "1f3e214a09dcac00--4a248038ef685b3d": {
+      "embedding_similarity": 0.8782,
+      "left_title": "미국, 한미 정상회담 후속 무역법 301조 관세 절차 본격화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정상회담 후속 조치와 USTR 관세 검토 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "미국 무역대표부, 한국 등 14개 경제권 대상 최대 15% 관세 검토",
+      "same_event": false
+    },
     "1f3e214a09dcac00--6e8a573183859905": {
       "embedding_similarity": 0.8973,
       "left_title": "미국, 한미 정상회담 후속 무역법 301조 관세 절차 본격화",
@@ -73370,6 +73450,46 @@
       "reason": "대미 에너지 투자",
       "reviewed_at": "2026-10-05T09:49:04.981574+00:00",
       "right_title": "트럼프 미국 대통령, 한국의 대미 에너지 투자 패키지 발표",
+      "same_event": true
+    },
+    "1f7f29d8bcb82d05--490d0be0cb6ff3f1": {
+      "embedding_similarity": 0.8812,
+      "left_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기장 SMR 예산과 원자력의 날 행사로 사안 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "정부, 제16회 원자력 안전 및 진흥의 날 개최…SMR 상용화 및 규제체계 구축 가속화",
+      "same_event": false
+    },
+    "1f7f29d8bcb82d05--6e511199b11aaca3": {
+      "embedding_similarity": 0.9181,
+      "left_title": "정부, 제16회 원자력 안전 및 진흥의 날 개최…SMR 상용화 및 규제체계 구축 가속화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "행사 개최 보도와 특정 정책 선언 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "same_event": false
+    },
+    "1f7f29d8bcb82d05--83fa1a944968c7a2": {
+      "embedding_similarity": 0.9049,
+      "left_title": "정부, 제16회 원자력 안전 및 진흥의 날 개최…SMR 상용화 및 규제체계 구축 가속화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 행사의 개요와 수상 소식 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "김한곤 i-SMR 단장, 원자력 안전 및 진흥의 날 과학기술훈장 웅비장 수여",
+      "same_event": true
+    },
+    "1f7f29d8bcb82d05--8c7996c0e2c3a767": {
+      "embedding_similarity": 0.8935,
+      "left_title": "정부, 제16회 원자력 안전 및 진흥의 날 개최…SMR 상용화 및 규제체계 구축 가속화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 원자력의 날 행사 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "제16회 원자력 안전 및 진흥의 날 개최… 김한곤 i-SMR 단장 웅비장 수상",
       "same_event": true
     },
     "1f8cfefee4e168f8--d2ddb88a04ca099b": {
@@ -77121,6 +77241,16 @@
       "reviewed_at": "2026-11-16T21:53:30.771705+00:00",
       "right_title": "아크유 원전 1호기 연료 장전, 다음 달 시작 가능성",
       "same_event": true
+    },
+    "2198ab7aaf123f9c--6e511199b11aaca3": {
+      "embedding_similarity": 0.8802,
+      "left_title": "정부, 2035년 원자력 추진선 건조 착수 목표로 해양 SMR 규제 정비",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "해양 SMR 규제 정비와 i-SMR 표준설계 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "same_event": false
     },
     "2198ab7aaf123f9c--ac8d4998286ad3dd": {
       "embedding_similarity": 0.8669,
@@ -81062,6 +81192,16 @@
       "right_title": "대구·경북, SMR 국가산단 및 원자력 수소 산단 예산 확보 총력 촉구",
       "same_event": false
     },
+    "23d06bcb2f3678e7--91110eb25b5a98b6": {
+      "embedding_similarity": 0.9143,
+      "left_title": "방위사업청, 한국형 핵추진잠수함 사업추진기본전략 의결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 한국형 핵잠 추진 사업 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "정부, 한국형 핵추진잠수함 2027년 상세설계 및 건조 단계 진입 추진",
+      "same_event": true
+    },
     "23d06bcb2f3678e7--ac8d4998286ad3dd": {
       "embedding_similarity": 0.8709,
       "left_title": "방위사업청, 한국형 핵추진잠수함 사업추진기본전략 의결",
@@ -81080,6 +81220,16 @@
       "reason": "정부 전략 의결과 기업 수주 경쟁",
       "reviewed_at": "2026-12-06T03:53:02.744612+00:00",
       "right_title": "HD현대중공업·한화오션, 한국형 잠수함 및 미 군수지원함 수주 경쟁",
+      "same_event": false
+    },
+    "23dbb7b3087766d4--f4d305eb5b3c0300": {
+      "embedding_similarity": 0.8783,
+      "left_title": "두산에너빌리티, 스페이스XSI AI 데이터센터용 증기터빈 체코 자회사서 제작",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "데이터센터 터빈 수주와 3분기 실적발표 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "두산에너빌리티, 3분기 수주잔고 26조 원 돌파하며 원전·가스터빈 중심 글로벌 수주 확대",
       "same_event": false
     },
     "23dddbd48188ea05--3936f98b28485c84": {
@@ -96072,6 +96222,16 @@
       "right_title": "산업부 국감서 대미투자·호남 반도체·메가특구 등 주요 정책 검증",
       "same_event": true
     },
+    "2b2a8db457a2fed5--4916343dd7adb4d5": {
+      "embedding_similarity": 0.8947,
+      "left_title": "이재명 대통령, G20 정상회의 참석 및 우라늄 농축·재처리에 대한 미국 입장 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "G20 회의 참석과 한미정상회담은 별개",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "same_event": false
+    },
     "2b2a8db457a2fed5--5a9da718ed8b403a": {
       "embedding_similarity": 0.8909,
       "left_title": "한미 정상, 핵추진 잠수함 및 원자력 협정 개정 실무협상 재개 합의",
@@ -96080,6 +96240,86 @@
       "reason": "정상회담 개최와 주요 합의 보도",
       "reviewed_at": "2026-12-28T16:57:31.261459+00:00",
       "right_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "same_event": true
+    },
+    "2b2a8db457a2fed5--67bdc232197af8e6": {
+      "embedding_similarity": 0.9024,
+      "left_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 한미정상회담 및 합의 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한미 정상, 핵잠·원자력 협력 후속 협의 속도 합의",
+      "same_event": true
+    },
+    "2b2a8db457a2fed5--706c3d3dfbcf1094": {
+      "embedding_similarity": 0.8907,
+      "left_title": "이재명 대통령, 외교·안보·경제 부처 참석 속 대미 현안 점검 회의 주재",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대미 현안 점검회의와 정상회담은 별개",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "same_event": false
+    },
+    "2b2a8db457a2fed5--7b1038f70f455df3": {
+      "embedding_similarity": 0.8914,
+      "left_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 한미정상회담 및 합의 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "이재명 대통령, 트럼프와 마러라고 정상회담…핵잠·우라늄 농축 재처리 협력 당부",
+      "same_event": true
+    },
+    "2b2a8db457a2fed5--7cba33c230392a87": {
+      "embedding_similarity": 0.8924,
+      "left_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 한미정상회담 및 합의 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한미 정상, 마러라고 회담서 우라늄 농축 및 재처리 협의",
+      "same_event": true
+    },
+    "2b2a8db457a2fed5--99d0e006bd04055a": {
+      "embedding_similarity": 0.9078,
+      "left_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 한미정상회담 및 합의 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한미 정상, 핵잠·우라늄 농축 협의 가속화 합의…무역적자 경고장도",
+      "same_event": true
+    },
+    "2b2a8db457a2fed5--9c42d6549abd9d2e": {
+      "embedding_similarity": 0.8969,
+      "left_title": "한미 정상, 내년 초 우라늄 농축·사용후핵연료 재처리 협의 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 한미정상회담 및 합의 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "same_event": true
+    },
+    "2b2a8db457a2fed5--f19d093513c1e618": {
+      "embedding_similarity": 0.8827,
+      "left_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "플로리다 한미정상회담 개최 동일 사건",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한미 정상, 플로리다서 회담 갖고 핵추진잠수함 및 핵연료주기 협의 가속화",
+      "same_event": true
+    },
+    "2b2a8db457a2fed5--fe8bd512673a084e": {
+      "embedding_similarity": 0.8842,
+      "left_title": "이재명 대통령, 미국 마러라고서 트럼프 대통령과 제4차 한미정상회담 개최",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "마러라고 한미정상회담 개최 동일 사건",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "한미 정상, 18일 마러라고서 회담…핵잠·우라늄 농축 논의",
       "same_event": true
     },
     "2b2c764ac003377b--7b33293631f65d6e": {
@@ -100030,6 +100270,16 @@
       "reason": "미하마 원전 IAEA 장기운전 검토 결과",
       "reviewed_at": "2026-11-15T21:53:12.306226+00:00",
       "right_title": "미하마 원전 3호기, IAEA 장기운전 안전성 검토서 '노후화 관리 개선' 긍정 평가",
+      "same_event": true
+    },
+    "2d83a7d221a22a31--91110eb25b5a98b6": {
+      "embedding_similarity": 0.8778,
+      "left_title": "정부, 한국형 핵추진잠수함 2027년 상세설계 및 건조 단계 진입 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵잠수함 상세설계 착수 추진 동일 사건",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "국방부, 핵추진잠수함 범정부협의체 3차 회의 개최…내년 상세설계·건조 착수 추진",
       "same_event": true
     },
     "2d83a7d221a22a31--ac8d4998286ad3dd": {
@@ -153192,6 +153442,16 @@
       "right_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
       "same_event": false
     },
+    "490d0be0cb6ff3f1--6e511199b11aaca3": {
+      "embedding_similarity": 0.89,
+      "left_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "안전규제 예산과 표준설계 구상으로 안건 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "same_event": false
+    },
     "490d0be0cb6ff3f1--74a3b2ec6416d173": {
       "embedding_similarity": 0.8752,
       "left_title": "정부, 부산 기장 상용 SMR 안전규제 기술개발에 내년 123억 원 투입",
@@ -155001,6 +155261,16 @@
       "reviewed_at": "2026-09-04T07:56:57.804386+00:00",
       "right_title": "미국 NRC, 방사선 방호 규제 현대화 추진",
       "same_event": true
+    },
+    "4ae6fa318e068e93--6e511199b11aaca3": {
+      "embedding_similarity": 0.8817,
+      "left_title": "과기정통부, 내년 국가전략기술 R&D에 13조7000억 투입…SMR 상용화·핵융합 로드맵 공개",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전략기술 전체 R&D예산과 i-SMR 로드맵 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "same_event": false
     },
     "4af615a922b75746--86f3bd115da5e89c": {
       "embedding_similarity": 0.883,
@@ -169222,6 +169492,16 @@
       "right_title": "서류상 메가와트는 허상? 아시아, AI 야망 이루려면…",
       "same_event": false
     },
+    "52f6f1975dec1816--6384b53ecde129cc": {
+      "embedding_similarity": 0.8845,
+      "left_title": "임웅순 외교부 장관, 미셸 스틸 주한 미대사 접견…한미동맹 현안 논의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "주한미대사 접견과 방미 일정 조율로 사안 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "임웅순 외교장관, 내년 1월 방미해 한·미 안보 실무협의 재개 조율",
+      "same_event": false
+    },
     "5302bc68f1710b50--a3880024de8c77cf": {
       "embedding_similarity": 0.8896,
       "left_title": "원자력안전위원회, 새울원전 1호기 정기검사 후 8월 21일 재가동 허용",
@@ -175429,6 +175709,16 @@
       "prompt_version": 1,
       "reason": "본계약 체결과 기업간 협력은 별개",
       "reviewed_at": "2026-12-10T02:26:00.473290+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS와 협력 강화해 원전 기자재 공급 추진",
+      "same_event": false
+    },
+    "55ac0204140ae8e6--f4d305eb5b3c0300": {
+      "embedding_similarity": 0.8807,
+      "left_title": "두산에너빌리티, 스페이스XSI AI 데이터센터용 증기터빈 체코 자회사서 제작",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "데이터센터 터빈 제작과 원전 기자재 공급 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
       "right_title": "두산에너빌리티, 체코 스코다JS와 협력 강화해 원전 기자재 공급 추진",
       "same_event": false
     },
@@ -217412,6 +217702,46 @@
       "right_title": "美 중간선거 결과, 한국 기업의 대미 투자 및 통상 전략 재검토 필요성",
       "same_event": false
     },
+    "6e511199b11aaca3--779758af43d2af3f": {
+      "embedding_similarity": 0.913,
+      "left_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 i-SMR 추진 발표 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "배경훈 과기정통부 장관 \"한국을 글로벌 SMR 공급망 중심 국가로 육성\"",
+      "same_event": true
+    },
+    "6e511199b11aaca3--83fa1a944968c7a2": {
+      "embedding_similarity": 0.8923,
+      "left_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정책 발표와 개인 수상은 별개 사안",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "김한곤 i-SMR 단장, 원자력 안전 및 진흥의 날 과학기술훈장 웅비장 수여",
+      "same_event": false
+    },
+    "6e511199b11aaca3--b72971ac4badc724": {
+      "embedding_similarity": 0.8803,
+      "left_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "표준설계 목표 발표와 R&BD 프로그램 추진 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "정부, i-SMR 개발 가속 및 차세대 원자로 대형 R&BD 프로그램 추진",
+      "same_event": false
+    },
+    "6e511199b11aaca3--f971583fb69fda27": {
+      "embedding_similarity": 0.8783,
+      "left_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "표준설계 완료 목표와 개발 착수 일정 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "정부, 내년 4월 i-SMR 기술 개발 착수…2035년 가동 목표",
+      "same_event": false
+    },
     "6e53779bff0ca8ee--b795e4f7e7503f80": {
       "embedding_similarity": 0.8901,
       "left_title": "HD현대, AI 전력 인프라 투자 확대…1.6조 발전설비 수주",
@@ -236782,6 +237112,16 @@
       "right_title": "전력수급기본계획 원전 공론화위원회, 시민참여단 숙의토론회 개최",
       "same_event": true
     },
+    "7b26a695cb81ca96--8b229d4b476f453d": {
+      "embedding_similarity": 0.8574,
+      "left_title": "원전 확대 측, 12차 전기본 공론화 참여 중단…2050년 비중 제외 반발",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "참여 중단과 권고안 제출은 다른 사안",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "원전 공론화위원회, 2040년 원전 비중 30~50% 확대 정책권고안 제출",
+      "same_event": false
+    },
     "7b26a695cb81ca96--8c76a67de3114777": {
       "embedding_similarity": 0.8638,
       "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
@@ -237291,6 +237631,16 @@
       "reviewed_at": "2026-08-13T07:27:10.871900+00:00",
       "right_title": "AI 데이터센터 투자로 국내 전력수요 급증 전망",
       "same_event": false
+    },
+    "7b70a1ee21eac430--ec496df673c156e2": {
+      "embedding_similarity": 0.9094,
+      "left_title": "S&P, 한수원 독자신용등급 8년 만에 'BBB'로 상향…원전 정산제도 개선 반영",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일한 한수원 신용등급 상향 보도",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "S&P, 한국수력원자력 독자신용등급 'BBB'로 8년 만에 상향",
+      "same_event": true
     },
     "7b8ea15a1ae3e2b5--9d27e89f4e6b16fe": {
       "embedding_similarity": 0.8941,
@@ -240619,6 +240969,16 @@
       "prompt_version": 1,
       "reason": "본계약 체결과 현지 생산 협의로 사안 다름",
       "reviewed_at": "2026-12-09T23:13:40.325958+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS와 두코바니 원전 기자재 현지 생산 협의",
+      "same_event": false
+    },
+    "7e550e1c54e101b6--f4d305eb5b3c0300": {
+      "embedding_similarity": 0.8846,
+      "left_title": "두산에너빌리티, 스페이스XSI AI 데이터센터용 증기터빈 체코 자회사서 제작",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "데이터센터 터빈 제작과 두코바니 원전 협의 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
       "right_title": "두산에너빌리티, 체코 스코다JS와 두코바니 원전 기자재 현지 생산 협의",
       "same_event": false
     },
@@ -247872,6 +248232,16 @@
       "right_title": "두산에너빌리티, 체코 스코다JS 경영진 회동… 두코바니 원전 현지 공급망 구축 가속",
       "same_event": false
     },
+    "852bd50736d8a799--f4d305eb5b3c0300": {
+      "embedding_similarity": 0.8882,
+      "left_title": "두산에너빌리티, 스페이스XSI AI 데이터센터용 증기터빈 체코 자회사서 제작",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "데이터센터 터빈 제작과 원전 공급망으로 안건 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "두산에너빌리티, 체코 스코다JS 경영진 회동… 두코바니 원전 현지 공급망 구축 가속",
+      "same_event": false
+    },
     "852bd50736d8a799--fcb9eddae7070345": {
       "embedding_similarity": 0.8603,
       "left_title": "EU 집행위, 한수원 수주 체코 두코바니 원전 5·6호기 국가보조금 승인",
@@ -250970,6 +251340,16 @@
       "reason": "유렌코와 블리카라의 HALEU 농축 계약",
       "reviewed_at": "2026-11-19T23:08:54.415342+00:00",
       "right_title": "스웨덴 블리카라, 유렌코와 상업용 납냉각로 HALEU 핵연료 농축 계약 체결",
+      "same_event": true
+    },
+    "875427eb12700f1d--91110eb25b5a98b6": {
+      "embedding_similarity": 0.8813,
+      "left_title": "정부, 한국형 핵추진잠수함 2027년 상세설계 및 건조 단계 진입 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵잠수함 상세설계 및 건조 추진 동일 사안",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "정부, 국방예산에 핵추진잠수함 상세설계 착수금 966억 원 반영…미국과 핵연료 협의 병행",
       "same_event": true
     },
     "875427eb12700f1d--ac8d4998286ad3dd": {
@@ -255471,6 +255851,16 @@
       "reviewed_at": "2026-11-25T22:32:01.649708+00:00",
       "right_title": "정부, 12차 전기본 원전 공론화 첫 토론회 파행…전문위원 참여 중단",
       "same_event": true
+    },
+    "8b229d4b476f453d--9ec845292b71df4e": {
+      "embedding_similarity": 0.8591,
+      "left_title": "원전 확대 측, 12차 전기본 공론화 참여 중단…2050년 비중 제외 반발",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "참여 중단과 권고안 제출은 다른 사안",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "전력수급기본계획 원전 공론화위, 2040년 수요 따라 원전 비중 30~50% 권고",
+      "same_event": false
     },
     "8b229d4b476f453d--a9cee4cb91341c96": {
       "embedding_similarity": 0.8598,
@@ -266460,6 +266850,16 @@
       "reason": "육성 산업 발표와 특별법 기반 추진으로 안건 다름",
       "reviewed_at": "2026-12-26T22:30:14.478423+00:00",
       "right_title": "경남도, SMR 및 석탄화력 폐지지역 지원 특별법 기반 미래산업 육성 추진",
+      "same_event": false
+    },
+    "9531c397da3132db--ec68e5e8ce656ed3": {
+      "embedding_similarity": 0.8795,
+      "left_title": "박완수 경남지사, SMR·우주항공·피지컬AI를 3대 미래산업으로 육성",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "도지사 미래산업 육성 발언과 성과발표 다름",
+      "reviewed_at": "2026-12-29T00:42:13.821135+00:00",
+      "right_title": "경상남도, 우주항공·방산·원전 주력산업 고도화 성과 발표",
       "same_event": false
     },
     "9531c397da3132db--f7b37f0b7fa21a38": {
