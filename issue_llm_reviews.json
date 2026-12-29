@@ -16222,6 +16222,66 @@
       "right_title": "[2026 정기국회] 김태선 의원 \"국정과제, 울산 민생 성과로…정부·지역...",
       "same_event": true
     },
+    "06e796c04ae89a21--3b8f0d8da655d085": {
+      "embedding_similarity": 0.848,
+      "left_title": "한미 안보협상 앞두고 우라늄 농축·재처리 권한 쟁점 부각",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "안보협상 쟁점 부각과 미 의회 보고서는 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "미 의회조사국, 2026년 미한 관계 긴장 평가…투자 이행·규제 등 현안 진전 없어",
+      "same_event": false
+    },
+    "06e796c04ae89a21--4a14ad3cd312afd8": {
+      "embedding_similarity": 0.8436,
+      "left_title": "위성락 국가안보실장, 한미 핵추진 잠수함 및 농축·재처리 협의 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "안보실장 협의 합의와 미 의회 보고서는 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "미 의회조사국, 2026년 미한 관계 긴장 평가…투자 이행·규제 등 현안 진전 없어",
+      "same_event": false
+    },
+    "06e796c04ae89a21--5a9da718ed8b403a": {
+      "embedding_similarity": 0.8494,
+      "left_title": "한미 정상, 핵추진 잠수함 및 원자력 협정 개정 실무협상 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정상 간 합의 내용과 의회조사국 평가 보고서",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "미 의회조사국, 2026년 미한 관계 긴장 평가…투자 이행·규제 등 현안 진전 없어",
+      "same_event": false
+    },
+    "06e796c04ae89a21--79f6e7b1a028fa60": {
+      "embedding_similarity": 0.8571,
+      "left_title": "정부, 핵추진잠수함 사업 착수…핵연료 협상은 답보",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 사업 착수와 미 의회조사국 평가 보고서",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "미 의회조사국, 2026년 미한 관계 긴장 평가…투자 이행·규제 등 현안 진전 없어",
+      "same_event": false
+    },
+    "06e796c04ae89a21--9c42d6549abd9d2e": {
+      "embedding_similarity": 0.8578,
+      "left_title": "한미 정상, 내년 초 우라늄 농축·사용후핵연료 재처리 협의 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한미 정상 합의와 의회조사국 보고서는 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "미 의회조사국, 2026년 미한 관계 긴장 평가…투자 이행·규제 등 현안 진전 없어",
+      "same_event": false
+    },
+    "06e796c04ae89a21--cce86997ec0efd48": {
+      "embedding_similarity": 0.8565,
+      "left_title": "위성락 실장 방미 계기로 한미 핵추진잠수함 및 우라늄 농축 협의 재가동",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "양국 실무 협의와 미 의회조사국 보고서는 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "미 의회조사국, 2026년 미한 관계 긴장 평가…투자 이행·규제 등 현안 진전 없어",
+      "same_event": false
+    },
     "06e9dd3d1fe8d66a--46a046f4463404f9": {
       "embedding_similarity": 0.8729,
       "left_title": "정부, AI 시대 다음 먹거리로 SMR 등 7대 SEED 프로젝트 추진",
@@ -19750,6 +19810,16 @@
       "reason": "원안위 심의와 한수원 재가동 계획은 별개",
       "reviewed_at": "2026-10-28T12:14:06.694984+00:00",
       "right_title": "원자력안전위원회, 고리 3·4호기 계속운전 2차 심의 진행",
+      "same_event": false
+    },
+    "079ed6db57624edb--83c9e6970e103fed": {
+      "embedding_similarity": 0.8433,
+      "left_title": "정부, 1GW급 AI 데이터센터 특별법 시행령서 비수도권 전력계통영향평가 면제 기준 50MW 이하로 규정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 시행령 개정과 특정 지자체 쟁점은 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "목포시 연산동 AI 데이터센터 건립 추진 속 소음 규제 기준 쟁점화",
       "same_event": false
     },
     "079ed6db57624edb--abd43811f2722aa1": {
@@ -73552,6 +73622,16 @@
       "right_title": "제16회 원자력 안전 및 진흥의 날 개최… 김한곤 i-SMR 단장 웅비장 수상",
       "same_event": true
     },
+    "1f7f29d8bcb82d05--970944c11f2331f3": {
+      "embedding_similarity": 0.8732,
+      "left_title": "정부, 제16회 원자력 안전 및 진흥의 날 개최…SMR 상용화 및 규제체계 구축 가속화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 기념행사 개최와 원안위의 전담조직 요구",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "원자력안전위원회, SMR 상용화 대비 규제 체계 마련 및 전담 조직 확충 촉구",
+      "same_event": false
+    },
     "1f7f29d8bcb82d05--b72971ac4badc724": {
       "embedding_similarity": 0.8767,
       "left_title": "정부, 제16회 원자력 안전 및 진흥의 날 개최…SMR 상용화 및 규제체계 구축 가속화",
@@ -104002,6 +104082,16 @@
       "right_title": "미국 AI 데이터센터 건설 잇단 차질…전력 공급 및 자금 조달 난항",
       "same_event": true
     },
+    "2ea0a3b21ea7e732--e838a66668d2ff49": {
+      "embedding_similarity": 0.8675,
+      "left_title": "미국 AI 데이터센터 확충, 전력 소모 반발로 상반기 2000억 달러 사업 지연",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 사업 지연과 증권사 투자 전망은 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "골드만삭스, 내년 미국 AI 투자 1.4조 달러 전망…부지·전력 확보 강조",
+      "same_event": false
+    },
     "2ea0a3b21ea7e732--e910c8e9b745bc61": {
       "embedding_similarity": 0.8439,
       "left_title": "미국 AI 데이터센터 확충, 전력 소모 반발로 상반기 2000억 달러 사업 지연",
@@ -132830,6 +132920,36 @@
       "reason": "개별 성명과 일반 의견의 차이",
       "reviewed_at": "2026-12-20T09:12:59.557059+00:00",
       "right_title": "전력수급기본계획 지연 해법으로 원전 정책 및 조직 점검 제기",
+      "same_event": false
+    },
+    "3c5dfffbea73b7eb--57384b50f2ade319": {
+      "embedding_similarity": 0.8752,
+      "left_title": "SK온, 북미 ESS 시장 공략 강화…네오볼타와 9GWh 배터리 팩 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 기업 공급 계약과 시장 전망은 별개 사안",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "한국기업평가, 2027년 이차전지업 비우호적 전망 속 ESS를 새로운 성장동력으로 지목",
+      "same_event": false
+    },
+    "3c5dfffbea73b7eb--60495f7594b3fb12": {
+      "embedding_similarity": 0.8773,
+      "left_title": "국내 배터리 3사, 전기차 부진 딛고 ESS 중심 사업 재편",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업 동향과 신용평가사 전망은 별개 사안",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "한국기업평가, 2027년 이차전지업 비우호적 전망 속 ESS를 새로운 성장동력으로 지목",
+      "same_event": false
+    },
+    "3c5dfffbea73b7eb--8490bcf2dcaac879": {
+      "embedding_similarity": 0.8519,
+      "left_title": "LG전자, 북미 AI 데이터센터 시장 겨냥 냉각 설비 B2B 사업 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업의 사업 확대와 이차전지 산업 전망은 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "한국기업평가, 2027년 이차전지업 비우호적 전망 속 ESS를 새로운 성장동력으로 지목",
       "same_event": false
     },
     "3c5e396a1f15b3c4--61018b5fd3f993cc": {
@@ -186632,6 +186752,16 @@
       "right_title": "정부, 내년 핵추진잠수함 상세설계 및 건조 진입 추진…미국과 연료 협의 주력",
       "same_event": false
     },
+    "5a9da718ed8b403a--d204b6c98f25f27b": {
+      "embedding_similarity": 0.8744,
+      "left_title": "한미 정상, 핵추진 잠수함 및 원자력 협정 개정 실무협상 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정상 간 협상 재개 합의와 정부의 원료 요청",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "정부, 미국에 핵잠수함 연료용 저농축 우라늄 잉곳 공급 요청",
+      "same_event": false
+    },
     "5aa44055d5fbd9b4--8c76a67de3114777": {
       "embedding_similarity": 0.8566,
       "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
@@ -217992,6 +218122,16 @@
       "right_title": "김한곤 i-SMR 단장, 원자력 안전 및 진흥의 날 과학기술훈장 웅비장 수여",
       "same_event": false
     },
+    "6e511199b11aaca3--8c6563ac962fed0b": {
+      "embedding_similarity": 0.8735,
+      "left_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "과기정통부 표준설계 계획과 정부 기념행사",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "정부, 제16회 원자력 안전·진흥의 날 기념행사 개최…i-SMR 실증 가속화",
+      "same_event": false
+    },
     "6e511199b11aaca3--b72971ac4badc724": {
       "embedding_similarity": 0.8803,
       "left_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
@@ -220270,6 +220410,16 @@
       "reason": "내년 4월 지역별 차등 전기요금제 도입",
       "reviewed_at": "2026-12-28T16:57:31.261459+00:00",
       "right_title": "기후에너지환경부, 내년 4월 산업용 지역별 차등 전기요금제 국무회의 보고",
+      "same_event": true
+    },
+    "713431e3ac46fdac--7806231fb4d9529c": {
+      "embedding_similarity": 0.8732,
+      "left_title": "강원도민일보, 내년 4월 산업용 전기요금 지역별 차등제 도입 보도",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업용 전기요금 지역차등제 시행 관련 보도",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "산업용 전기요금 지역차등제 시행 앞두고 도시별 인하 폭 차이 주목",
       "same_event": true
     },
     "713431e3ac46fdac--83f6fd65a4846a71": {
@@ -235840,6 +235990,16 @@
       "reason": "개별 사건 보도와 언론 사설 의견 차이",
       "reviewed_at": "2026-12-27T16:37:44.854873+00:00",
       "right_title": "동아일보 사설, \"핵잠 건조 시작…한미 공동의 로드맵 조속히 마련해야\"",
+      "same_event": false
+    },
+    "79f6e7b1a028fa60--d204b6c98f25f27b": {
+      "embedding_similarity": 0.8891,
+      "left_title": "정부, 핵추진잠수함 사업 착수…핵연료 협상은 답보",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "사업 착수/협상 현황과 특정 원료 요청은 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "정부, 미국에 핵잠수함 연료용 저농축 우라늄 잉곳 공급 요청",
       "same_event": false
     },
     "7a08f403d601f75d--96f9a7de2bf4c4b7": {
@@ -261992,6 +262152,16 @@
       "right_title": "미국 캘리포니아주, 데이터센터 증가에 따른 주민 전기요금 부담 방지 규제 강화",
       "same_event": false
     },
+    "914620a0dd5dc74f--a7ceaf4df4513a4f": {
+      "embedding_similarity": 0.8733,
+      "left_title": "미국 캘리포니아주, 데이터센터 증가에 따른 주민 전기요금 부담 방지 규제 강화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "캘리포니아주 규제와 연방 차원 원칙 추진",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "미국, AI 데이터센터 증설 연계 전력망 비용 원인자 부담 원칙 추진",
+      "same_event": false
+    },
     "914620a0dd5dc74f--e1c96c0806d2d124": {
       "embedding_similarity": 0.8789,
       "left_title": "미국 캘리포니아주, 데이터센터 증가에 따른 주민 전기요금 부담 방지 규제 강화",
@@ -262010,6 +262180,16 @@
       "reason": "업계 동향과 지자체 규제로 다름",
       "reviewed_at": "2026-12-28T22:07:55.606678+00:00",
       "right_title": "미국 캘리포니아주, 데이터센터 증가에 따른 주민 전기요금 부담 방지 규제 강화",
+      "same_event": false
+    },
+    "914620a0dd5dc74f--e7e7c9544e7440b9": {
+      "embedding_similarity": 0.8735,
+      "left_title": "미국 캘리포니아주, 데이터센터 증가에 따른 주민 전기요금 부담 방지 규제 강화",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "캘리포니아주 규제 조치와 전국 주민투표 결과",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "미국 데이터센터 주민투표 47곳 중 46곳 반대…수용성 리스크 대두",
       "same_event": false
     },
     "9147c68d6bdf4107--9b5e11e3a0a2bbf1": {
@@ -272300,6 +272480,16 @@
       "reason": "기업 실적 발표와 증권가 전망 분석 구분",
       "reviewed_at": "2026-10-24T08:20:13.345006+00:00",
       "right_title": "증권가, 효성중공업 미국 빅테크 직접 발주에 따른 AI 전력망 수혜 전망",
+      "same_event": false
+    },
+    "99251ea39ff6f525--d204b6c98f25f27b": {
+      "embedding_similarity": 0.8921,
+      "left_title": "한국경제, 호주의 AUKUS 핵잠 도입 모델과 한국의 전략적 차이점 분석",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "언론의 비교 분석 기사와 정부의 실제 요청",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "정부, 미국에 핵잠수함 연료용 저농축 우라늄 잉곳 공급 요청",
       "same_event": false
     },
     "992eaba96700ae56--a73b0ef4897a9bc2": {
@@ -329500,6 +329690,16 @@
       "reason": "전반적 난항과 개별 주민투표 결과",
       "reviewed_at": "2026-12-27T16:37:44.854873+00:00",
       "right_title": "미국 데이터센터 주민투표 47곳 중 46곳 반대…수용성 리스크 대두",
+      "same_event": false
+    },
+    "e7a40d8804247044--e838a66668d2ff49": {
+      "embedding_similarity": 0.8657,
+      "left_title": "미국 AI 데이터센터 건설 잇단 차질…전력 공급 및 자금 조달 난항",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건설 차질 동향과 금융사 투자 전망은 별개",
+      "reviewed_at": "2026-12-29T17:11:25.418127+00:00",
+      "right_title": "골드만삭스, 내년 미국 AI 투자 1.4조 달러 전망…부지·전력 확보 강조",
       "same_event": false
     },
     "e7a40d8804247044--f84225209d71b567": {
