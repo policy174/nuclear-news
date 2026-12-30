@@ -1982,6 +1982,16 @@
       "right_title": "정부, 원자력 추진 잠수함 연료 확보 위해 미국과 협의 착수",
       "same_event": true
     },
+    "0164b3effc4a8d58--ff063acca19eaa58": {
+      "embedding_similarity": 0.8848,
+      "left_title": "위성락 안보실장, 방미 계기 한미 원자력협정 개정 및 핵잠 협의 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "협정 개정 방미 추진과 우라늄 잉곳 도입 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵추진잠수함용 저농축 우라늄 잉곳 미국서 도입 추진",
+      "same_event": false
+    },
     "0179181b1fac5b23--05c85509f6f0a3c0": {
       "embedding_similarity": 0.8681,
       "left_title": "미국 NRC, 신형 원전 인허가에 연방 실증 데이터 활용 허용 최종 규정 확정",
@@ -2111,6 +2121,16 @@
       "reviewed_at": "2026-11-05T19:25:13.970126+00:00",
       "right_title": "영덕군, 신규 대형 원전 2기 건설 추진에 따른 전략환경영향평가 주민 공람 실시",
       "same_event": true
+    },
+    "017df3fe7a5f1880--23d4e6473134bc53": {
+      "embedding_similarity": 0.8855,
+      "left_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건조 계약 추진과 한미 실무협의의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "청와대, 한미 정상회담 계기 핵잠수함 양자협정 추진 및 실무협의 재개",
+      "same_event": false
     },
     "017df3fe7a5f1880--6bd5771c2a6b6c44": {
       "embedding_similarity": 0.8835,
@@ -4730,6 +4750,16 @@
       "reason": "의회보고서와 한미 협력 추진",
       "reviewed_at": "2026-12-29T22:32:35.146239+00:00",
       "right_title": "한미, 우라늄 농축 및 사용후핵연료 재처리 권한 확대 협력 추진",
+      "same_event": false
+    },
+    "0254c4dad3144781--23d4e6473134bc53": {
+      "embedding_similarity": 0.8868,
+      "left_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건조 일정 추진과 연료봉 국내 제조의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵잠수함 연료봉 국내 제조 추진 및 미국과 별도 협정 신속 추진",
       "same_event": false
     },
     "0254c4dad3144781--6bd5771c2a6b6c44": {
@@ -19910,6 +19940,16 @@
       "reason": "시행령 세부 기준과 법안 제정 개요",
       "reviewed_at": "2026-12-28T09:57:34.138739+00:00",
       "right_title": "정부, 2026년 AI 기본법 시행 및 AI 데이터센터 특별법 제정으로 인프라 기반 마련",
+      "same_event": false
+    },
+    "079ed6db57624edb--e35412e9d9a8282f": {
+      "embedding_similarity": 0.8919,
+      "left_title": "정부, 1GW급 AI 데이터센터 특별법 시행령서 비수도권 전력계통영향평가 면제 기준 50MW 이하로 규정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전력계통 평가 기준과 신고 의무화의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 내년 3월 AI 데이터센터 착공일·고객 확보 현황 신고 의무화",
       "same_event": false
     },
     "079ed6db57624edb--f8e2e029c9fe3069": {
@@ -65912,6 +65952,16 @@
       "right_title": "구글, 핀란드에 20조 원 규모 AI 데이터센터 투자 및 원전 전력 계약 체결",
       "same_event": false
     },
+    "1c52c317975f62f2--23d4e6473134bc53": {
+      "embedding_similarity": 0.8931,
+      "left_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국내 건조 추진과 한미 실무협의의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "한·미, 핵추진 잠수함 및 원자력 협력 내년 초 실무협의 재개",
+      "same_event": false
+    },
     "1c52c317975f62f2--2c6aff933316f969": {
       "embedding_similarity": 0.8907,
       "left_title": "이재명 대통령, 핵잠수함 독자 건조 절차 착수 및 미국과의 핵연료 공급 협정 협의 시사",
@@ -81502,6 +81552,46 @@
       "right_title": "HD현대중공업·한화오션, 한국형 잠수함 및 미 군수지원함 수주 경쟁",
       "same_event": false
     },
+    "23d4e6473134bc53--ac8d4998286ad3dd": {
+      "embedding_similarity": 0.8932,
+      "left_title": "당정, 한국형 핵잠수함 특별법 합의 및 대통령 직속 컨트롤타워 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "법안·조직 추진과 계약·진수 일정의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+      "same_event": false
+    },
+    "23d4e6473134bc53--d204b6c98f25f27b": {
+      "embedding_similarity": 0.8844,
+      "left_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "진수 일정 추진과 우라늄 잉곳 요청의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 미국에 핵잠수함 연료용 저농축 우라늄 잉곳 공급 요청",
+      "same_event": false
+    },
+    "23d4e6473134bc53--d5c2670fdc57cc51": {
+      "embedding_similarity": 0.8849,
+      "left_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "건조 계약 추진과 한미 협의 재개 방침의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "위성락 국가안보실장, 한미 간 핵잠·우라늄 농축 협의 신속 재개 방침 밝혀",
+      "same_event": false
+    },
+    "23d4e6473134bc53--ff063acca19eaa58": {
+      "embedding_similarity": 0.8857,
+      "left_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "계약·진수 일정과 우라늄 잉곳 도입의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵추진잠수함용 저농축 우라늄 잉곳 미국서 도입 추진",
+      "same_event": false
+    },
     "23dbb7b3087766d4--f4d305eb5b3c0300": {
       "embedding_similarity": 0.8783,
       "left_title": "두산에너빌리티, 스페이스XSI AI 데이터센터용 증기터빈 체코 자회사서 제작",
@@ -83180,6 +83270,16 @@
       "reason": "한미 핵잠 연료 협의 추진",
       "reviewed_at": "2026-12-29T21:59:04.232380+00:00",
       "right_title": "정부, 원자력 추진 잠수함 연료 확보 위해 미국과 협의 착수",
+      "same_event": true
+    },
+    "24f862976a4bad58--6bd5771c2a6b6c44": {
+      "embedding_similarity": 0.8911,
+      "left_title": "임웅순 외교부 장관 후보자, 핵잠 연료 조달 및 우라늄 농축·사용후핵연료 재처리 역량 확보 후속 협의 속도",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵잠 연료 조달 및 한미 협정 추진 사안",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
       "same_event": true
     },
     "2508179209c1c961--7c978bfc187df2dd": {
@@ -99720,6 +99820,16 @@
       "reason": "대통령 발언과 정부의 협정 추진",
       "reviewed_at": "2026-12-29T14:38:21.001267+00:00",
       "right_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
+      "same_event": true
+    },
+    "2c6aff933316f969--7571848eece8443a": {
+      "embedding_similarity": 0.8851,
+      "left_title": "이재명 대통령, 핵잠수함 독자 건조 절차 착수 및 미국과의 핵연료 공급 협정 협의 시사",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵잠 건조 및 연료 공급 협정 추진 사안",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
       "same_event": true
     },
     "2c6aff933316f969--79f6e7b1a028fa60": {
@@ -132341,6 +132451,16 @@
       "reviewed_at": "2026-12-26T21:34:13.444189+00:00",
       "right_title": "정부, 내년 4월부터 산업용 지역별 차등요금제 시행",
       "same_event": true
+    },
+    "3c2883927110d09d--9ef4613d856717fd": {
+      "embedding_similarity": 0.889,
+      "left_title": "기후에너지환경부, 2027년 4월 산업용 지역요금제 및 지역가격제 시행",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 정책 발표와 의원 개별 우려 표명",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "서왕진 의원, 산업용 지역요금제 도입에 한전 수입 2조5000억 감소 우려",
+      "same_event": false
     },
     "3c29ef67653ce0d6--3e6f540d9bebb188": {
       "embedding_similarity": 0.8505,
@@ -187062,6 +187182,16 @@
       "right_title": "정부, 미국에 핵잠수함 연료용 저농축 우라늄 잉곳 공급 요청",
       "same_event": false
     },
+    "5a9da718ed8b403a--ff063acca19eaa58": {
+      "embedding_similarity": 0.8927,
+      "left_title": "한미 정상, 핵추진 잠수함 및 원자력 협정 개정 실무협상 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정상 간 합의와 우라늄 잉곳 도입 추진의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵추진잠수함용 저농축 우라늄 잉곳 미국서 도입 추진",
+      "same_event": false
+    },
     "5aa44055d5fbd9b4--8c76a67de3114777": {
       "embedding_similarity": 0.8566,
       "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
@@ -213892,6 +214022,46 @@
       "right_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
       "same_event": false
     },
+    "6bd5771c2a6b6c44--7a6b5f226ce9d54f": {
+      "embedding_similarity": 0.8927,
+      "left_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한미 간 핵잠 연료·협의 재개 관련 사안",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "위성락 안보실장 “한·미, 핵추진 잠수함·우라늄 농축·재처리 협의 신속 재개 합의”",
+      "same_event": true
+    },
+    "6bd5771c2a6b6c44--91110eb25b5a98b6": {
+      "embedding_similarity": 0.8894,
+      "left_title": "정부, 한국형 핵추진잠수함 2027년 상세설계 및 건조 단계 진입 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "잠수함 상세설계 건조와 연료 협정의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
+      "same_event": false
+    },
+    "6bd5771c2a6b6c44--9c42d6549abd9d2e": {
+      "embedding_similarity": 0.8904,
+      "left_title": "한미 정상, 내년 초 우라늄 농축·사용후핵연료 재처리 협의 재개 합의",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한미 정상 합의에 따른 연료 협정 추진 사안",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
+      "same_event": true
+    },
+    "6bd5771c2a6b6c44--b489de19f0c32bed": {
+      "embedding_similarity": 0.8868,
+      "left_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵잠 건조 및 미 연료 협의·협정 추진 사안",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 내년 핵추진잠수함 상세설계 및 건조 진입 추진…미국과 연료 협의 주력",
+      "same_event": true
+    },
     "6bd5771c2a6b6c44--b7fe13b93014142c": {
       "embedding_similarity": 0.8962,
       "left_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
@@ -213910,6 +214080,16 @@
       "reason": "한미 핵잠수함 협력 추진 동일 사안",
       "reviewed_at": "2026-12-29T22:32:35.146239+00:00",
       "right_title": "한미 정상회담 계기 핵추진잠수함 건조 협상 재개 돌파구 주목",
+      "same_event": true
+    },
+    "6bd5771c2a6b6c44--d5c2670fdc57cc51": {
+      "embedding_similarity": 0.8849,
+      "left_title": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한미 핵잠 연료 협의 및 별도 협정 추진",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "위성락 국가안보실장, 한미 간 핵잠·우라늄 농축 협의 신속 재개 방침 밝혀",
       "same_event": true
     },
     "6bd77dd19faecf6a--949cf05ae6eb26df": {
@@ -228160,6 +228340,16 @@
       "reason": "영덕군 계획과 경북도 단지 개편은 다름",
       "reviewed_at": "2026-11-02T19:00:36.664189+00:00",
       "right_title": "경북 에너지 융복합단지, 풍력 중심에서 원자력·수소로 확대 개편",
+      "same_event": false
+    },
+    "7537f9b90435c5e4--f964c228abdd7c36": {
+      "embedding_similarity": 0.8841,
+      "left_title": "한국·일본 정부, 호르무즈 해협 리스크 대응 LNG 수급 협력각서(MoC) 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "한일 LNG 협력과 일본의 중동 국가 협력 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "일본, 사우디·UAE 등과 공동 비축 확대 및 에너지 공급망 협력 추진",
       "same_event": false
     },
     "753f0d2a20ced8f7--8b229d4b476f453d": {
@@ -293330,6 +293520,16 @@
       "reason": "당정 입법 추진과 한미 협의는 별개",
       "reviewed_at": "2026-12-27T16:37:44.854873+00:00",
       "right_title": "위성락 국가안보실장, 한미 간 핵잠·우라늄 농축 협의 신속 재개 방침 밝혀",
+      "same_event": false
+    },
+    "ac8d4998286ad3dd--ff063acca19eaa58": {
+      "embedding_similarity": 0.8841,
+      "left_title": "당정, 한국형 핵잠수함 특별법 합의 및 대통령 직속 컨트롤타워 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "특별법 합의와 우라늄 잉곳 도입 추진의 차이",
+      "reviewed_at": "2026-12-30T00:42:34.973225+00:00",
+      "right_title": "정부, 핵추진잠수함용 저농축 우라늄 잉곳 미국서 도입 추진",
       "same_event": false
     },
     "aca9aa8cdb8e5a4d--c342f4726771d9c9": {
