@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 3,
-    "date": "2026-12-30"
+    "count": 1,
+    "date": "2026-12-31"
   },
   "retired": {
     "alara": {
@@ -147,14 +147,6 @@
       "term": "RAPP 8",
       "type": "company",
       "until": "2026-12-19T15:05:17.456209+00:00"
-    },
-    "rellis파일럿": {
-      "new_articles": 0,
-      "reason": "성과 없음",
-      "retired_at": "2026-10-31T16:42:31.896550+00:00",
-      "term": "RELLIS 파일럿",
-      "type": "plant",
-      "until": "2026-11-14T16:42:31.896550+00:00"
     },
     "slr": {
       "new_articles": 0,
@@ -419,14 +411,6 @@
       "term": "기후에너지환경부가 3개월간",
       "type": "plant",
       "until": "2026-12-17T16:24:15.060676+00:00"
-    },
-    "농어촌공사": {
-      "new_articles": 5,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-31T15:54:16.755651+00:00",
-      "term": "농어촌공사",
-      "type": "org",
-      "until": "2026-11-14T15:54:16.755651+00:00"
     },
     "닌투언2호기": {
       "new_articles": 0,
@@ -804,14 +788,6 @@
       "type": "org",
       "until": "2026-12-29T21:54:03.628096+00:00"
     },
-    "에너지파일럿": {
-      "new_articles": 0,
-      "reason": "성과 없음",
-      "retired_at": "2026-10-31T16:42:31.896550+00:00",
-      "term": "에너지 파일럿",
-      "type": "plant",
-      "until": "2026-11-14T16:42:31.896550+00:00"
-    },
     "연방통신위원회": {
       "new_articles": 1,
       "reason": "기간 만료",
@@ -1180,14 +1156,6 @@
       "type": "plant",
       "until": "2026-11-24T21:11:28.345127+00:00"
     },
-    "켄터키주패두커": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-31T18:54:32.137028+00:00",
-      "term": "켄터키주 패두커",
-      "type": "plant",
-      "until": "2026-11-14T18:54:32.137028+00:00"
-    },
     "코람코": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1438,8 +1406,8 @@
     }
   },
   "spent": {
-    "count": 10,
-    "date": "2026-12-30"
+    "count": 3,
+    "date": "2026-12-31"
   },
   "terms": {
     "kf21": {
@@ -1459,17 +1427,65 @@
       "expires_at": "2026-12-31T12:54:08.806010+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-30T12:54:11.511013+00:00",
+      "last_run": "2026-12-30T21:01:53.626396+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-30T12:54:08.806010+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-30T21:01:51.371905+00:00",
+      "queries_run": 2,
       "query": "KF-21 원자력",
       "score": 3.0,
       "status": "tracking",
       "term": "KF-21",
       "ttl_hours": 24,
       "type": "tech",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 2
+    },
+    "국가인권위원회": {
+      "articles": 5,
+      "created_at": "2026-12-30T21:01:51.371905+00:00",
+      "domains": [
+        "yna.co.kr",
+        "hani.co.kr",
+        "asiae.co.kr",
+        "kbs.co.kr",
+        "newscj.com"
+      ],
+      "evidence": [
+        {
+          "domain": "yna.co.kr",
+          "hash": "05c8d9579c62056f",
+          "importance": "nice_to_know",
+          "title": "국가인권위원회, 과기부·기후부에 AI 데이터센터 환경권 보호 제도 개선 권고"
+        },
+        {
+          "domain": "hani.co.kr",
+          "hash": "4d8befc960d519ca",
+          "importance": "nice_to_know",
+          "title": "국가인권위원회, 과기부·기후부에 AI 데이터센터 주민 의견 수렴 및 환경평가 권고"
+        },
+        {
+          "domain": "asiae.co.kr",
+          "hash": "bdd281b4214efe4c",
+          "importance": "nice_to_know",
+          "title": "인권위, AI 기본계획 수립 시 주민 의견 수렴 및 환경영향평가 실시 권고"
+        }
+      ],
+      "expires_at": "2026-12-31T21:01:51.371905+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-30T21:01:53.626396+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-30T21:01:51.371905+00:00",
+      "queries_run": 1,
+      "query": "국가인권위원회 원자력",
+      "score": 3.58,
+      "status": "tracking",
+      "term": "국가인권위원회",
+      "ttl_hours": 24,
+      "type": "org",
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
@@ -1536,12 +1552,12 @@
       ],
       "expires_at": "2026-12-31T12:54:11.511013+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 3,
-      "last_run": "2026-12-30T12:54:11.511013+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-30T21:01:53.626396+00:00",
       "new_articles": 17,
       "origin": "auto",
-      "planned_at": "2026-12-30T12:54:08.806010+00:00",
-      "queries_run": 4,
+      "planned_at": "2026-12-30T21:01:51.371905+00:00",
+      "queries_run": 5,
       "query": "원전소통위원회",
       "score": 3.7,
       "status": "promote_candidate",
@@ -1553,7 +1569,7 @@
         "2026-12-30"
       ],
       "yields": 4,
-      "zero_streak": 0
+      "zero_streak": 1
     }
   },
   "version": 1
