@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 2,
+    "count": 3,
     "date": "2026-12-30"
   },
   "retired": {
@@ -1438,7 +1438,7 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 10,
     "date": "2026-12-30"
   },
   "terms": {
@@ -1470,6 +1470,38 @@
       "term": "KF-21",
       "ttl_hours": 24,
       "type": "tech",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "쉬웨이하이브리드": {
+      "articles": 1,
+      "created_at": "2026-12-30T13:33:57.838421+00:00",
+      "domains": [
+        "nucnet.org"
+      ],
+      "evidence": [
+        {
+          "domain": "nucnet.org",
+          "hash": "d7d3be06ad37340e",
+          "importance": "must_read",
+          "title": "중국, 장쑤성 쉬웨이 하이브리드 원전 두 번째 화룽 1호 원자로 핵섬 기초콘크리트 타설"
+        }
+      ],
+      "expires_at": "2026-12-31T13:33:57.838421+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-30T13:33:58.775596+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-30T13:33:57.838421+00:00",
+      "queries_run": 1,
+      "query": "쉬웨이 하이브리드 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "쉬웨이 하이브리드",
+      "ttl_hours": 24,
+      "type": "plant",
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
