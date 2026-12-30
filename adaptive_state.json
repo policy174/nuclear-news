@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 1,
+    "count": 2,
     "date": "2026-12-31"
   },
   "retired": {
@@ -1406,7 +1406,7 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 5,
     "date": "2026-12-31"
   },
   "terms": {
@@ -1507,17 +1507,65 @@
       "expires_at": "2026-12-31T13:33:57.838421+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-30T13:33:58.775596+00:00",
+      "last_run": "2026-12-30T22:48:17.998745+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-30T13:33:57.838421+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-30T22:48:16.275228+00:00",
+      "queries_run": 2,
       "query": "쉬웨이 하이브리드 원전",
       "score": 3.6,
       "status": "tracking",
       "term": "쉬웨이 하이브리드",
       "ttl_hours": 24,
       "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 2
+    },
+    "신축공사": {
+      "articles": 5,
+      "created_at": "2026-12-30T22:48:16.275228+00:00",
+      "domains": [
+        "edaily.co.kr",
+        "autodaily.co.kr",
+        "e2news.com",
+        "bizwnews.com",
+        "apnews.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "edaily.co.kr",
+          "hash": "74cb5683a7472d73",
+          "importance": "nice_to_know",
+          "title": "대우건설, 6500억원 규모 북천안 AI 데이터센터 신축공사 수주"
+        },
+        {
+          "domain": "autodaily.co.kr",
+          "hash": "82f32811225d5d50",
+          "importance": "market",
+          "title": "대우건설, 6500억원 규모 데이터센터 신축공사 수주"
+        },
+        {
+          "domain": "e2news.com",
+          "hash": "e5b49f8c8e96e32d",
+          "importance": "nice_to_know",
+          "title": "대우건설, 6500억 원 규모 북천안 데이터센터 신축공사 수주"
+        }
+      ],
+      "expires_at": "2026-12-31T22:48:16.275228+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-30T22:48:17.998745+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-30T22:48:16.275228+00:00",
+      "queries_run": 1,
+      "query": "신축공사 원자력",
+      "score": 3.32,
+      "status": "tracking",
+      "term": "신축공사",
+      "ttl_hours": 24,
+      "type": "org",
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
