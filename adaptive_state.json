@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 2,
+    "count": 3,
     "date": "2026-12-31"
   },
   "retired": {
@@ -1406,7 +1406,7 @@
     }
   },
   "spent": {
-    "count": 5,
+    "count": 6,
     "date": "2026-12-31"
   },
   "terms": {
@@ -1617,6 +1617,55 @@
         "2026-12-30"
       ],
       "yields": 4,
+      "zero_streak": 1
+    },
+    "태안발전본부": {
+      "articles": 6,
+      "created_at": "2026-12-31T01:37:54.525702+00:00",
+      "domains": [
+        "energydaily.co.kr",
+        "dailian.co.kr",
+        "mk.co.kr",
+        "g-enews.com",
+        "epj.co.kr",
+        "cstimes.com"
+      ],
+      "evidence": [
+        {
+          "domain": "energydaily.co.kr",
+          "hash": "be2985e946f1ba91",
+          "importance": "nice_to_know",
+          "title": "한국서부발전 이정복 사장, 태안발전본부 겨울철 전력수급 점검"
+        },
+        {
+          "domain": "dailian.co.kr",
+          "hash": "b07ada02c1b6884d",
+          "importance": "noise",
+          "title": "서부발전 사장, 태안발전본부 현장 안전 및 설비 운영 점검"
+        },
+        {
+          "domain": "mk.co.kr",
+          "hash": "a090721f77c86ef6",
+          "importance": "noise",
+          "title": "서부발전 이정복 사장, 태안발전본부 정비 현장 및 ESS 안전 점검"
+        }
+      ],
+      "expires_at": "2027-01-01T01:37:54.525702+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-31T01:37:55.395939+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-31T01:37:54.525702+00:00",
+      "queries_run": 1,
+      "query": "태안발전본부 원자력",
+      "score": 3.06,
+      "status": "tracking",
+      "term": "태안발전본부",
+      "ttl_hours": 24,
+      "type": "org",
+      "yield_days": [],
+      "yields": 0,
       "zero_streak": 1
     }
   },
