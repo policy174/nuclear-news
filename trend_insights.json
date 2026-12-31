@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T08:23:09.318148+09:00",
+ "generated_at": "2026-12-31T12:38:08.520117+09:00",
  "window": "7d",
  "items": [
   {
    "keyword": "데이터센터",
-   "count_now": 144,
+   "count_now": 148,
    "count_prev": 168,
-   "direction": "미국과 국내에서 AI 데이터센터 관련 전력 공급 계약 체결과 대규모 인프라 건설 수주가 이어지고 있으며, 정부는 외국인 투자를 위한 인허가 및 관련 특별법 가이드북을 발간했다.",
+   "direction": "미국 NRG 에너지의 15년 전력 공급 계약 체결과 같은 해외 전력 판매 사례부터 대우건설의 천안 AI 데이터센터 신축공사 수주, 삼성SDI의 ESS 전환 추진, 정부의 투자 가이드북 발간까지 국내외 데이터센터 인프라 및 전력 확보 관련 동향이 중심을 이룬다.",
    "evidence": [
     {
      "hash": "a6d682de2bc2615f",
@@ -21,15 +21,15 @@
      "date": "2026-12-31"
     },
     {
-     "hash": "dc1c7ba3c7f3ba26",
-     "title_kr": "과기정통부·산업부, 외국인 투자자 대상 '2026 한국 데이터센터 투자 가이드북' 발간",
-     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726378",
+     "hash": "dd1ab5d28302875e",
+     "title_kr": "삼성SDI, 스텔란티스 배터리 합작법인 지분 100% 인수 및 ESS 전환 추진",
+     "url": "https://www.the-today.com/news/articleView.html?idxno=95961",
      "date": "2026-12-31"
     },
     {
-     "hash": "9b930ced7f5fae50",
-     "title_kr": "정부, 데이터센터 인허가 및 환경규제 담은 투자 가이드북 발간",
-     "url": "https://biz.heraldcorp.com/article/10984731",
+     "hash": "dc1c7ba3c7f3ba26",
+     "title_kr": "과기정통부·산업부, 외국인 투자자 대상 '2026 한국 데이터센터 투자 가이드북' 발간",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726378",
      "date": "2026-12-31"
     }
    ]
@@ -38,7 +38,7 @@
    "keyword": "한수원",
    "count_now": 68,
    "count_prev": 109,
-   "direction": "한수원 산하 월성 및 새울원자력본부가 원전소통위원회를 개최해 지역 현안과 운영 상황을 공유했으며, 경주 본사에서는 신입사원 입사식과 안전이음단 발대식이 열렸다.",
+   "direction": "월성원자력본부와 새울원자력본부의 원전소통위원회 개최를 통한 지역 현안 공유 및 상생 협력 활동과 함께, 신입사원 입사식 개최와 안전이음단 전 사업장 확대 운영 등 내부 안전 관리 강화 조치가 병행되는 흐름을 보인다.",
    "evidence": [
     {
      "hash": "a35edfbcebc2c0b6",
@@ -57,46 +57,52 @@
      "title_kr": "한국수력원자력, 2026년 신입사원 입사식 및 제2기 안전이음단 발대식 개최",
      "url": "https://www.cstimes.com/news/articleView.html?idxno=733732",
      "date": "2026-12-30"
+    },
+    {
+     "hash": "aac23f180609d68a",
+     "title_kr": "한수원, 고경력 직원 활용 '안전이음단' 45명으로 확대 운영",
+     "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365314",
+     "date": "2026-12-30"
     }
    ]
   },
   {
    "keyword": "SMR",
-   "count_now": 55,
+   "count_now": 62,
    "count_prev": 162,
-   "direction": "울산연구원과 경상남도 등 지자체에서 SMR 도입 및 분산에너지 체계 구축 움직임이 나타났고, 산업은행은 소형모듈원전 등을 포함한 7대 전략기술 전용 대출을 신설하기로 했다.",
+   "direction": "경상남도의 SMR 특별법 제정 및 국가전략기술 지정 완료 발표와 정부의 2027년 신규 원자로 설계 사전검토제도 도입 추진이 맞물리며 제도적 기반 마련이 진행되고 있다. 이와 함께 HD현대 정기선 회장의 신년사를 통한 차세대 에너지 사업 강조 및 울산연구원의 분산에너지 통합관리체계 제안이 이어지고 있다.",
    "evidence": [
+    {
+     "hash": "1deaf1748a509b51",
+     "title_kr": "경상남도, 2026년 도정 성과로 SMR 특별법 제정 및 국가전략기술 지정 완료",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510461",
+     "date": "2026-12-31"
+    },
+    {
+     "hash": "6aae2d3058c4427b",
+     "title_kr": "정부, 2027년부터 SMR 등 신규 원자로 설계 사전검토제도 도입",
+     "url": "https://www.yna.co.kr/view/AKR20261230157400530?input=1195m",
+     "date": "2026-12-31"
+    },
+    {
+     "hash": "b2feba36c4da43fd",
+     "title_kr": "정기선 HD현대 회장, 2027년 신년사서 SMR 등 차세대 에너지 사업 강조",
+     "url": "https://www.sedaily.com/article/20133008",
+     "date": "2026-12-31"
+    },
     {
      "hash": "a770b580ea5382c1",
      "title_kr": "울산연구원, 원전·SMR 포함한 분산에너지 통합관리체계 구축 제안",
      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076406",
-     "date": "2026-12-30"
-    },
-    {
-     "hash": "845c0cffeef9bb6f",
-     "title_kr": "산업은행, SMR·핵융합 등 7대 SEED 메가프로젝트 4조원 규모 전용대출 신설",
-     "url": "https://www.mk.co.kr/article/12245880",
-     "date": "2026-12-30"
-    },
-    {
-     "hash": "9e1616145d6fa9bc",
-     "title_kr": "경상남도, 2026년 SMR 특별법 제정 등 주요 도정 성과 발표",
-     "url": "https://www.sedaily.com/article/20132782",
-     "date": "2026-12-30"
-    },
-    {
-     "hash": "cd2ed9327c7e0e25",
-     "title_kr": "산업은행, 소형모듈원전 포함 7대 SEED 특별자금 신설 추진",
-     "url": "https://www.mk.co.kr/article/12246338",
      "date": "2026-12-30"
     }
    ]
   },
   {
    "keyword": "전력망",
-   "count_now": 54,
+   "count_now": 58,
    "count_prev": 52,
-   "direction": "기후에너지환경부와 한전은 2030년 재생에너지 수용과 계통 접속을 위해 변전소 확충 및 전력망 혁신대책을 추진하고 있으며, HD현대일렉트릭은 배전기기 생산능력을 확대하고 있다.",
+   "direction": "기후에너지환경부의 2030년 재생에너지 수용을 위한 전력망 혁신대책 추진과 한국전력의 서해안 HVDC 조기 준공 목표 설정이 진행되는 한편, 민간 석탄발전사들의 손실 보전 법제화 요구 및 송전망 부족에 따른 우려가 공존하고 있다.",
    "evidence": [
     {
      "hash": "6cb3a43a513cd0ab",
@@ -105,30 +111,30 @@
      "date": "2026-12-31"
     },
     {
-     "hash": "265776b8ccd0a70d",
-     "title_kr": "HD현대일렉트릭, 청주 배전캠퍼스 2단계 증설에 1980억 원 투자",
-     "url": "http://www.newsdream.kr/news/articleView.html?idxno=125403",
+     "hash": "eea2d7d167529876",
+     "title_kr": "민간 석탄발전 4사, 탈석탄 정책 따른 손실 보전 법제화 공식 요구",
+     "url": "https://www.sedaily.com/article/20132885",
      "date": "2026-12-31"
     },
     {
-     "hash": "57977307e86d845c",
-     "title_kr": "정부·한전, 2030년까지 154kV 변전소 113곳으로 확충해 재생에너지 12GW 수용",
-     "url": "https://www.sedaily.com/article/20132388",
-     "date": "2026-12-30"
+     "hash": "855fadd84afdc3bc",
+     "title_kr": "한전, 서해안 HVDC 구축 기간 5년 이내 단축 추진…2030년 준공 목표",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376584",
+     "date": "2026-12-31"
     },
     {
-     "hash": "87a854d150440400",
-     "title_kr": "정부, 2030년까지 154㎸ 변전소 113곳 건설…전력망 확충 가속화",
-     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291309101450153",
+     "hash": "b429e58bdbf819d2",
+     "title_kr": "강원도 지역 언론, 송전망 부족에 따른 발전소 조기 폐지 우려 제기",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2094560",
      "date": "2026-12-30"
     }
    ]
   },
   {
    "keyword": "AI데이터센터",
-   "count_now": 38,
+   "count_now": 41,
    "count_prev": 45,
-   "direction": "미국 NRG 에너지가 텍사스에 데이터센터 전용 가스발전소 건설을 추진하는 등 전력 수요가 급증하고 있으며, 국내에서는 테슬라의 모듈 상표 출원과 강원 동해안의 클러스터 조성 사업이 진행됐다.",
+   "direction": "미국 NRG 에너지가 전용 가스발전소를 건설하고 HD건설기계가 관련 발전 엔진을 대규모로 수주하는 등 전력 수요 대응 움직임이 나타나고 있다. 동시에 정부가 지방 AI 데이터센터 전력 규제 완화 및 특별보조금 지급 등 제도적 지원을 강화하는 추세다.",
    "evidence": [
     {
      "hash": "a1cd104ec833ea0f",
@@ -137,48 +143,48 @@
      "date": "2026-12-31"
     },
     {
-     "hash": "f297684a5b7a910b",
-     "title_kr": "테슬라, 국내에 AI 데이터센터 모듈 '메가포드' 상표 출원",
-     "url": "https://www.newsis.com/view/NISX20261229_0003928156",
-     "date": "2026-12-30"
+     "hash": "3fc71e0444aeaad3",
+     "title_kr": "HD건설기계, 4분기 미국 AI 데이터센터용 발전 엔진 1조 원 수주 잇달아",
+     "url": "https://biz.chosun.com/industry/company/2026/12/31/UERQRQ5AKNEFBCKLSK46U6NTIE",
+     "date": "2026-12-31"
     },
     {
-     "hash": "23266ab65632c664",
-     "title_kr": "강원 동해안, AI 데이터센터 및 수소 클러스터 조성 본격화",
-     "url": "http://news.lghellovision.net/news/articleView.html?idxno=567464",
-     "date": "2026-12-30"
+     "hash": "e2a10059d1539d41",
+     "title_kr": "정부, 2027년부터 지방 AI 데이터센터 전력 규제 완화 및 특별보조금 지급",
+     "url": "https://www.sedaily.com/article/20132920",
+     "date": "2026-12-31"
     }
    ]
   },
   {
-   "keyword": "핵추진잠수함",
+   "keyword": "전력시장",
    "count_now": 36,
-   "count_prev": 64,
-   "direction": "정부가 2030년대 중반 진수를 목표로 한국형 핵추진잠수함의 상세설계 착수를 추진하고 국내 조선사 간 수주 경쟁이 심화되는 가운데, 연료 및 시설 확보를 위한 한미 간 별도 협정 체결 협의가 진행되고 있다.",
+   "count_prev": 62,
+   "direction": "석탄발전 조기 폐지에 따른 손실보전 법제화 요구와 중소 태양광 발전사업자들의 전력시장 지역가격제 도입 반대 기자회견이 이어지고 있다. 또한 프랑스의 전력 최고가 기록 사례와 KAIST 원장의 전력 도·소매시장 개편 제언이 맞물리며 전력시장 제도의 변화와 과제가 대두되는 흐름이다.",
    "evidence": [
     {
-     "hash": "f7919782e8a517c6",
-     "title_kr": "한국형 핵추진잠수함, 내년 상세설계 착수 추진…핵연료·시설 확보는 과제",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751410",
+     "hash": "e135f6fe6c6e941d",
+     "title_kr": "석탄발전 4사, 조기 폐지에 따른 손실보전 법제화 촉구",
+     "url": "https://www.news1.kr/economy/trend/6404113",
+     "date": "2026-12-31"
+    },
+    {
+     "hash": "d038bd24731e17c6",
+     "title_kr": "중소 태양광 발전사업자, 전력시장 지역가격제 도입 반대 국회 기자회견 개최",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440152",
      "date": "2026-12-30"
     },
     {
-     "hash": "2aae6535b4a52325",
-     "title_kr": "29조원 규모 한국형 핵추진잠수함 사업, HD현대중공업·한화오션 수주 경쟁 가화",
-     "url": "https://www.metroseoul.co.kr/article/20261230500740",
+     "hash": "6ab6ae0ea5a7f66c",
+     "title_kr": "프랑스, 12월 초 블랙아웃 방지 위해 메가와트시당 1만 5000유로 최고가 기록",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPQTItazBlNVJ3Q3FCNUtLR25IdzBiRTJLRkJyc3laUEM1V1JrTEgzeUxkV2ZueTlsY3RYaE4tUE9ldkFDYU9EaG1abHpPdFlxaDBIUjRZMm9uVllyeGJzWk9sU21jeU9mc3JaajVoWXhRWnRQMmxmbEU1VHNaZjllZEhHSk9rdF9WWWZPZ2xtb19TeC01am9TM0p6ZFhLNkNJTGh0bFBZQlJIQkRubzNQYTFpcFc2QzdKLTlzN2pveDJ0a3BrOGVMWG5lYlk0RDNZYjN0b1B1VkhVRHpuTmkxeXhFRmxGTmpCeTVaYzhNYUVWSmZJVy1fNjJzRk93ZmpnVURZcGdpMHpsWEFxUktkdWlzNFZBbXE3VFBtQXhybw?oc=5",
      "date": "2026-12-30"
     },
     {
-     "hash": "6bd5771c2a6b6c44",
-     "title_kr": "정부, 핵추진잠수함 연료 도입 위한 한미 간 별도 협정 체결 추진",
-     "url": "https://www.munhwa.com/article/11642035",
-     "date": "2026-12-29"
-    },
-    {
-     "hash": "651fbb70cd104b19",
-     "title_kr": "정부, 핵추진잠수함 연료 확보 위해 미국과 상호방위협정 신속 협의 추진",
-     "url": "https://www.hani.co.kr/arti/politics/defense/1294158.html",
-     "date": "2026-12-29"
+     "hash": "612d539e0bdf7bf2",
+     "title_kr": "엄지용 KAIST 원장, '지능형 녹색대전환'과 전력시장 개편 제언",
+     "url": "https://www.etnews.com/20261230000199",
+     "date": "2026-12-30"
     }
    ]
   }
