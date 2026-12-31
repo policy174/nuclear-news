@@ -16392,6 +16392,16 @@
       "right_title": "[2026 정기국회] 김태선 의원 \"국정과제, 울산 민생 성과로…정부·지역...",
       "same_event": true
     },
+    "06e6d1b730ef1327--09fa35067621ee43": {
+      "embedding_similarity": 0.9104,
+      "left_title": "일본, 미국 상무부의 SMR 및 핵심광물 투자금 조기 납부 요구에 항의 서한 발송",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국의 SMR 투자금 요구에 대한 일본 대응",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "일본, 미국의 SMR 투자금 납입 요구에 사고 책임 배상 조건 제기",
+      "same_event": true
+    },
     "06e6d1b730ef1327--50d0841f6347400f": {
       "embedding_similarity": 0.8722,
       "left_title": "일본 경제산업상, 미국에 SMR 및 핵심광물 자금 납입 요구 철회 서한 발송",
@@ -22659,6 +22669,16 @@
       "prompt_version": 1,
       "reason": "대통령 발언과 계약 체결 차이",
       "reviewed_at": "2026-12-31T07:42:10.055900+00:00",
+      "right_title": "한수원 컨소시엄, 10월 체코 두코바니 원전 건설사업 계약 체결",
+      "same_event": false
+    },
+    "0953d4bbc7f3f944--56a434cc6178d60e": {
+      "embedding_similarity": 0.8521,
+      "left_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "체코 원전 내 서로 다른 계약",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
       "right_title": "한수원 컨소시엄, 10월 체코 두코바니 원전 건설사업 계약 체결",
       "same_event": false
     },
@@ -36952,6 +36972,16 @@
       "right_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
       "same_event": false
     },
+    "0f80c2dfe2c64572--d613e10e6262773b": {
+      "embedding_similarity": 0.8776,
+      "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 발전소 폐지 연기 건",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "정부, 대체 발전소 건설 지연에 하동화력 4기 폐지 연기 추진",
+      "same_event": false
+    },
     "0f80c2dfe2c64572--d92c2bf06a764b30": {
       "embedding_similarity": 0.8476,
       "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
@@ -48792,6 +48822,16 @@
       "right_title": "미국 트럼프 대통령, 한국의 대미 투자 프로젝트로 텍사스 발전소 및 원전 8기 공개",
       "same_event": false
     },
+    "140e411392a2551d--bf61898158c6a2da": {
+      "embedding_similarity": 0.9097,
+      "left_title": "경남도, 2026년 SMR 특별법 제정 및 첨단산업 인프라 구축 성과 발표",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "경남도의 서로 다른 성과 발표",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "경남도, 2026년 10조 6천억 원 투자 유치 및 국가철도망 반영 성과 발표",
+      "same_event": false
+    },
     "1410d24b769295a3--9ef38ce126476b4d": {
       "embedding_similarity": 0.8823,
       "left_title": "미국·중국, 첨단 원자력 기술 패권 경쟁 심화",
@@ -56081,6 +56121,16 @@
       "reviewed_at": "2026-09-12T07:53:54.881195+00:00",
       "right_title": "한·프랑스, SMR 공동연구 위한 원자력 R&D 협력 MOU 조만간 체결 예정",
       "same_event": true
+    },
+    "18258e6cad82b1fb--c8e30945478be74c": {
+      "embedding_similarity": 0.9108,
+      "left_title": "미 에너지부, 괌 전력망 정전 방지 위한 긴급명령 발동",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "괌과 버진아일랜드로 발동 대상 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "미 에너지부, 미국령 버진아일랜드 전력망 신뢰성 강화 긴급명령 발동",
+      "same_event": false
     },
     "182c272b7b1bf176--2ea68139776e08db": {
       "embedding_similarity": 0.897,
@@ -70292,6 +70342,66 @@
       "right_title": "한수원 등 국내 기업, 대미 투자 원전 8기 중 2기 국산 APR1400 검토",
       "same_event": true
     },
+    "1d8bc4e8358eb245--53e20d31b4fe1bbe": {
+      "embedding_similarity": 0.8403,
+      "left_title": "윤석열 대통령, 체코 프라하서 한수원 두코바니 원전 수주 계기 전략적 공조 강조",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대통령 체코 순방과 수출 실적 종합",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "2026년 국내 전기기기 수출 신기록 달성, 두코바니 계약 등 성과",
+      "same_event": false
+    },
+    "1d8bc4e8358eb245--56a434cc6178d60e": {
+      "embedding_similarity": 0.8435,
+      "left_title": "한수원, 체코 두코바니 원전 핵연료 공급계약 최종 조율 및 시공사 입찰 가속",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "핵연료 조율과 전기기기 수출 종합",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "2026년 국내 전기기기 수출 신기록 달성, 두코바니 계약 등 성과",
+      "same_event": false
+    },
+    "1d8bc4e8358eb245--6c11778a08c1e2af": {
+      "embedding_similarity": 0.843,
+      "left_title": "한수원, EU 집행위원회로부터 체코 두코바니 5·6호기 국가보조금 최종 승인 획득",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "EU 보조금 승인과 수출 실적 종합",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "2026년 국내 전기기기 수출 신기록 달성, 두코바니 계약 등 성과",
+      "same_event": false
+    },
+    "1d8bc4e8358eb245--7376eb738e2b91da": {
+      "embedding_similarity": 0.844,
+      "left_title": "한수원, 체코 두코바니 신규원전 보조기기 최초 입찰 공고 개시",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "보조기기 입찰과 전기기기 수출 종합",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "2026년 국내 전기기기 수출 신기록 달성, 두코바니 계약 등 성과",
+      "same_event": false
+    },
+    "1d8bc4e8358eb245--974dd20ad50afe4f": {
+      "embedding_similarity": 0.8463,
+      "left_title": "한전KPS, 한수원과 체코 두코바니 5·6호기 시운전정비공사 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 정비계약과 전기기기 수출 종합",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "2026년 국내 전기기기 수출 신기록 달성, 두코바니 계약 등 성과",
+      "same_event": false
+    },
+    "1d8bc4e8358eb245--d8c36b6bbc2a5f97": {
+      "embedding_similarity": 0.8577,
+      "left_title": "두산에너빌리티, 체코 두코바니 원전 5.6조원 기자재 계약 유지",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 계약과 업계 수출 동향",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "2026년 국내 전기기기 수출 신기록 달성, 두코바니 계약 등 성과",
+      "same_event": false
+    },
     "1d936273a2b224d7--33b53bc5a243a876": {
       "embedding_similarity": 0.8904,
       "left_title": "AI 생태계 육성 위한 3대 메가 프로젝트, 전력·인허가 불확실성 해소 필요",
@@ -78690,6 +78800,16 @@
       "reason": "미 중간선거 민주당 승리에 따른 영향",
       "reviewed_at": "2026-11-06T18:58:44.536330+00:00",
       "right_title": "미 민주당 의회 장악, 한미 핵잠 협상에 핵 비확산 기조 강화 압박",
+      "same_event": true
+    },
+    "22096067341310c5--7cab067dd6a75887": {
+      "embedding_similarity": 0.9134,
+      "left_title": "민간발전 4사, 2040년 탈석탄 정책에 따른 손실 보전 법제화 요구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "민간 석탄발전 4사의 탈석탄 공동 대응",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "민간 석탄발전 4사, 정부의 조기 폐지 정책에 공동 대응 착수",
       "same_event": true
     },
     "220a270f7b5409c8--5b3bc01b4fda0674": {
@@ -93642,6 +93762,16 @@
       "right_title": "전기신문 사설: 2027년 전력정책은 본격 실행과 12차 전기본 확정 필요",
       "same_event": false
     },
+    "2942e6c5045b5df8--c909ef86c5f62095": {
+      "embedding_similarity": 0.8538,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 발표와 언론 사설",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "전기신문 사설: 2027년 전력정책은 본격 실행과 12차 전기본 확정 필요",
+      "same_event": false
+    },
     "2953df5a68f2f5bd--905227c1f85c7eda": {
       "embedding_similarity": 0.8787,
       "left_title": "울진군 등 원전 지자체 5곳, 건식저장시설 지원방안 선확정 촉구",
@@ -95210,6 +95340,16 @@
       "reason": "배전솔루션 수주와 변압기 특허 확보는 다른 사건",
       "reviewed_at": "2026-12-26T22:30:14.478423+00:00",
       "right_title": "LS일렉트릭, 반도체 변압기 미국 특허 확보로 북미 직류 배전 공략",
+      "same_event": false
+    },
+    "2a2be1f23ad5437c--7c684aced5535842": {
+      "embedding_similarity": 0.9149,
+      "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "누적 수주 실적과 개별 전력설비 계약",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "LS일렉트릭, 북미 AI 데이터센터 전력배분 설비 공급계약 체결",
       "same_event": false
     },
     "2a2be1f23ad5437c--81c13ac0a87f1679": {
@@ -102490,6 +102630,16 @@
       "reason": "노조 요구사항과 정부 개편 논의는 별개 사안",
       "reviewed_at": "2026-12-21T00:45:42.773876+00:00",
       "right_title": "기후에너지환경부 1년…에너지 정책 산업부 환원론 대두",
+      "same_event": false
+    },
+    "2dcf2bd68f6a517a--78122516570859fc": {
+      "embedding_similarity": 0.8427,
+      "left_title": "기후에너지환경부 1년…에너지 정책 산업부 환원론 대두",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "부처 환원론과 전기본 수립 지연",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "기후에너지환경부, 제1차 전력수급기본계획 수립 지연",
       "same_event": false
     },
     "2dcf2bd68f6a517a--9e3804aaaf670eb7": {
@@ -138022,6 +138172,16 @@
       "right_title": "정부, 제12차 전력수급기본계획 앞서 원전 비중 30% 찬성 공론화 진행",
       "same_event": true
     },
+    "3ddead341c1d8f96--e144cd233dd5348c": {
+      "embedding_similarity": 0.8899,
+      "left_title": "정부, 제12차 전력수급기본계획 앞서 원전 비중 30% 찬성 공론화 진행",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "12차 전기본 원전 권고안 검토",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
+      "same_event": true
+    },
     "3ddead341c1d8f96--ec36b124dbdb27fc": {
       "embedding_similarity": 0.8456,
       "left_title": "정부, 제12차 전력수급기본계획 앞서 원전 비중 30% 찬성 공론화 진행",
@@ -141629,6 +141789,16 @@
       "prompt_version": 1,
       "reason": "석탄 폐지 로드맵과 11차 분석 별개",
       "reviewed_at": "2026-12-19T22:58:38.890493+00:00",
+      "right_title": "플랜잇, 제11차 전기본 이행 시 2038년 온실가스 배출량 목표치 43% 초과 분석",
+      "same_event": false
+    },
+    "3ef1cd5066a67560--c909ef86c5f62095": {
+      "embedding_similarity": 0.8516,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 전기본 차수 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
       "right_title": "플랜잇, 제11차 전기본 이행 시 2038년 온실가스 배출량 목표치 43% 초과 분석",
       "same_event": false
     },
@@ -165452,6 +165622,16 @@
       "right_title": "UAE, 바라카 원전 드론 공격 대응에 찬사 받아",
       "same_event": true
     },
+    "5087bc1a01a480e1--9fe86f0f34eff2b5": {
+      "embedding_similarity": 0.9078,
+      "left_title": "정부, 제3차 고준위방사성폐기물 관리 기본계획 확정…원전 저장조 포화 시점 조정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "고준위 방폐물 관리 기본계획 의결",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "정부, 고준위 방폐물 관리 기본계획 의결…5년간 2조5149억원 투자",
+      "same_event": true
+    },
     "508b8524eb822150--67692ca9625c6f16": {
       "embedding_similarity": 0.908,
       "left_title": "한수원, 체코 두코바니 원전사업 발주사와 합동 점검회의 개최",
@@ -176391,6 +176571,16 @@
       "reviewed_at": "2026-12-13T10:07:04.838450+00:00",
       "right_title": "원전 공론화위원회 첫 공개토론회, 논의 범위 이견으로 파행",
       "same_event": false
+    },
+    "55310b118c5e4bb0--e144cd233dd5348c": {
+      "embedding_similarity": 0.8695,
+      "left_title": "정부, 제12차 전기본 앞두고 신규 원전 확대 공론화 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "12차 전기본 원전 공론화 추진",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
+      "same_event": true
     },
     "55310b118c5e4bb0--e42462e7a846e52b": {
       "embedding_similarity": 0.8828,
@@ -194862,6 +195052,16 @@
       "right_title": "전력거래소, 내년 상반기 4차 BESS 중앙계약시장 확대 개설 추진",
       "same_event": false
     },
+    "5edec3aed9034230--78122516570859fc": {
+      "embedding_similarity": 0.8458,
+      "left_title": "기후에너지환경부, 제11차 전기본 반영 신규 LNG 열병합발전소 용량시장 입찰 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "LNG 용량시장 입찰과 전기본 수립 지연",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "기후에너지환경부, 제1차 전력수급기본계획 수립 지연",
+      "same_event": false
+    },
     "5edec3aed9034230--8c76a67de3114777": {
       "embedding_similarity": 0.8937,
       "left_title": "기후에너지환경부, 제11차 전기본 반영 신규 LNG 열병합발전소 용량시장 입찰 추진",
@@ -196229,6 +196429,16 @@
       "prompt_version": 1,
       "reason": "서로 다른 발전 정책 사안",
       "reviewed_at": "2026-12-20T09:12:59.557059+00:00",
+      "right_title": "산업부, 1.3GW 규모 LNG 열병합발전소 용량시장 본입찰 내년 1월 개최",
+      "same_event": false
+    },
+    "6061cb586b1e7fd0--c909ef86c5f62095": {
+      "embedding_similarity": 0.8568,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기본 확정과 LNG 시장 입찰 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
       "right_title": "산업부, 1.3GW 규모 LNG 열병합발전소 용량시장 본입찰 내년 1월 개최",
       "same_event": false
     },
@@ -229042,6 +229252,16 @@
       "right_title": "시민단체, 제12차 전기본 앞둔 원전 공론화위 권고안 폐기 촉구",
       "same_event": false
     },
+    "7405f96fe511eed8--e144cd233dd5348c": {
+      "embedding_similarity": 0.8698,
+      "left_title": "제12차 전기본 원전 공론화 숙의토론 완료… 17일 최종 권고안 발표",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "12차 전기본 권고안 발표 및 검토",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
+      "same_event": true
+    },
     "7405f96fe511eed8--e42462e7a846e52b": {
       "embedding_similarity": 0.8873,
       "left_title": "제12차 전기본 원전 공론화 숙의토론 완료… 17일 최종 권고안 발표",
@@ -230890,6 +231110,16 @@
       "reason": "특별법·조직 추진과 연료봉 국내 제조 안건 차이",
       "reviewed_at": "2026-12-30T03:39:38.535660+00:00",
       "right_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
+      "same_event": false
+    },
+    "7571848eece8443a--ff063acca19eaa58": {
+      "embedding_similarity": 0.9184,
+      "left_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "연료봉 국내 제조와 우라늄 미국 도입",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "정부, 핵추진잠수함용 저농축 우라늄 잉곳 미국서 도입 추진",
       "same_event": false
     },
     "757c900858720262--76905b41e9253ae7": {
@@ -232840,6 +233070,16 @@
       "reason": "AI 전력수요와 재생에너지 전략은 다른 사안",
       "reviewed_at": "2026-09-04T22:59:03.339007+00:00",
       "right_title": "전력거래소, 재생에너지 변동성·AI 수요 대응 위한 중장기 전략 발표",
+      "same_event": false
+    },
+    "7633466ab1a0eef5--c909ef86c5f62095": {
+      "embedding_similarity": 0.856,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기본 확정과 BESS 시장 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "전력거래소, 내년 상반기 4차 BESS 중앙계약시장 확대 개설 추진",
       "same_event": false
     },
     "7633466ab1a0eef5--eced633be71b94b3": {
@@ -236000,6 +236240,26 @@
       "reason": "미국 전반 법안과 일리노이주 개별 법안",
       "reviewed_at": "2026-11-23T03:54:01.543936+00:00",
       "right_title": "일리노이 주의회, 데이터센터 전력 부담 완화 위한 'POWER 법안' 추진",
+      "same_event": false
+    },
+    "78122516570859fc--8c76a67de3114777": {
+      "embedding_similarity": 0.8466,
+      "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 폐지안과 전기본 수립 지연",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "기후에너지환경부, 제1차 전력수급기본계획 수립 지연",
+      "same_event": false
+    },
+    "78122516570859fc--c909ef86c5f62095": {
+      "embedding_similarity": 0.8835,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 계획 차수 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "기후에너지환경부, 제1차 전력수급기본계획 수립 지연",
       "same_event": false
     },
     "7812cc3808e031e9--88d9d248d0beeb63": {
@@ -240291,6 +240551,26 @@
       "reviewed_at": "2026-12-19T09:18:07.096008+00:00",
       "right_title": "원전 공론화위원회, 2040년 원전 비중 30~50% 확대 정책권고안 제출",
       "same_event": false
+    },
+    "7b26a695cb81ca96--e144cd233dd5348c": {
+      "embedding_similarity": 0.8589,
+      "left_title": "원전 공론화위원회, 2040년 원전 비중 30~50% 확대 정책권고안 제출",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전 공론화 권고안 제출 및 반영",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
+      "same_event": true
+    },
+    "7b26a695cb81ca96--e42462e7a846e52b": {
+      "embedding_similarity": 0.8515,
+      "left_title": "원전 공론화위원회, 2040년 원전 비중 30~50% 확대 정책권고안 제출",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "동일 공론화위 숙의 완료 및 권고안 제출",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "제12차 전력수급기본계획 앞둔 원전 공론화, 시민 숙의 절차 마무리",
+      "same_event": true
     },
     "7b26a695cb81ca96--eced633be71b94b3": {
       "embedding_similarity": 0.9108,
@@ -247541,6 +247821,16 @@
       "reviewed_at": "2026-12-26T16:17:54.626701+00:00",
       "right_title": "LS일렉트릭, 북미 배전 설비 수요 급증에 3분기 영업이익률 12.4% 기록",
       "same_event": false
+    },
+    "81c1464385ab90c1--c909ef86c5f62095": {
+      "embedding_similarity": 0.8575,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "12차 전기본 첨단산업 수요 반영",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "제12차 전기본 첨단산업 전력수요 상향… 송전망 확보가 과제",
+      "same_event": true
     },
     "81d0ccd190a702d9--83a0ef3e743ff144": {
       "embedding_similarity": 0.9066,
@@ -261242,6 +261532,16 @@
       "right_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
       "same_event": false
     },
+    "8c76a67de3114777--d613e10e6262773b": {
+      "embedding_similarity": 0.864,
+      "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전체 로드맵과 개별 발전소 건",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "정부, 대체 발전소 건설 지연에 하동화력 4기 폐지 연기 추진",
+      "same_event": false
+    },
     "8c76a67de3114777--d92c2bf06a764b30": {
       "embedding_similarity": 0.8419,
       "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
@@ -268282,6 +268582,16 @@
       "right_title": "제12차 전력수급기본계획 수립 지연…에너지정책 불확실성 우려 증폭",
       "same_event": false
     },
+    "9332d91f1c506d22--c909ef86c5f62095": {
+      "embedding_similarity": 0.8494,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기본 확정 일정과 지연 우려 보도",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "제12차 전력수급기본계획 수립 지연…에너지정책 불확실성 우려 증폭",
+      "same_event": false
+    },
     "9332d91f1c506d22--dd5f3adc772543b8": {
       "embedding_similarity": 0.8491,
       "left_title": "시민단체, 제12차 전기본 앞둔 원전 공론화위 권고안 폐기 촉구",
@@ -271441,6 +271751,16 @@
       "reviewed_at": "2026-11-07T09:39:16.002157+00:00",
       "right_title": "한국형 핵잠수함, 사업타당성 조사 면제…내년 사업 추진 가속화",
       "same_event": true
+    },
+    "95da93ec182fdde8--fca8046648b3c7c6": {
+      "embedding_similarity": 0.9116,
+      "left_title": "영광군, 한빛원전 수명연장 과정서 안전·정보공개 최우선 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "수명연장 절차와 사용후핵연료 과세",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "영광군, 2027년 사용후핵연료 과세 신설 및 지역자원시설세 인상 추진",
+      "same_event": false
     },
     "95dc2ac4b527cca0--a43af44680b1e33c": {
       "embedding_similarity": 0.8566,
@@ -280652,6 +280972,16 @@
       "right_title": "한미 원전 협상 본격화…한국형 모델 美 진출 청신호",
       "same_event": true
     },
+    "9ca50009aacbab17--c909ef86c5f62095": {
+      "embedding_similarity": 0.8565,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "12차 전기본 수립 일정 경과",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "제12차 전력수급기본계획 수립 지연…원전 비중 공론화로 해 넘길 듯",
+      "same_event": true
+    },
     "9cab845080d526a9--a5a1ef68231b4e51": {
       "embedding_similarity": 0.8516,
       "left_title": "테라파워-한국 기업 SMR 협력, 한국 원전기업 수출 공급망 확대",
@@ -282560,6 +282890,16 @@
       "reason": "동일한 원전 공론화위 권고안 내용",
       "reviewed_at": "2026-12-17T22:23:10.100029+00:00",
       "right_title": "원전공론화위원회, 2040년 원전 비중 30~50% 권고 및 사용후핵연료 대책 촉구",
+      "same_event": true
+    },
+    "9ec845292b71df4e--e144cd233dd5348c": {
+      "embedding_similarity": 0.8555,
+      "left_title": "전력수급기본계획 원전 공론화위, 2040년 수요 따라 원전 비중 30~50% 권고",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전 비중 권고안 및 반영 검토",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
       "same_event": true
     },
     "9ec845292b71df4e--e42462e7a846e52b": {
@@ -299850,6 +300190,16 @@
       "reason": "개별 계약 건과 업계 경쟁 동향 분석의 차이",
       "reviewed_at": "2026-10-16T23:28:01.052182+00:00",
       "right_title": "삼성·LG, AI 데이터센터 냉각 시장 경쟁 심화",
+      "same_event": false
+    },
+    "b08a0c84d668b3cb--c909ef86c5f62095": {
+      "embedding_similarity": 0.8507,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기본 확정 발표와 공론화 권고안",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "원전 공론화위, 2040년 원전 비중 30% 이상 권고…제12차 전기본 내년 1월 마련",
       "same_event": false
     },
     "b08a0c84d668b3cb--dd5f3adc772543b8": {
@@ -319992,6 +320342,26 @@
       "right_title": "문화일보, 제12차 전력수급기본계획에 대규모 추가 원전 명시 촉구",
       "same_event": false
     },
+    "c909ef86c5f62095--e049fe717e3d05f8": {
+      "embedding_similarity": 0.8544,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기본 확정과 LNG 발전 입찰 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "기후에너지환경부, 1.3GW 규모 LNG 열병합발전소 용량시장 입찰 추진",
+      "same_event": false
+    },
+    "c909ef86c5f62095--e144cd233dd5348c": {
+      "embedding_similarity": 0.8516,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "첨단수요 반영과 원전 권고안 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
+      "same_event": false
+    },
     "c909ef86c5f62095--e45dd865898c1a05": {
       "embedding_similarity": 0.8491,
       "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
@@ -320000,6 +320370,16 @@
       "reason": "정부 발표와 지자체 요청 차이",
       "reviewed_at": "2026-12-31T07:42:10.055900+00:00",
       "right_title": "나주시, 노안 일반산단 변전소 설치 제12차 전력수급기본계획 반영 요청",
+      "same_event": false
+    },
+    "c909ef86c5f62095--e5f9983b20acec14": {
+      "embedding_similarity": 0.8569,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기본 확정과 산단 협약 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "정진욱 의원 \"삼성·SK, 내년 1월 7일 호남 반도체 국가산단 입주협약 체결\"",
       "same_event": false
     },
     "c909ef86c5f62095--ec36b124dbdb27fc": {
@@ -330002,6 +330382,16 @@
       "right_title": "원전 공론화위원회 첫 공개토론회, 논의 범위 이견으로 파행",
       "same_event": false
     },
+    "dd5f3adc772543b8--e144cd233dd5348c": {
+      "embedding_similarity": 0.8514,
+      "left_title": "시민단체, 제12차 전기본 앞둔 원전 공론화위 권고안 폐기 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시민단체 요구와 장관 검토로 주체 다름",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
+      "same_event": false
+    },
     "dd5f3adc772543b8--e42462e7a846e52b": {
       "embedding_similarity": 0.8718,
       "left_title": "시민단체, 제12차 전기본 앞둔 원전 공론화위 권고안 폐기 촉구",
@@ -331061,6 +331451,16 @@
       "reviewed_at": "2026-08-24T12:54:53.127914+00:00",
       "right_title": "태양광 발전 늘면서…전력시장 피크 점점 '저녁형'으로",
       "same_event": false
+    },
+    "e144cd233dd5348c--eced633be71b94b3": {
+      "embedding_similarity": 0.8573,
+      "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "권고안 발표 예정 및 반영 검토",
+      "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
+      "same_event": true
     },
     "e166e0749a04c6dd--f016fc6728215437": {
       "embedding_similarity": 0.8527,
