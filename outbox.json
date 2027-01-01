@@ -1,157 +1,86 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
-  "created_at": "2026-12-30T23:21:50.734057+00:00",
-  "status": "sent",
+  "date": "2027-01-01",
+  "created_at": "2027-01-01T00:20:25.723665+00:00",
+  "status": "pending",
   "briefs": [
     {
       "name": "보고서추천",
-      "text": "<b>📝 보고서 검토 추천 (2026-12-31)</b>\n<i>오늘 동향 중 부서 보고서로 다룰 만한 사안</i>\n\n<b>1. 제12차 전력수급기본계획 확정에 따른 원전 비중 및 전력 수급 전략 분석</b>\n   • <b>왜:</b> AI와 반도체 등 첨단 산업 확대로 인한 대규모 전력 수요 증가가 반영되는 전력수기본계획 확정은 향후 원자력 발전 설비 계획과 국가 에너지 믹스에 직접적인 영향을 미치는 중대 사안이다.\n   • <b>추천 각도:</b> AI 및 반도체 클러스터 전력 수요 반영에 따른 원전 추가 물량 검토 / 제12차 전기본 상의 신규 원전 및 계속운전 반영 비율 분석 / 전력망 연계 및 부하 추정 변화에 따른 한수원 전력 판매 전략 수립\n\n<b>2. 제3차 고준위방사성폐기물 관리 기본계획 확정 및 저장조 포화 대응 전략</b>\n   • <b>왜:</b> 원전 부지 내 저장시설 포화 시점이 임박하고 관련 법제화와 건식저장시설 건설이 시급해진 상황에서, 한수원의 원전 운영 안정성과 직접 연계되는 핵심 정책 과제이다.\n   • <b>추천 각도:</b> 사용후핵연료 임시저장 및 건식저장시설 적기 확보를 위한 실행 로드맵 점검 / 고준위 방폐물 특별법 제정 지연에 따른 리스크 관리 방안 / 부지 내 저장시설 관련 지자체 수용성 제고 및 소통 전략",
-      "status": "sent",
-      "sent_at": "2026-12-30T23:22:53.926478+00:00"
+      "text": "<b>📝 보고서 검토 추천 (2027-01-01)</b>\n<i>오늘 동향 중 부서 보고서로 다룰 만한 사안</i>\n\n<b>1. 제12차 전력수급기본계획 수립에 따른 원전·재생에너지 조화 믹스 전략 분석</b>\n   • <b>왜:</b> 제12차 전기본에서 재생에너지와 원전의 조화가 공식화됨에 따라 향후 전력원 믹스의 구체적 방향성에 직접적인 의사결정 영향을 미치는 중대 사안이다.\n   • <b>추천 각도:</b> 신규 원전 및 계속운전 반영 규모 분석 / 재생에너지 보급 목표와의 정합성 및 전력망 연계 방안 / 한수원 중장기 설비 투자 전략에 미치는 영향\n\n<b>2. 원전 소재 지방정부의 사용후핵연료 과세 및 지역자원시설세 인상 추진 대응</b>\n   • <b>왜:</b> 원전 소재 지자체가 수명연장 및 건식저장시설 절차와 연계하여 과세를 공식 쟁점화함에 따라 한수원의 재무적 부담과 지역 수용성 관리에 미치는 파급효과가 크다.\n   • <b>추천 각도:</b> 사용후핵연료 과세 타당성 및 법적 리스크 분석 / 지역자원시설세 인상에 따른 원전 운영 원가 영향 / 지자체 연대 대응 및 지역 수용성 제고 전략",
+      "status": "pending"
     },
     {
       "name": "국내",
-      "text": "<b>📰 🇰🇷 원자력 국내 브리핑 (2026-12-31)</b>\n\n<b>📌 1. 국방부·KIDA, 장보고 N사업 등 2026년 국방·안보 10대 뉴스 선정</b>\n   • <b>무슨 일:</b> 국방부와 한국국방연구원이 2026년 국방·안보 10대 뉴스를 선정하고 KF-21 인도와 저농축우라늄 확보를 위한 장보고 N사업 추진 등을 발표했다.\n   • <b>왜 중요:</b> 국가 안보 전략의 핵심인 핵추진잠수함 확보 사업과 저농축우라늄 관련 제도 정비가 공식 성과로 확인됨.\n   • <b>💰 투자 관점:</b> 한미 군사협정을 통한 저농축우라늄 관련 제도 정비와 잠수함 연료봉 국내 제조 추진으로 핵연료 공급망 자립화 비용 및 자본지출이 발생한다 — 핵연료 공급사 수혜 (핵연료주기·중기)\n   • <b>🇰🇷 한수원 시사점:</b> 한미 정상회담 후속 조치로 추진된 핵추진잠수함 사업이 공식적인 전력획득 단계에 진입하며 법적·제도적 기반 마련이 가속화되고 있다.\n   🔗 <a href=\"https://kookbang.dema.mil.kr/newsWeb/20261231/12/ATCE_CTGR_0010010000/view.do\">출처</a> · <code>mil.kr</code>\n\n<b>📌 2. 기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정</b>\n   • <b>무슨 일:</b> 정부는 인공지능과 반도체 클러스터 확대를 반영한 제12차 전력수급기본계획 정부안을 내년 1월 공개하고 2월 최종 확정한다.\n   • <b>왜 중요:</b> 국가 전력 수급의 근간이 되는 제12차 전기본 확정 일정과 AI·반도체에 따른 대규모 전력 수요 상향 조정은 향후 원전 및 에너지 정책 방향을 결정하는 핵심 사안이다.\n   • <b>💰 투자 관점:</b> AI 및 반도체 클러스터 확대로 인한 대규모 전력 수요 반영이 제12차 전기본을 통해 확정되며 신규 발전원 투자 규모와 방향이 결정된다 — 발전사업자 수혜 / 가스 피크발전 부담 (전력수요·단기)\n   • <b>🇰🇷 한수원 시사점:</b> AI 데이터센터와 반도체 클러스터로 인해 전력 수요 전망이 30% 상향되면서 무탄소 전원 확충 압박이 거세진 결과다.\n   🔗 <a href=\"https://news-s.kr/view.html?id=L261230114439d38f\">출처</a> · <code>news-s.kr</code>\n\n<b>📌 3. 정부, 차기 한국전력 사장에 양기욱 전 산업부 산업자원안보실장 내정</b>  ✅ 산업통상자원부\n   • <b>무슨 일:</b> 정부는 차기 한전 사장에 양기욱 전 산업부 산업자원안보실장을 내정한 가운데, 송배전망 확충과 부채 관리가 주요 현안으로 부각된다.\n   • <b>💰 투자 관점:</b> 신임 한전 사장 체제에서 대규모 송배전망 투자와 누적 부채 해소를 병행하면서 전력망 인프라 관련 자본지출과 요금 체계 개편이 추진된다 — 전력기기 수혜 (전력수요·중기)\n   • <b>🇰🇷 한수원 시사점:</b> 신임 사장 체제에서 대규모 송배전망 투자와 누적 부채 해소를 병행해야 하므로 전력망 확충 속도와 요금 체계 개편 방향에 정책 역량이 집중될 것이다.\n   🔗 <a href=\"https://www.safetimes.co.kr/news/articleView.html?idxno=249088\">출처</a> · <code>safetimes.co.kr</code>\n\n<b>📌 4. 민간발전 4사, 2040년 탈석탄 정책에 따른 손실 보전 법제화 요구</b>  ✅ 서울경제\n   • <b>무슨 일:</b> 강릉에코파워 등 민간 석탄발전 4사가 정부의 2040년 탈석탄 정책에 따른 조기 폐지 손실 보전 기준을 법에 명시해 달라고 요구했다.\n   🔗 <a href=\"https://www.sedaily.com/article/20132810\">출처</a> · <code>서울경제</code>\n\n<b>📌 5. 정부, 제3차 고준위방사성폐기물 관리 기본계획 확정…원전 저장조 포화 시점 조정</b>\n   • <b>무슨 일:</b> 정부가 제3차 고준위방사성폐기물 관리 기본계획을 확정 발표한 가운데, 고리와 한빛 등 주요 원전의 사용후핵연료 저장조 포화 시점이 앞당겨지거나 조정됐다.\n   • <b>💰 투자 관점:</b> 사용후핵연료 저장조 포화 시점 단축에 따라 고준위 방폐물 특별법 제정과 건식저장시설 건설을 위한 조기 자본지출이 불가피해진다 — 발전사업자 수혜 (방폐물·중기)\n   • <b>🇰🇷 한수원 시사점:</b> 사용후핵연료 저장조 포화 시점이 단축되면서 고준위 방폐물 특별법 제정과 건식저장시설 적기 건설의 시급성이 더욱 커졌다.\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LY1Q2RG9xMWdxa2VQTndhVWpleEY3WkxPNG1IRU1Lc3lEYmhNamtaeXVONkVmNUVyQ0w4Mm95amJjeTZvYi1WekRxeXJTRGxPZzNsbVNZUC03bV9IRlFDYzFYY2cydw?oc=5\">출처</a> · <code>인사이트N파워</code>\n\n<b>📌 6. 정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문</b>\n   • <b>무슨 일:</b> 정부가 핵추진 잠수함 연료봉을 국내에서 제조하는 방안을 검토 중인 가운데, 미 의회 승인을 위한 별도 군사협정 체결이 과제로 떠올랐다.\n   • <b>왜 중요:</b> 핵추진 잠수함 연료봉 자체 제조를 위한 한미 간 군사 협정 체결의 필요성과 장애 요인을 다룬 핵심 안보·원자력 정책 이슈다.\n   • <b>💰 투자 관점:</b> 핵추진 잠수함 연료봉의 국내 자체 제조를 위한 미 의회 승인 및 한미 군사협정 체결 과정에서 안보 및 핵연료 규제 비용이 발생한다 — 핵연료 공급사 수혜 (핵연료주기·장기)\n   • <b>🇰🇷 한수원 시사점:</b> 미국과의 군사용 핵물질 이전 협정이 2030년대 중반 핵잠 진수 일정의 선결 조건으로 작용한다.\n   🔗 <a href=\"https://www.hankookilbo.com/news/article/A2026122914410002749?did=NA\">출처</a> · <code>hankookilbo.com</code>\n\n<b>📌 7. 영광군, 한빛원전 수명연장 과정서 안전·정보공개 최우선 추진</b>  ✅ 뉴시스\n   • <b>무슨 일:</b> 장세일 영광군수가 한빛원전 수명연장 및 건식저장시설 설치 시 군민 안전과 정보공개를 최우선으로 하겠다고 밝혔다.\n   • <b>💰 투자 관점:</b> 한빛원전 계속운전 및 건식저장시설 추진 과정에서 지자체 정보공개 요구와 방폐물 과세 강화로 추가적인 사회적 비용이 발생한다 — 발전사업자 수혜 (계속운전·중기)\n   • <b>🇰🇷 한수원 시사점:</b> 지자체장이 한빛원전 계속운전 및 건식저장시설 추진 과정에서 투명성 확보와 방폐물 과세 강화를 공식 요구하고 있다.\n   🔗 <a href=\"https://www.newsis.com/view/NISX20261230_0003928992\">출처</a> · <code>뉴시스</code>\n\n<b>📌 8. 경남도, 2026년 SMR 특별법 제정 및 첨단산업 인프라 구축 성과 발표</b>\n   • <b>무슨 일:</b> 경남도는 2026년 도정 성과로 SMR 특별법 제정 및 국가전략기술 지정, 투자유치 10조원 돌파 등을 발표했다.\n   • <b>💰 투자 관점:</b> SMR 특별법 제정과 국가전략기술 지정이 원전 제조 기업들의 생태계 조성과 투자 유치를 촉진한다 — SMR 개발사 수혜 (SMR·단기)\n   • <b>🇰🇷 한수원 시사점:</b> SMR 특별법 제정과 국가전략기술 지정은 경남 지역의 원전 관련 기업 생태계 조성과 제조 경쟁력 강화를 뒷받침한다.\n   🔗 <a href=\"http://www.gndomin.com/news/articleView.html?idxno=503150\">출처</a> · <code>gndomin.com</code>\n",
-      "status": "sent",
-      "sent_at": "2026-12-30T23:22:53.926478+00:00"
+      "text": "<b>📰 🇰🇷 원자력 국내 브리핑 (2027-01-01)</b>\n\n<b>📌 1. 기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정</b>  ✅ 전기신문\n   • <b>무슨 일:</b> 김성환 기후에너지환경부 장관은 재생에너지와 원전이 조화를 이루는 제12차 전력수급기본계획을 곧 수립하겠다고 신년사에서 밝혔다.\n   • <b>💰 투자 관점:</b> 제12차 전력수급기본계획을 통한 전력원 믹스 확정으로 원전과 재생에너지의 장기 발전 비중과 투자가 구체화된다 — 발전사업자 수혜 (전력수요·중기·확신 낮음)\n   • <b>🇰🇷 한수원 시사점:</b> 제12차 전기본에서 재생에너지와 원전의 조화를 공식화하며 전력원 믹스의 구체적 방향성이 가시화될 전망이다.\n   🔗 <a href=\"https://www.electimes.com/news/articleView.html?idxno=376880\">출처</a> · <code>전기신문</code>\n\n<b>📌 2. 정부, 2027년부터 소형모듈원자로 포함 미래형 에너지 분야 세제 혜택 확대</b>\n   • <b>무슨 일:</b> 정부가 2027년부터 국가전략기술 수소 분야를 소형모듈원자로를 포함한 미래형 에너지 분야로 개편하고 세제 지원을 확대한다.\n   • <b>💰 투자 관점:</b> SMR이 국가전략기술 미래형 에너지 분야에 편입됨에 따라 관련 기술 개발 및 설비 투자에 대한 세제 혜택과 재정 지원이 확대된다 — SMR 개발사 수혜 (SMR·중기)\n   • <b>🇰🇷 한수원 시사점:</b> SMR이 국가전략기술 미래형 에너지 분야에 공식 편입됨에 따라 관련 기술 개발 및 설비 투자에 대한 재정·세제 지원 기반이 강화된다.\n   🔗 <a href=\"https://www.inthenews.co.kr/news/article.html?no=96639\">출처</a> · <code>inthenews.co.kr</code>\n\n<b>📌 3. 조주홍 영덕군수, 대형원전 후보부지 성과 바탕 청정에너지 중심지 도약 선포</b>\n   • <b>무슨 일:</b> 조주홍 영덕군수가 2027년 신년사에서 대형원전 후보부지 최종 선정 성과를 바탕으로 청정에너지 중심지 도약을 선포했다.\n   • <b>💰 투자 관점:</b> 대형원전 후보부지 최종 선정에 따른 지역 인프라 개발과 청정에너지 중심지 조성을 위한 예산 및 프로젝트가 추진된다 — EPC 수혜 (신규건설·장기)\n   🔗 <a href=\"https://www.etoday.co.kr/news/view/2667521\">출처</a> · <code>etoday.co.kr</code>\n\n<b>📌 4. 과학기술정보통신부, 2027년 SMR 상용화 및 프론티어 AI 개발 착수</b>\n   • <b>무슨 일:</b> 과기정통부가 7대 SEED 프로젝트를 구체화해 경수형 SMR 상용화와 핵융합 전력 생산 이행전략을 마련한다.\n   • <b>💰 투자 관점:</b> 정부의 SEED 프로젝트 예산 집행을 통해 경수형 SMR 상용화 기술 개발과 핵융합 전력 생산 이행이 가속화된다 — SMR 개발사 수혜 (SMR·중기)\n   🔗 <a href=\"https://www.mk.co.kr/article/12247121\">출처</a> · <code>mk.co.kr</code>\n\n<b>📌 5. 기후에너지환경부, 첨단산업 전력 공급 위한 한시조직 신설</b>\n   • <b>무슨 일:</b> 기후에너지환경부가 첨단산업 메가프로젝트 전력 공급을 지원하기 위해 2029년까지 한시조직을 신설했다.\n   • <b>💰 투자 관점:</b> 첨단산업 메가프로젝트 전력 공급을 위한 한시조직 신설로 대형원전과 SMR을 포함한 발전원 조달 일정이 단축된다 — 발전사업자 수혜 (전력수요·중기)\n   • <b>🇰🇷 한수원 시사점:</b> 첨단산업 투자에 따른 전력 수요 급증에 대응해 원전과 SMR을 포함한 가용 발전원을 총동원하는 전력 공급 체계가 본격 가동된다.\n   🔗 <a href=\"https://www.wikileaks-kr.org/news/articleView.html?idxno=197290\">출처</a> · <code>wikileaks-kr.org</code>\n\n<b>📌 6. 산업부·과기정통부, 외국투자가 위한 &#x27;한국 데이터센터 투자 가이드북&#x27; 발간</b>  ✅ 산업통상부\n   • <b>무슨 일:</b> 산업통상부와 과학기술정보통신부가 KOTRA 및 KDCC와 공동으로 외국인 투자가를 위한 &#x27;2026 한국 데이터센터 투자 가이드북&#x27;을 발간했다.\n   • <b>🇰🇷 한수원 시사점:</b> 내년 3월 시행되는 인공지능 데이터센터 산업 진흥에 관한 특별법과 연계하여 외국인 투자를 유치하기 위한 제도적 기반이 정비되었다.\n   🔗 <a href=\"https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172608/view\">출처</a> · <code>산업통상부</code>\n\n<b>📌 7. 영광군, 원전 소재 지방정부 연대해 사용후핵연료 과세 및 지역자원시설세 인상 추진</b>  ✅ 연합뉴스\n   • <b>무슨 일:</b> 장세일 영광군수가 에너지 기본소득 지급을 추진하고 원전 소재 지방정부와 연대해 사용후핵연료 과세 신설과 지역자원시설세 인상을 요구하겠다고 밝혔다.\n   • <b>💰 투자 관점:</b> 원전 소재 지자체의 연대를 통한 사용후핵연료 과세 신설 및 지역자원시설세 인상 요구가 원전 운영 비용 증가로 이어진다 / utility 부담 (규제·중기·확신 낮음)\n   • <b>🇰🇷 한수원 시사점:</b> 원전 소재 지자체가 수명연장 및 건식저장시설 절차와 연계하여 사용후핵연료 과세와 지역자원시설세 인상을 공식 쟁점화했다.\n   🔗 <a href=\"https://www.yna.co.kr/view/AKR20261229042200054?input=1195m\">출처</a> · <code>연합뉴스</code>\n\n<b>📌 8. 정부, 2027년 국가전략기술 수소 분야에 SMR·MMR 포함 개편</b>\n   • <b>무슨 일:</b> 정부가 국가전략기술 수소 분야에 소형·초소형모듈원자로(SMR·MMR) 등을 포함하는 미래형 에너지 분야 개편안을 발표했다.\n   • <b>💰 투자 관점:</b> 국가전략기술 수소 분야의 SMR·MMR 포함 개편으로 초소형 모듈원자로 연구개발 및 시설 투자 세액공제 혜택이 늘어난다 — SMR 개발사 수혜 (SMR·중기)\n   🔗 <a href=\"https://www.mtnews.net/news/articleView.html?idxno=26994\">출처</a> · <code>mtnews.net</code>\n",
+      "status": "pending"
     },
     {
       "name": "해외",
-      "text": "<b>📰 🌐 원자력 해외 브리핑 (2026-12-31)</b>\n\n<b>📌 1. 미 에너지부, 괌 전력망 정전 방지 위한 긴급명령 발동</b>  ✅ US DOE\n   • <b>무슨 일:</b> 미 에너지부 장관이 괌의 전력망 신뢰성을 유지하고 대규모 정전 위험을 막기 위한 긴급명령을 발동했다.\n   • <b>왜 중요:</b> 미 연방정부가 직접 나서 해외 영토의 전력망 비상 공급 부족 사태에 개입하여 긴급 발전 가동을 승인한 규제 조치다.\n   • <b>💰 투자 관점:</b> 미 에너지부의 긴급명령 발동을 통한 비상 발전 가동으로 단기 전력 공급 비용과 인프라 운영비가 집행된다 — 발전사업자 수혜 (전력수요·단기)\n   • <b>🇰🇷 한수원 시사점:</b> 발전 설비 공백에 대응하기 위한 미국 연방정부 차원의 비상 조치다.\n   🔗 <a href=\"https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam\">출처</a> · <code>US DOE</code>\n\n<b>📌 2. 일본, 미국의 SMR 투자금 납입 요구에 사고 책임 배상 조건 제기</b>\n   • <b>무슨 일:</b> 일본이 미국 주도의 SMR 사업 투자금 납입 요구에 대해 원전 사고 시 배상 책임 분담 합의를 선결 조건으로 요구하고 나섰습니다.\n   🔗 <a href=\"https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=05671126645683768\">출처</a> · <code>edaily.co.kr</code>\n\n<b>📌 3. 미국 에너지부, 대전력망 보안 규정 제안에 따른 조달 리스크 제기</b>  ✅ POWER Magazine\n   • <b>무슨 일:</b> 미국 에너지부(DOE)가 제안한 대전력망 보안 규정안이 설비 조달과 프로젝트 금융에 미칠 영향에 대한 분석이 제기되었다.\n   • <b>💰 투자 관점:</b> 미국 에너지부의 대전력망 보안 규정 제안으로 설비 조달 제약과 프로젝트 금융 비용이 증가한다 — 전력기기 수혜 (규제·단기)\n   • <b>🇰🇷 한수원 시사점:</b> 미국의 전력망 관련 공급망 규제가 강화되면서 해외 기자재 조달 및 프로젝트 파이낸싱 단계의 리스크가 확대되고 있다.\n   🔗 <a href=\"https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks\">출처</a> · <code>POWER Magazine</code>\n\n<b>📌 4. 미국 서부 주지사 회의서 2027년 전력 인프라 인허가 간소화 논의</b>  ✅ POWER Magazine\n   • <b>무슨 일:</b> 미국 연방 당국자들이 하와이 호놀룰루에서 서부 주지사들을 만나 신규 에너지 인프라 구축의 최대 걸림돌은 자금이 아닌 인허가라고 강조했습니다.\n   🔗 <a href=\"https://www.powermag.com/washingtons-2027-power-agenda-faster-permits-state-control-and-shorter-lawsuit-windows\">출처</a> · <code>POWER Magazine</code>\n\n<b>📌 5. 미국 NRG 에너지, 텍사스주에 AI 데이터센터 전용 1.2GW 가스발전소 건설</b>  ✅ POWER Magazine\n   • <b>무슨 일:</b> 미국 전력 발전사 NRG 에너지가 텍사스주에 AI 데이터센터 전용 1.2GW 규모의 천연가스 발전소를 건설한다.\n   • <b>💰 투자 관점:</b> AI 데이터센터 전력 수요 급증에 대응해 발전사가 직접 1.2GW 규모의 가스발전소를 건설하는 대규모 자본지출이 발생한다 — 발전사업자 수혜 / 원자력 기저부하 부담 (전력수요·단기)\n   • <b>🇰🇷 한수원 시사점:</b> 급증하는 AI 데이터센터 전력 수요에 대응하기 위해 발전사가 직접 대규모 가스발전소를 공동 구축하는 모델이 확산되고 있다.\n   🔗 <a href=\"https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas\">출처</a> · <code>POWER Magazine</code>\n\n<b>📌 6. 삼성SDI, 스텔란티스 배터리 합작법인 지분 100% 인수 및 ESS 전환 추진</b>\n   • <b>무슨 일:</b> 삼성SDI가 스텔란티스와의 북미 배터리 합작법인 지분 전량을 1조821억원에 인수하고 일부 라인을 ESS용으로 전환한다.\n   • <b>🇰🇷 한수원 시사점:</b> 미국 전기차 시장 변동에 대응해 배터리 생산 거점을 단독 운영하고 급증하는 데이터센터용 ESS 수요로 포트폴리오를 다변화한다.\n   🔗 <a href=\"https://www.the-today.com/news/articleView.html?idxno=95961\">출처</a> · <code>the-today.com</code>\n\n<b>📌 7. 중국, 미국의 반도체 통제 맞서 AI 데이터센터 변압기 등 공급망 제재 검토</b>\n   • <b>무슨 일:</b> 중국이 미국의 대중국 반도체 수출 통제에 대응하여 희토류 외에도 AI 데이터센터 전력망 변압기와 광송수신기 등 실물 공급망을 무기화하는 방안을 검토하고 있다.\n   • <b>💰 투자 관점:</b> 중국의 AI 데이터센터 전력망 변압기 등 공급망 제재 검토로 인해 해외 기자재 조달 비용과 공급 제약이 심화된다 — 전력기기 수혜 (공급망·단기)\n   🔗 <a href=\"https://www.segye.com/newsView/20261230515385?OutUrl=naver\">출처</a> · <code>segye.com</code>\n\n<b>📌 8. 스미토모화학, 도레이 구미 분리막 법인 지분 100% 인수 계약 체결</b>\n   • <b>무슨 일:</b> 일본 스미토모화학이 AI 데이터센터용 배터리 시장 진출을 위해 도레이의 한국 분리막 법인 지분을 인수했다.\n   🔗 <a href=\"https://www.mediapen.com/news/view/1147906\">출처</a> · <code>mediapen.com</code>\n\n<b>📌 9. 미국 SMR 설계 용량, 초기 대비 대폭 확대 추세 지속</b>\n   • <b>무슨 일:</b> 미국 소형모듈원자로(SMR) 설계 출력이 초기 모델 대비 수십 배 커지는 등 대형화 추세를 보이고 있다고 디지털투데이가 보도했다.\n   • <b>💰 투자 관점:</b> SMR 설계 출력의 대형화 추세에 따라 초기 설계 변경 및 프로젝트 단위당 자본지출 규모가 재조정된다 — SMR 개발사 수혜 (SMR·중기)\n   🔗 <a href=\"https://www.digitaltoday.co.kr/news/articleView.html?idxno=726389\">출처</a> · <code>digitaltoday.co.kr</code>\n\n<b>📌 10. 인도네시아 규제기관, 로사톰 해상 부유식 SMR 설계 예비안전성 평가 통과 판정</b>  ✅ World Nuclear News\n   • <b>무슨 일:</b> 인도네시아 원자력규제기관(BAPETEN)이 로사톰의 RITM-200M 소형모듈원자로를 탑재한 부유식 발전설비 설계에 대해 긍정적인 예비 안전성 평가를 내렸다.\n   • <b>💰 투자 관점:</b> 해상 부유식 SMR 설계의 예비안전성 평가 통과로 동남아 지역 도입 프로젝트의 규제 승인 일정이 구체화된다 — SMR 개발사 수혜 (SMR·중기)\n   • <b>🇰🇷 한수원 시사점:</b> 동남아 지역 내 해상 부유식 SMR 도입 프로젝트가 규제 검토 단계를 거치며 구체화되는 흐름이다.\n   🔗 <a href=\"https://www.world-nuclear-news.org/articles/indonesia-positive-preliminary-assessment-of-floating-power-plant-design\">출처</a> · <code>World Nuclear News</code>\n\n<b>📌 11. 중국, 장쑤성 쉬웨이 하이브리드 원전 두 번째 화룽 1호 원자로 핵섬 기초콘크리트 타설</b>  ✅ NucNet\n   • <b>무슨 일:</b> 중국이 장쑤성 쉬웨이 원자력 난방·발전소 하이브리드 프로젝트의 두 번째 화룽 1호 원자로 핵섬 기초콘크리트 타설을 완료했다.\n   • <b>왜 중요:</b> 세계 최초의 원자력 하이브리드 발전소 건설 프로젝트가 모든 유닛에서 본격적인 시공 단계에 진입했음을 보여주는 실질적 진척이다.\n   • <b>💰 투자 관점:</b> 원자력 하이브리드 발전소 프로젝트의 유닛별 기초콘크리트 타설 완료로 본공사 단계의 자본지출이 본격화된다 — EPC 수혜 (신규건설·중기)\n   • <b>🇰🇷 한수원 시사점:</b> 화룽 1호와 고온가스냉각로를 결합한 열병합 복합 원전의 건설 공정이 계획대로 진행되고 있음을 방증한다.\n   🔗 <a href=\"https://www.nucnet.org/news/china-pours-first-concrete-for-hualong-one-at-world-s-first-hybrid-nuclear-power-station-12-3-2026\">출처</a> · <code>NucNet</code>\n",
-      "status": "sent",
-      "sent_at": "2026-12-30T23:22:53.926478+00:00"
+      "text": "<b>📰 🌐 원자력 해외 브리핑 (2027-01-01)</b>\n\n<b>📌 1. 미국 원자력규제위원회, 2026년 규칙 제·개정 10건 완료 및 16건 제안</b>\n   • <b>무슨 일:</b> 미국 원자력규제위원회(NRC)가 2026년 한 해 동안 원자력 규칙 제·개정 10건을 완료하고 16건의 규칙안을 제안했다.\n   • <b>왜 중요:</b> 미국 규제기관의 차세대 원전 관련 공식 규제 개편 실적은 글로벌 SMR 인허가 표준에 직접적인 영향을 미치는 핵심 정책 동향이다.\n   • <b>💰 투자 관점:</b> 미국 NRC의 차세대 원전 관련 규칙 제·개정 완료로 SMR 인허가 절차의 표준화와 상용화 일정이 구체화된다 — SMR 개발사 수혜 (규제·중기)\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9fUTZaaVItbjBoSmhDdHlkdGxTTE8xTlAxdjlKVm43SFJNU3FtcEgtLVZUTzZQWF9qUHFOWFdqdWJsbmRYcVBwYl9HeF84VlI2bnVxeFRCTV9BLVBqMy1kcTV3WUVIeDFDTDlr?oc=5\">출처</a> · <code>독립신문</code>\n\n<b>📌 2. 현대건설, 파푸아뉴기니 LNG 액화플랜트 건설 본계약 체결</b>\n   • <b>무슨 일:</b> 현대건설이 일본 JGC와 공동으로 2조 1409억 원 규모의 파푸아뉴기니 LNG 액화플랜트 건설 본계약을 체결했다.\n   • <b>🇰🇷 한수원 시사점:</b> 대형 플랜트 분야에서 친환경 저탄소 기술을 적용한 시공 역량을 입증하며 해외 고부가가치 에너지 시장 공략을 확대하는 계기가 된다.\n   🔗 <a href=\"https://www.upkoreanews.kr/news/articleView.html?idxno=101987\">출처</a> · <code>upkoreanews.kr</code>\n\n<b>📌 3. 미국 상무부, 삼성·SK 중국 반도체 공장 장비 반입 연간 허가 갱신 협의 진행</b>\n   • <b>무슨 일:</b> 미국 상무부와 삼성전자·SK하이닉스의 중국 공장 장비 반입 연간 허가 갱신 협의가 연내 결론을 내지 못했다.\n   • <b>🇰🇷 한수원 시사점:</b> 미국의 대중국 반도체 장비 수출통제와 연간 허가 제도가 국내 주요 기업의 중국 내 공정 전환 및 원가 경쟁력에 지속적인 변수로 작용한다.\n   🔗 <a href=\"https://www.joongangenews.com/news/articleView.html?idxno=574498\">출처</a> · <code>joongangenews.com</code>\n\n<b>📌 4. SK이노베이션 추형욱 사장, 베트남 뀐랍 LNG 및 SMR 협력 추진</b>\n   • <b>무슨 일:</b> SK이노베이션 추형욱 사장이 2027년 4월 착공을 앞둔 베트남 뀐랍 LNG 사업을 챙기며 장기적으로 SMR 협력 구상을 소개했다.\n   • <b>💰 투자 관점:</b> 베트남 뀐랍 LNG 사업 연계 진입을 교두보로 삼아 향후 전력 수요 급증 지역에서의 SMR 공급 기회가 열린다 — SMR 개발사 수혜 (SMR·장기·확신 낮음)\n   • <b>🇰🇷 한수원 시사점:</b> 베트남 현지의 대규모 가스발전 인프라 진입을 교두보 삼아 전력 수요 급증 지역 내 SMR 등 무탄소 전원 협력 가능성을 열어두고 있다.\n   🔗 <a href=\"https://www.businesspost.co.kr/BP?command=article_view&amp;num=455514\">출처</a> · <code>businesspost.co.kr</code>\n\n<b>📌 5. LS일렉트릭, 북미 AI 데이터센터 전력배분 설비 공급계약 체결</b>\n   • <b>무슨 일:</b> LS일렉트릭 북미 법인이 4분기 소식지를 통해 약 9383만 달러 규모의 AI 데이터센터 전력배분 설비 공급계약을 공개했다.\n   • <b>💰 투자 관점:</b> 북미 AI 데이터센터 전력배분 설비 공급계약을 통해 전력 인프라 기자재 매출이 직접적으로 발생한다 — 전력기기 수혜 (전력수요·단기)\n   🔗 <a href=\"https://www.job-post.co.kr/news/articleView.html?idxno=248953\">출처</a> · <code>job-post.co.kr</code>\n\n<b>📌 6. HD건설기계, 4분기 미국 AI 데이터센터용 발전 엔진 1조 원 수주 잇달아</b>\n   • <b>무슨 일:</b> HD건설기계가 미국 AI 데이터센터 전력 수요 급증에 대응해 4분기에만 1조 원 규모의 발전용 엔진 공급 계약을 체결했다.\n   • <b>💰 투자 관점:</b> 미국 AI 데이터센터 전력난에 따른 자가 발전 인프라 수요 급증으로 발전용 엔진 수출 계약이 대규모로 체결된다 — 전력기기 수혜 (전력수요·단기)\n   • <b>🇰🇷 한수원 시사점:</b> 미국 AI 데이터센터의 전력난 심화로 자가 발전 인프라 수요가 급증하면서 국내 중공업 기업의 발전용 엔진 수출이 빠르게 확대되고 있다.\n   🔗 <a href=\"https://biz.chosun.com/industry/company/2026/12/31/UERQRQ5AKNEFBCKLSK46U6NTIE\">출처</a> · <code>chosun.com</code>\n\n<b>📌 7. 미국, 내년 1월 1일부터 정제구리 수입품에 15% 관세 부과</b>  ✅ Reuters\n   • <b>무슨 일:</b> 도널드 트럼프 미국 대통령이 내년 1월 1일부터 수입 정제구리에 15%의 관세를 부과하기로 결정했다.\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5\">출처</a> · <code>Reuters</code>\n\n<b>📌 8. 세계원자력협회 사무총장, 2027년 원전 확대와 규제 혁신 우선순위 제시</b>  ✅ World Nuclear News\n   • <b>무슨 일:</b> 세계원자력협회 사마 빌바오 아 리온 사무총장이 2027년 원전 3배 확대 서명국 연대 강화와 규제 프로세스 최적화를 주요 과제로 제시했다.\n   • <b>💰 투자 관점:</b> 글로벌 원전 3배 확대 서명국 연대 강화와 규제 프로세스 최적화를 통해 원전 수출국의 인허가 및 건설 프로젝트 집행이 촉진된다 — 원자로 공급사 수혜 (수출·중기·확신 낮음)\n   • <b>🇰🇷 한수원 시사점:</b> 글로벌 원전 확대 목표 달성을 위해 국가 간 연대와 규제 기관의 인허가 절차 간소화가 2027년 핵심 과제로 본격 다뤄질 것임을 시사한다.\n   🔗 <a href=\"https://www.world-nuclear-news.org/articles/in-quotes-what-to-watch-out-for-in-2027\">출처</a> · <code>World Nuclear News</code>\n\n<b>📌 9. 미국 텍사스 주지사 당선인, 무분별한 데이터센터 건설 제동 시사</b>\n   • <b>무슨 일:</b> 미국 텍사스주 주지사 당선인이 전력과 용수 부족 문제를 이유로 무분별한 데이터센터 건설을 제한하겠다고 밝혔다.\n   • <b>💰 투자 관점:</b> 텍사스주의 데이터센터 건설 제한 조치 검토로 전력 인프라 및 발전원 연계 프로젝트의 단기 속도가 조절될 수 있다 / grid_equipment 부담 (전력수요·단기·확신 낮음)\n   🔗 <a href=\"https://www.chosun.com/economy/tech_it/2027/01/01/B2EWXVLBO5CCFAEGLSCYA5BPIY\">출처</a> · <code>chosun.com</code>\n\n<b>📌 10. 미 의회조사국(CRS), 대미 투자·규제 갈등으로 올해 한미 관계 긴장 상태였다고 평가</b>\n   • <b>무슨 일:</b> 미국 의회조사국은 보고서를 통해 투자 이행 지연과 규제 문제 등으로 올해 한미 관계가 긴장 상태였으며 현안 진전이 없었다고 평가했다.\n   • <b>🇰🇷 한수원 시사점:</b> 작년의 전략적 합의에도 불구하고 대미 투자 이행 속도와 규제 관행을 둘러싼 미국 측의 불만이 고조되면서 원전 협력 등 후속 현안의 불확실성이 커지고 있다.\n   🔗 <a href=\"https://www.fnnews.com/news/202612300749123753\">출처</a> · <code>fnnews.com</code>\n",
+      "status": "pending"
     }
   ],
   "items": [
     {
-      "hash": "a47c376249505fdb",
+      "hash": "5d67f30e35e242c9",
       "brief_rank": 1,
-      "title_kr": "국방부·KIDA, 장보고 N사업 등 2026년 국방·안보 10대 뉴스 선정",
+      "title_kr": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
       "region": "국내",
-      "summary": "국방부와 한국국방연구원이 2026년 국방·안보 10대 뉴스를 선정하고 KF-21 인도와 저농축우라늄 확보를 위한 장보고 N사업 추진 등을 발표했다.",
+      "summary": "김성환 기후에너지환경부 장관은 재생에너지와 원전이 조화를 이루는 제12차 전력수급기본계획을 곧 수립하겠다고 신년사에서 밝혔다.",
       "tags": [
-        "#장보고N사업",
-        "#저농축우라늄",
-        "#국방안보"
+        "#제12차전력수급기본계획",
+        "#원전",
+        "#재생에너지"
       ],
-      "event_date": "2026-05-26",
+      "event_date": null,
       "section": "domestic",
       "scope": "kr",
-      "domain": "mil.kr",
-      "theme": "fuel_cycle",
-      "score": 28.185,
-      "breakdown": {
-        "importance": 10.0,
-        "event:policy_decision": 6.0,
-        "korea_relevance": 3.6,
-        "market_materiality": 1.0,
-        "policy_materiality": 3.0,
-        "evidence_strength": 3.0,
-        "report_worthiness": 0.67,
-        "tracking:follow_up": 1.5,
-        "time_decay": -0.58
-      },
-      "story_id": "story-a47c376249505fdb",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 1
-    },
-    {
-      "hash": "c909ef86c5f62095",
-      "brief_rank": 2,
-      "title_kr": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
-      "region": "국내",
-      "summary": "정부는 인공지능과 반도체 클러스터 확대를 반영한 제12차 전력수급기본계획 정부안을 내년 1월 공개하고 2월 최종 확정한다.",
-      "tags": [
-        "#전력수급기본계획",
-        "#탄소중립",
-        "#AI전력수요"
-      ],
-      "event_date": "2027-02-01",
-      "section": "domestic",
-      "scope": "kr",
-      "domain": "news-s.kr",
+      "domain": "electimes.com",
       "theme": "grid_demand",
-      "score": 25.569,
+      "score": 25.98,
       "breakdown": {
-        "importance": 10.0,
+        "importance": 5.0,
         "event:policy_decision": 6.0,
         "korea_relevance": 3.6,
         "market_materiality": 2.0,
         "policy_materiality": 3.0,
         "evidence_strength": 2.0,
         "report_worthiness": 1.0,
-        "tracking:follow_up:cancelled": 0.0,
-        "time_decay": -0.78,
-        "continuity:minor": -1.25
+        "source_tier2": 1.5,
+        "tracking:follow_up": 1.5,
+        "coverage:outlets": 0.4,
+        "time_decay": -0.02
       },
-      "story_id": "story-c909ef86c5f62095",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
+      "story_id": "story-5d67f30e35e242c9",
+      "story_article_count": 2,
+      "story_outlet_count": 2,
       "story_tier1_count": 0,
-      "story_independent_outlet_count": 1,
-      "report_pick": "제12차 전력수급기본계획 확정에 따른 원전 비중 및 전력 수급 전략 분석",
-      "report_pick_why": "AI와 반도체 등 첨단 산업 확대로 인한 대규모 전력 수요 증가가 반영되는 전력수기본계획 확정은 향후 원자력 발전 설비 계획과 국가 에너지 믹스에 직접적인 영향을 미치는 중대 사안이다.",
+      "story_independent_outlet_count": 2,
+      "report_pick": "제12차 전력수급기본계획 수립에 따른 원전·재생에너지 조화 믹스 전략 분석",
+      "report_pick_why": "제12차 전기본에서 재생에너지와 원전의 조화가 공식화됨에 따라 향후 전력원 믹스의 구체적 방향성에 직접적인 의사결정 영향을 미치는 중대 사안이다.",
       "report_pick_angles": [
-        "AI 및 반도체 클러스터 전력 수요 반영에 따른 원전 추가 물량 검토",
-        "제12차 전기본 상의 신규 원전 및 계속운전 반영 비율 분석",
-        "전력망 연계 및 부하 추정 변화에 따른 한수원 전력 판매 전략 수립"
+        "신규 원전 및 계속운전 반영 규모 분석",
+        "재생에너지 보급 목표와의 정합성 및 전력망 연계 방안",
+        "한수원 중장기 설비 투자 전략에 미치는 영향"
       ]
     },
     {
-      "hash": "088d84bcc4c09092",
-      "brief_rank": 3,
-      "title_kr": "정부, 차기 한국전력 사장에 양기욱 전 산업부 산업자원안보실장 내정",
+      "hash": "7cb4f34ffc1591e4",
+      "brief_rank": 2,
+      "title_kr": "정부, 2027년부터 소형모듈원자로 포함 미래형 에너지 분야 세제 혜택 확대",
       "region": "국내",
-      "summary": "정부는 차기 한전 사장에 양기욱 전 산업부 산업자원안보실장을 내정한 가운데, 송배전망 확충과 부채 관리가 주요 현안으로 부각된다.",
+      "summary": "정부가 2027년부터 국가전략기술 수소 분야를 소형모듈원자로를 포함한 미래형 에너지 분야로 개편하고 세제 지원을 확대한다.",
       "tags": [
-        "#한국전력",
-        "#사장내정",
-        "#송배전망"
+        "#SMR",
+        "#세제공제",
+        "#국가전략기술"
       ],
-      "event_date": "2026-12-30",
+      "event_date": "2027-01-01",
       "section": "domestic",
       "scope": "kr",
-      "domain": "safetimes.co.kr",
-      "theme": "grid_demand",
-      "score": 25.165,
-      "breakdown": {
-        "importance": 5.0,
-        "event:policy_decision": 6.0,
-        "korea_relevance": 3.6,
-        "market_materiality": 2.0,
-        "policy_materiality": 3.0,
-        "report_worthiness": 0.67,
-        "source_tier1": 3.0,
-        "tracking:follow_up": 1.5,
-        "coverage:outlets": 1.2,
-        "time_decay": -0.8
-      },
-      "story_id": "story-088d84bcc4c09092",
-      "story_article_count": 6,
-      "story_outlet_count": 5,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 5
-    },
-    {
-      "hash": "7cab067dd6a75887",
-      "brief_rank": 4,
-      "title_kr": "민간발전 4사, 2040년 탈석탄 정책에 따른 손실 보전 법제화 요구",
-      "region": "국내",
-      "summary": "강릉에코파워 등 민간 석탄발전 4사가 정부의 2040년 탈석탄 정책에 따른 조기 폐지 손실 보전 기준을 법에 명시해 달라고 요구했다.",
-      "tags": [
-        "#탈석탄",
-        "#민간발전",
-        "#송전망"
-      ],
-      "event_date": null,
-      "section": "domestic",
-      "scope": "kr",
-      "domain": "sedaily.com",
-      "theme": "none",
-      "score": 24.781,
+      "domain": "inthenews.co.kr",
+      "theme": "smr",
+      "score": 25.136,
       "breakdown": {
         "importance": 5.0,
         "event:policy_decision": 6.0,
@@ -159,140 +88,34 @@
         "market_materiality": 2.0,
         "policy_materiality": 3.0,
         "evidence_strength": 3.0,
-        "report_worthiness": 0.67,
+        "report_worthiness": 1.0,
         "tracking:follow_up": 1.5,
         "coverage:outlets": 0.4,
-        "time_decay": -0.38
+        "time_decay": -0.36
       },
-      "story_id": "story-7cab067dd6a75887",
-      "story_article_count": 3,
+      "story_id": "story-7cb4f34ffc1591e4",
+      "story_article_count": 2,
       "story_outlet_count": 2,
       "story_tier1_count": 0,
       "story_independent_outlet_count": 2
     },
     {
-      "hash": "9fe86f0f34eff2b5",
-      "brief_rank": 5,
-      "title_kr": "정부, 제3차 고준위방사성폐기물 관리 기본계획 확정…원전 저장조 포화 시점 조정",
+      "hash": "ae3ada4bcc242ccb",
+      "brief_rank": 3,
+      "title_kr": "조주홍 영덕군수, 대형원전 후보부지 성과 바탕 청정에너지 중심지 도약 선포",
       "region": "국내",
-      "summary": "정부가 제3차 고준위방사성폐기물 관리 기본계획을 확정 발표한 가운데, 고리와 한빛 등 주요 원전의 사용후핵연료 저장조 포화 시점이 앞당겨지거나 조정됐다.",
+      "summary": "조주홍 영덕군수가 2027년 신년사에서 대형원전 후보부지 최종 선정 성과를 바탕으로 청정에너지 중심지 도약을 선포했다.",
       "tags": [
-        "#사용후핵연료",
-        "#고준위방폐물",
-        "#건식저장시설"
-      ],
-      "event_date": "2025-12-23",
-      "section": "domestic",
-      "scope": "kr",
-      "domain": "inpnews.kr",
-      "theme": "waste",
-      "score": 24.075,
-      "breakdown": {
-        "importance": 5.0,
-        "event:policy_decision": 6.0,
-        "korea_relevance": 3.6,
-        "market_materiality": 1.0,
-        "policy_materiality": 3.0,
-        "evidence_strength": 3.0,
-        "report_worthiness": 1.0,
-        "tracking:follow_up": 1.5,
-        "time_decay": -0.02
-      },
-      "story_id": "story-9fe86f0f34eff2b5",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 1,
-      "report_pick": "제3차 고준위방사성폐기물 관리 기본계획 확정 및 저장조 포화 대응 전략",
-      "report_pick_why": "원전 부지 내 저장시설 포화 시점이 임박하고 관련 법제화와 건식저장시설 건설이 시급해진 상황에서, 한수원의 원전 운영 안정성과 직접 연계되는 핵심 정책 과제이다.",
-      "report_pick_angles": [
-        "사용후핵연료 임시저장 및 건식저장시설 적기 확보를 위한 실행 로드맵 점검",
-        "고준위 방폐물 특별법 제정 지연에 따른 리스크 관리 방안",
-        "부지 내 저장시설 관련 지자체 수용성 제고 및 소통 전략"
-      ]
-    },
-    {
-      "hash": "7571848eece8443a",
-      "brief_rank": 6,
-      "title_kr": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
-      "region": "국내",
-      "summary": "정부가 핵추진 잠수함 연료봉을 국내에서 제조하는 방안을 검토 중인 가운데, 미 의회 승인을 위한 별도 군사협정 체결이 과제로 떠올랐다.",
-      "tags": [
-        "#한미협정",
-        "#핵연료",
-        "#국방안보"
+        "#영덕군",
+        "#신규원전",
+        "#에너지위원회"
       ],
       "event_date": null,
-      "section": "domestic",
-      "scope": "kr",
-      "domain": "hankookilbo.com",
-      "theme": "fuel_cycle",
-      "score": 24.064,
-      "breakdown": {
-        "importance": 10.0,
-        "event:policy_decision": 6.0,
-        "korea_relevance": 3.6,
-        "policy_materiality": 3.0,
-        "report_worthiness": 1.0,
-        "tracking:follow_up": 1.5,
-        "time_decay": -1.03
-      },
-      "story_id": "story-7571848eece8443a",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 1
-    },
-    {
-      "hash": "fca8046648b3c7c6",
-      "brief_rank": 7,
-      "title_kr": "영광군, 한빛원전 수명연장 과정서 안전·정보공개 최우선 추진",
-      "region": "국내",
-      "summary": "장세일 영광군수가 한빛원전 수명연장 및 건식저장시설 설치 시 군민 안전과 정보공개를 최우선으로 하겠다고 밝혔다.",
-      "tags": [
-        "#영광군",
-        "#한빛원전",
-        "#계속운전"
-      ],
-      "event_date": "2027-01-01",
       "section": "khnp",
       "scope": "kr",
-      "domain": "newsis.com",
-      "theme": "life_extension",
-      "score": 20.798,
-      "breakdown": {
-        "importance": 5.0,
-        "event:policy_decision": 6.0,
-        "korea_relevance": 3.6,
-        "market_materiality": 1.0,
-        "policy_materiality": 2.0,
-        "evidence_strength": 3.0,
-        "report_worthiness": 1.0,
-        "time_decay": -0.8
-      },
-      "story_id": "story-fca8046648b3c7c6",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 1
-    },
-    {
-      "hash": "bf61898158c6a2da",
-      "brief_rank": 8,
-      "title_kr": "경남도, 2026년 SMR 특별법 제정 및 첨단산업 인프라 구축 성과 발표",
-      "region": "국내",
-      "summary": "경남도는 2026년 도정 성과로 SMR 특별법 제정 및 국가전략기술 지정, 투자유치 10조원 돌파 등을 발표했다.",
-      "tags": [
-        "#SMR특별법",
-        "#경상남도",
-        "#국가전략기술"
-      ],
-      "event_date": null,
-      "section": "domestic",
-      "scope": "kr",
-      "domain": "gndomin.com",
-      "theme": "smr",
-      "score": 23.157,
+      "domain": "etoday.co.kr",
+      "theme": "construction",
+      "score": 23.099,
       "breakdown": {
         "importance": 5.0,
         "event:policy_decision": 6.0,
@@ -303,438 +126,582 @@
         "report_worthiness": 0.67,
         "tracking:follow_up": 1.5,
         "coverage:outlets": 0.8,
-        "time_decay": -0.41
+        "time_decay": -0.47
       },
-      "story_id": "story-bf61898158c6a2da",
+      "story_id": "story-ae3ada4bcc242ccb",
       "story_article_count": 3,
       "story_outlet_count": 3,
       "story_tier1_count": 0,
       "story_independent_outlet_count": 3
     },
     {
-      "hash": "c8e30945478be74c",
-      "brief_rank": 1,
-      "title_kr": "미 에너지부, 괌 전력망 정전 방지 위한 긴급명령 발동",
-      "region": "해외",
-      "summary": "미 에너지부 장관이 괌의 전력망 신뢰성을 유지하고 대규모 정전 위험을 막기 위한 긴급명령을 발동했다.",
+      "hash": "93cacf6c272e8a88",
+      "brief_rank": 4,
+      "title_kr": "과학기술정보통신부, 2027년 SMR 상용화 및 프론티어 AI 개발 착수",
+      "region": "국내",
+      "summary": "과기정통부가 7대 SEED 프로젝트를 구체화해 경수형 SMR 상용화와 핵융합 전력 생산 이행전략을 마련한다.",
       "tags": [
-        "#미에너지부",
-        "#괌전력",
-        "#긴급명령"
+        "#iSMR",
+        "#핵융합",
+        "#R&D예산"
       ],
-      "event_date": null,
-      "section": "international",
-      "scope": "overseas",
-      "domain": "energy.gov",
-      "theme": "grid_demand",
-      "score": 23.752,
+      "event_date": "2027-01-01",
+      "section": "smr",
+      "scope": "kr",
+      "domain": "mk.co.kr",
+      "theme": "smr",
+      "score": 23.061,
       "breakdown": {
-        "importance": 10.0,
-        "event:regulatory_action": 6.0,
+        "importance": 5.0,
+        "event:policy_decision": 6.0,
+        "korea_relevance": 3.6,
+        "market_materiality": 2.0,
+        "policy_materiality": 3.0,
+        "evidence_strength": 3.0,
+        "report_worthiness": 0.67,
+        "time_decay": -0.21
+      },
+      "story_id": "story-93cacf6c272e8a88",
+      "story_article_count": 1,
+      "story_outlet_count": 1,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 1
+    },
+    {
+      "hash": "236129cf5ac734bf",
+      "brief_rank": 5,
+      "title_kr": "기후에너지환경부, 첨단산업 전력 공급 위한 한시조직 신설",
+      "region": "국내",
+      "summary": "기후에너지환경부가 첨단산업 메가프로젝트 전력 공급을 지원하기 위해 2029년까지 한시조직을 신설했다.",
+      "tags": [
+        "#전력공급",
+        "#SMR",
+        "#계통안정화"
+      ],
+      "event_date": "2029-12-31",
+      "section": "domestic",
+      "scope": "kr",
+      "domain": "wikileaks-kr.org",
+      "theme": "grid_demand",
+      "score": 24.059,
+      "breakdown": {
+        "importance": 5.0,
+        "event:policy_decision": 6.0,
+        "korea_relevance": 3.6,
+        "market_materiality": 2.0,
+        "policy_materiality": 3.0,
+        "evidence_strength": 3.0,
+        "report_worthiness": 0.67,
+        "tracking:follow_up": 1.5,
+        "time_decay": -0.71
+      },
+      "story_id": "story-236129cf5ac734bf",
+      "story_article_count": 1,
+      "story_outlet_count": 1,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 1
+    },
+    {
+      "hash": "ace1d9871a18ba47",
+      "brief_rank": 6,
+      "title_kr": "산업부·과기정통부, 외국투자가 위한 '한국 데이터센터 투자 가이드북' 발간",
+      "region": "국내",
+      "summary": "산업통상부와 과학기술정보통신부가 KOTRA 및 KDCC와 공동으로 외국인 투자가를 위한 '2026 한국 데이터센터 투자 가이드북'을 발간했다.",
+      "tags": [
+        "#데이터센터",
+        "#외국인투자",
+        "#인공지능특별법"
+      ],
+      "event_date": "2025-12-31",
+      "section": "domestic",
+      "scope": "kr",
+      "domain": "motir.go.kr",
+      "theme": "",
+      "score": 24.001,
+      "breakdown": {
+        "importance": 5.0,
+        "event:policy_decision": 6.0,
+        "korea_relevance": 3.6,
         "market_materiality": 1.0,
         "policy_materiality": 2.0,
         "evidence_strength": 2.0,
         "report_worthiness": 0.33,
         "source_tier1": 3.0,
-        "time_decay": -0.58
+        "tracking:follow_up": 1.5,
+        "coverage:outlets": 0.4,
+        "time_decay": -0.83
       },
-      "story_id": "story-c8e30945478be74c",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
+      "story_id": "story-ace1d9871a18ba47",
+      "story_article_count": 2,
+      "story_outlet_count": 2,
       "story_tier1_count": 1,
-      "story_independent_outlet_count": 0
+      "story_independent_outlet_count": 1
     },
     {
-      "hash": "06e6d1b730ef1327",
-      "brief_rank": 2,
-      "title_kr": "일본, 미국의 SMR 투자금 납입 요구에 사고 책임 배상 조건 제기",
-      "region": "해외",
-      "summary": "일본이 미국 주도의 SMR 사업 투자금 납입 요구에 대해 원전 사고 시 배상 책임 분담 합의를 선결 조건으로 요구하고 나섰습니다.",
+      "hash": "a572cd9ff333dfbe",
+      "brief_rank": 7,
+      "title_kr": "영광군, 원전 소재 지방정부 연대해 사용후핵연료 과세 및 지역자원시설세 인상 추진",
+      "region": "국내",
+      "summary": "장세일 영광군수가 에너지 기본소득 지급을 추진하고 원전 소재 지방정부와 연대해 사용후핵연료 과세 신설과 지역자원시설세 인상을 요구하겠다고 밝혔다.",
       "tags": [
-        "#SMR",
-        "#미국",
-        "#일본"
+        "#한빛원전",
+        "#사용후핵연료",
+        "#지역자원시설세"
       ],
       "event_date": null,
-      "section": "international",
-      "scope": "overseas",
-      "domain": "edaily.co.kr",
-      "theme": "smr",
-      "score": 21.157,
+      "section": "domestic",
+      "scope": "kr",
+      "domain": "yna.co.kr",
+      "theme": "regulation",
+      "score": 23.119,
       "breakdown": {
         "importance": 5.0,
         "event:policy_decision": 6.0,
-        "korea_relevance": 2.4,
-        "market_materiality": 2.0,
+        "korea_relevance": 3.6,
+        "market_materiality": 1.0,
         "policy_materiality": 2.0,
         "evidence_strength": 2.0,
         "report_worthiness": 0.67,
+        "source_tier2": 1.5,
         "tracking:follow_up": 1.5,
-        "time_decay": -0.41
+        "coverage:outlets": 0.8,
+        "time_decay": -0.95
       },
-      "story_id": "story-06e6d1b730ef1327",
+      "story_id": "story-a572cd9ff333dfbe",
+      "story_article_count": 3,
+      "story_outlet_count": 3,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 3,
+      "report_pick": "원전 소재 지방정부의 사용후핵연료 과세 및 지역자원시설세 인상 추진 대응",
+      "report_pick_why": "원전 소재 지자체가 수명연장 및 건식저장시설 절차와 연계하여 과세를 공식 쟁점화함에 따라 한수원의 재무적 부담과 지역 수용성 관리에 미치는 파급효과가 크다.",
+      "report_pick_angles": [
+        "사용후핵연료 과세 타당성 및 법적 리스크 분석",
+        "지역자원시설세 인상에 따른 원전 운영 원가 영향",
+        "지자체 연대 대응 및 지역 수용성 제고 전략"
+      ]
+    },
+    {
+      "hash": "0132f8bb477ec342",
+      "brief_rank": 8,
+      "title_kr": "정부, 2027년 국가전략기술 수소 분야에 SMR·MMR 포함 개편",
+      "region": "국내",
+      "summary": "정부가 국가전략기술 수소 분야에 소형·초소형모듈원자로(SMR·MMR) 등을 포함하는 미래형 에너지 분야 개편안을 발표했다.",
+      "tags": [
+        "#SMR",
+        "#국가전략기술",
+        "#수소에너지"
+      ],
+      "event_date": "2027-01-01",
+      "section": "domestic",
+      "scope": "kr",
+      "domain": "mtnews.net",
+      "theme": "smr",
+      "score": 23.059,
+      "breakdown": {
+        "importance": 5.0,
+        "event:policy_decision": 6.0,
+        "korea_relevance": 3.6,
+        "market_materiality": 1.0,
+        "policy_materiality": 3.0,
+        "evidence_strength": 3.0,
+        "report_worthiness": 0.67,
+        "tracking:follow_up": 1.5,
+        "time_decay": -0.71
+      },
+      "story_id": "story-0132f8bb477ec342",
       "story_article_count": 1,
       "story_outlet_count": 1,
       "story_tier1_count": 0,
       "story_independent_outlet_count": 1
     },
     {
-      "hash": "4667154bef826794",
-      "brief_rank": 3,
-      "title_kr": "미국 에너지부, 대전력망 보안 규정 제안에 따른 조달 리스크 제기",
+      "hash": "9aaecbce05320ebe",
+      "brief_rank": 1,
+      "title_kr": "미국 원자력규제위원회, 2026년 규칙 제·개정 10건 완료 및 16건 제안",
       "region": "해외",
-      "summary": "미국 에너지부(DOE)가 제안한 대전력망 보안 규정안이 설비 조달과 프로젝트 금융에 미칠 영향에 대한 분석이 제기되었다.",
+      "summary": "미국 원자력규제위원회(NRC)가 2026년 한 해 동안 원자력 규칙 제·개정 10건을 완료하고 16건의 규칙안을 제안했다.",
       "tags": [
-        "#미국DOE",
-        "#전력망보안",
-        "#공급망규제"
+        "#NRC",
+        "#규제혁신",
+        "#SMR상용화"
       ],
-      "event_date": "2026-12-23",
+      "event_date": "2026-12-31",
       "section": "international",
       "scope": "overseas",
-      "domain": "powermag.com",
+      "domain": "ainews1.co.kr",
       "theme": "regulation",
-      "score": 20.331,
+      "score": 24.034,
+      "breakdown": {
+        "importance": 10.0,
+        "event:regulatory_action": 6.0,
+        "korea_relevance": 1.2,
+        "market_materiality": 1.0,
+        "policy_materiality": 3.0,
+        "evidence_strength": 3.0,
+        "report_worthiness": 0.67,
+        "time_decay": -0.83
+      },
+      "story_id": "story-9aaecbce05320ebe",
+      "story_article_count": 1,
+      "story_outlet_count": 1,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 1
+    },
+    {
+      "hash": "20f76d1ba4d09a68",
+      "brief_rank": 2,
+      "title_kr": "현대건설, 파푸아뉴기니 LNG 액화플랜트 건설 본계약 체결",
+      "region": "해외",
+      "summary": "현대건설이 일본 JGC와 공동으로 2조 1409억 원 규모의 파푸아뉴기니 LNG 액화플랜트 건설 본계약을 체결했다.",
+      "tags": [
+        "#현대건설",
+        "#LNG플랜트",
+        "#해외수주"
+      ],
+      "event_date": "2026-11-18",
+      "section": "khnp",
+      "scope": "overseas",
+      "domain": "upkoreanews.kr",
+      "theme": "",
+      "score": 20.859,
+      "breakdown": {
+        "importance": 5.0,
+        "event:contract_award": 6.0,
+        "korea_relevance": 2.4,
+        "market_materiality": 2.0,
+        "policy_materiality": 1.0,
+        "evidence_strength": 3.0,
+        "report_worthiness": 0.67,
+        "tracking:follow_up": 1.5,
+        "time_decay": -0.71
+      },
+      "story_id": "story-20f76d1ba4d09a68",
+      "story_article_count": 1,
+      "story_outlet_count": 1,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 1
+    },
+    {
+      "hash": "5a02be103aaee1ce",
+      "brief_rank": 3,
+      "title_kr": "미국 상무부, 삼성·SK 중국 반도체 공장 장비 반입 연간 허가 갱신 협의 진행",
+      "region": "해외",
+      "summary": "미국 상무부와 삼성전자·SK하이닉스의 중국 공장 장비 반입 연간 허가 갱신 협의가 연내 결론을 내지 못했다.",
+      "tags": [
+        "#반도체",
+        "#수출통제",
+        "#미국상무부"
+      ],
+      "event_date": "2026-12-31",
+      "section": "international",
+      "scope": "overseas",
+      "domain": "joongangenews.com",
+      "theme": "",
+      "score": 19.901,
       "breakdown": {
         "importance": 5.0,
         "event:regulatory_action": 6.0,
-        "korea_relevance": 1.2,
-        "market_materiality": 2.0,
-        "policy_materiality": 3.0,
-        "evidence_strength": 2.0,
-        "report_worthiness": 0.67,
-        "source_tier2": 1.5,
-        "time_decay": -1.03
-      },
-      "story_id": "story-4667154bef826794",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 1
-    },
-    {
-      "hash": "5730d9ddf1abf66c",
-      "brief_rank": 4,
-      "title_kr": "미국 서부 주지사 회의서 2027년 전력 인프라 인허가 간소화 논의",
-      "region": "해외",
-      "summary": "미국 연방 당국자들이 하와이 호놀룰루에서 서부 주지사들을 만나 신규 에너지 인프라 구축의 최대 걸림돌은 자금이 아닌 인허가라고 강조했습니다.",
-      "tags": [
-        "#미국",
-        "#인허가",
-        "#전력인프라"
-      ],
-      "event_date": "2027-12-31",
-      "section": "international",
-      "scope": "overseas",
-      "domain": "powermag.com",
-      "theme": "none",
-      "score": 19.957,
-      "breakdown": {
-        "importance": 5.0,
-        "event:policy_decision": 6.0,
-        "korea_relevance": 1.2,
-        "market_materiality": 1.0,
-        "policy_materiality": 3.0,
-        "evidence_strength": 2.0,
-        "report_worthiness": 0.67,
-        "source_tier2": 1.5,
-        "time_decay": -0.41
-      },
-      "story_id": "story-5730d9ddf1abf66c",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 1
-    },
-    {
-      "hash": "a1cd104ec833ea0f",
-      "brief_rank": 5,
-      "title_kr": "미국 NRG 에너지, 텍사스주에 AI 데이터센터 전용 1.2GW 가스발전소 건설",
-      "region": "해외",
-      "summary": "미국 전력 발전사 NRG 에너지가 텍사스주에 AI 데이터센터 전용 1.2GW 규모의 천연가스 발전소를 건설한다.",
-      "tags": [
-        "#NRG에너지",
-        "#가스발전소",
-        "#AI데이터센터"
-      ],
-      "event_date": null,
-      "section": "international",
-      "scope": "overseas",
-      "domain": "powermag.com",
-      "theme": "grid_demand",
-      "score": 19.135,
-      "breakdown": {
-        "importance": 5.0,
-        "event:contract_award": 6.0,
-        "market_materiality": 2.0,
-        "policy_materiality": 1.0,
-        "evidence_strength": 3.0,
-        "report_worthiness": 0.33,
-        "source_tier2": 1.5,
-        "coverage:outlets": 0.4,
-        "time_decay": -0.1
-      },
-      "story_id": "story-a1cd104ec833ea0f",
-      "story_article_count": 2,
-      "story_outlet_count": 2,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 2
-    },
-    {
-      "hash": "dd1ab5d28302875e",
-      "brief_rank": 6,
-      "title_kr": "삼성SDI, 스텔란티스 배터리 합작법인 지분 100% 인수 및 ESS 전환 추진",
-      "region": "해외",
-      "summary": "삼성SDI가 스텔란티스와의 북미 배터리 합작법인 지분 전량을 1조821억원에 인수하고 일부 라인을 ESS용으로 전환한다.",
-      "tags": [
-        "#삼성SDI",
-        "#ESS",
-        "#데이터센터"
-      ],
-      "event_date": "2027-12-31",
-      "section": "international",
-      "scope": "overseas",
-      "domain": "the-today.com",
-      "theme": "none",
-      "score": 18.535,
-      "breakdown": {
-        "importance": 5.0,
-        "event:corporate_move": 3.0,
         "korea_relevance": 2.4,
-        "market_materiality": 2.0,
-        "policy_materiality": 1.0,
-        "evidence_strength": 3.0,
-        "report_worthiness": 0.33,
-        "tracking:follow_up": 1.5,
-        "coverage:outlets": 0.4,
-        "time_decay": -0.1
-      },
-      "story_id": "story-dd1ab5d28302875e",
-      "story_article_count": 2,
-      "story_outlet_count": 2,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 2
-    },
-    {
-      "hash": "7013c06eb125fe6b",
-      "brief_rank": 7,
-      "title_kr": "중국, 미국의 반도체 통제 맞서 AI 데이터센터 변압기 등 공급망 제재 검토",
-      "region": "해외",
-      "summary": "중국이 미국의 대중국 반도체 수출 통제에 대응하여 희토류 외에도 AI 데이터센터 전력망 변압기와 광송수신기 등 실물 공급망을 무기화하는 방안을 검토하고 있다.",
-      "tags": [
-        "#공급망제재",
-        "#변압기",
-        "#데이터센터인프라"
-      ],
-      "event_date": null,
-      "section": "international",
-      "scope": "overseas",
-      "domain": "segye.com",
-      "theme": "supply_chain",
-      "score": 17.929,
-      "breakdown": {
-        "importance": 5.0,
-        "event:policy_decision": 6.0,
-        "korea_relevance": 1.2,
         "market_materiality": 2.0,
         "policy_materiality": 2.0,
-        "report_worthiness": 0.67,
-        "tracking:follow_up": 1.5,
-        "time_decay": -0.44
-      },
-      "story_id": "story-7013c06eb125fe6b",
-      "story_article_count": 1,
-      "story_outlet_count": 1,
-      "story_tier1_count": 0,
-      "story_independent_outlet_count": 1
-    },
-    {
-      "hash": "a6e0bb03c6296e11",
-      "brief_rank": 8,
-      "title_kr": "스미토모화학, 도레이 구미 분리막 법인 지분 100% 인수 계약 체결",
-      "region": "해외",
-      "summary": "일본 스미토모화학이 AI 데이터센터용 배터리 시장 진출을 위해 도레이의 한국 분리막 법인 지분을 인수했다.",
-      "tags": [
-        "#배터리분리막",
-        "#AI데이터센터",
-        "#M&A"
-      ],
-      "event_date": "2026-12-24",
-      "section": "international",
-      "scope": "overseas",
-      "domain": "mediapen.com",
-      "theme": "none",
-      "score": 17.781,
-      "breakdown": {
-        "importance": 5.0,
-        "event:contract_award": 6.0,
-        "korea_relevance": 2.4,
-        "market_materiality": 2.0,
         "evidence_strength": 3.0,
         "report_worthiness": 0.33,
-        "time_decay": -0.95
+        "time_decay": -0.83
       },
-      "story_id": "story-a6e0bb03c6296e11",
+      "story_id": "story-5a02be103aaee1ce",
       "story_article_count": 1,
       "story_outlet_count": 1,
       "story_tier1_count": 0,
       "story_independent_outlet_count": 1
     },
     {
-      "hash": "814a37104d99d650",
-      "brief_rank": 9,
-      "title_kr": "미국 SMR 설계 용량, 초기 대비 대폭 확대 추세 지속",
+      "hash": "43feac272ff7f6d1",
+      "brief_rank": 4,
+      "title_kr": "SK이노베이션 추형욱 사장, 베트남 뀐랍 LNG 및 SMR 협력 추진",
       "region": "해외",
-      "summary": "미국 소형모듈원자로(SMR) 설계 출력이 초기 모델 대비 수십 배 커지는 등 대형화 추세를 보이고 있다고 디지털투데이가 보도했다.",
+      "summary": "SK이노베이션 추형욱 사장이 2027년 4월 착공을 앞둔 베트남 뀐랍 LNG 사업을 챙기며 장기적으로 SMR 협력 구상을 소개했다.",
       "tags": [
         "#SMR",
-        "#원자력규제위원회",
-        "#노형설계"
+        "#베트남",
+        "#해외사업"
       ],
-      "event_date": null,
+      "event_date": "2027-04-01",
       "section": "smr",
       "scope": "overseas",
-      "domain": "digitaltoday.co.kr",
+      "domain": "businesspost.co.kr",
       "theme": "smr",
-      "score": 15.19,
+      "score": 19.047,
       "breakdown": {
         "importance": 5.0,
         "event:project_milestone": 4.0,
-        "korea_relevance": 1.2,
-        "market_materiality": 1.0,
+        "korea_relevance": 2.4,
+        "market_materiality": 2.0,
         "policy_materiality": 2.0,
-        "evidence_strength": 2.0,
+        "evidence_strength": 3.0,
         "report_worthiness": 0.67,
-        "time_decay": -0.68
+        "time_decay": -0.02
       },
-      "story_id": "story-814a37104d99d650",
+      "story_id": "story-43feac272ff7f6d1",
       "story_article_count": 1,
       "story_outlet_count": 1,
       "story_tier1_count": 0,
       "story_independent_outlet_count": 1
     },
     {
-      "hash": "6333645faa831fa9",
-      "brief_rank": 10,
-      "title_kr": "인도네시아 규제기관, 로사톰 해상 부유식 SMR 설계 예비안전성 평가 통과 판정",
+      "hash": "7c684aced5535842",
+      "brief_rank": 5,
+      "title_kr": "LS일렉트릭, 북미 AI 데이터센터 전력배분 설비 공급계약 체결",
       "region": "해외",
-      "summary": "인도네시아 원자력규제기관(BAPETEN)이 로사톰의 RITM-200M 소형모듈원자로를 탑재한 부유식 발전설비 설계에 대해 긍정적인 예비 안전성 평가를 내렸다.",
+      "summary": "LS일렉트릭 북미 법인이 4분기 소식지를 통해 약 9383만 달러 규모의 AI 데이터센터 전력배분 설비 공급계약을 공개했다.",
       "tags": [
-        "#SMR",
-        "#부유식원전",
-        "#인도네시아"
+        "#LS일렉트릭",
+        "#데이터센터",
+        "#전력배분"
       ],
       "event_date": null,
+      "section": "international",
+      "scope": "overseas",
+      "domain": "job-post.co.kr",
+      "theme": "grid_demand",
+      "score": 19.526,
+      "breakdown": {
+        "importance": 5.0,
+        "event:contract_award": 6.0,
+        "korea_relevance": 2.4,
+        "market_materiality": 2.0,
+        "policy_materiality": 1.0,
+        "evidence_strength": 3.0,
+        "report_worthiness": 0.33,
+        "tracking:repeat": 0.5,
+        "time_decay": -0.71
+      },
+      "story_id": "story-7c684aced5535842",
+      "story_article_count": 1,
+      "story_outlet_count": 1,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 1
+    },
+    {
+      "hash": "3fc71e0444aeaad3",
+      "brief_rank": 6,
+      "title_kr": "HD건설기계, 4분기 미국 AI 데이터센터용 발전 엔진 1조 원 수주 잇달아",
+      "region": "해외",
+      "summary": "HD건설기계가 미국 AI 데이터센터 전력 수요 급증에 대응해 4분기에만 1조 원 규모의 발전용 엔진 공급 계약을 체결했다.",
+      "tags": [
+        "#HD건설기계",
+        "#발전용엔진",
+        "#AI데이터센터"
+      ],
+      "event_date": "2028-12-31",
+      "section": "international",
+      "scope": "overseas",
+      "domain": "chosun.com",
+      "theme": "grid_demand",
+      "score": 19.086,
+      "breakdown": {
+        "importance": 5.0,
+        "event:contract_award": 6.0,
+        "korea_relevance": 1.2,
+        "market_materiality": 2.0,
+        "policy_materiality": 1.0,
+        "evidence_strength": 3.0,
+        "report_worthiness": 0.33,
+        "tracking:follow_up": 1.5,
+        "time_decay": -0.95
+      },
+      "story_id": "story-3fc71e0444aeaad3",
+      "story_article_count": 1,
+      "story_outlet_count": 1,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 1
+    },
+    {
+      "hash": "fd6badb6a13f3ec7",
+      "brief_rank": 7,
+      "title_kr": "미국, 내년 1월 1일부터 정제구리 수입품에 15% 관세 부과",
+      "region": "해외",
+      "summary": "도널드 트럼프 미국 대통령이 내년 1월 1일부터 수입 정제구리에 15%의 관세를 부과하기로 결정했다.",
+      "tags": [
+        "#미국관세",
+        "#구리",
+        "#통상정책"
+      ],
+      "event_date": "2027-01-01",
+      "section": "international",
+      "scope": "overseas",
+      "domain": "reuters.com",
+      "theme": "",
+      "score": 19.001,
+      "breakdown": {
+        "importance": 5.0,
+        "event:policy_decision": 6.0,
+        "market_materiality": 2.0,
+        "policy_materiality": 2.0,
+        "evidence_strength": 3.0,
+        "report_worthiness": 0.33,
+        "source_tier2": 1.5,
+        "time_decay": -0.83
+      },
+      "story_id": "story-fd6badb6a13f3ec7",
+      "story_article_count": 1,
+      "story_outlet_count": 1,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 1
+    },
+    {
+      "hash": "ccd3151a10149b78",
+      "brief_rank": 8,
+      "title_kr": "세계원자력협회 사무총장, 2027년 원전 확대와 규제 혁신 우선순위 제시",
+      "region": "해외",
+      "summary": "세계원자력협회 사마 빌바오 아 리온 사무총장이 2027년 원전 3배 확대 서명국 연대 강화와 규제 프로세스 최적화를 주요 과제로 제시했다.",
+      "tags": [
+        "#세계원자력협회",
+        "#원전확대",
+        "#규제혁신"
+      ],
+      "event_date": "2027-10-01",
       "section": "international",
       "scope": "overseas",
       "domain": "world-nuclear-news.org",
-      "theme": "smr",
-      "score": 17.104,
+      "theme": "export",
+      "score": 18.099,
       "breakdown": {
         "importance": 5.0,
-        "event:regulatory_action": 6.0,
+        "event:research_report": 2.0,
+        "korea_relevance": 2.4,
         "market_materiality": 1.0,
-        "policy_materiality": 2.0,
-        "evidence_strength": 2.0,
+        "policy_materiality": 3.0,
+        "evidence_strength": 3.0,
         "report_worthiness": 0.67,
         "source_tier2": 1.5,
-        "time_decay": -0.44,
-        "continuity:minor": -0.62
+        "time_decay": -0.47
       },
-      "story_id": "story-6333645faa831fa9",
+      "story_id": "story-ccd3151a10149b78",
       "story_article_count": 1,
       "story_outlet_count": 1,
       "story_tier1_count": 0,
       "story_independent_outlet_count": 1
     },
     {
-      "hash": "d7d3be06ad37340e",
-      "brief_rank": 11,
-      "title_kr": "중국, 장쑤성 쉬웨이 하이브리드 원전 두 번째 화룽 1호 원자로 핵섬 기초콘크리트 타설",
+      "hash": "59e0dfea74bfd860",
+      "brief_rank": 9,
+      "title_kr": "미국 텍사스 주지사 당선인, 무분별한 데이터센터 건설 제동 시사",
       "region": "해외",
-      "summary": "중국이 장쑤성 쉬웨이 원자력 난방·발전소 하이브리드 프로젝트의 두 번째 화룽 1호 원자로 핵섬 기초콘크리트 타설을 완료했다.",
+      "summary": "미국 텍사스주 주지사 당선인이 전력과 용수 부족 문제를 이유로 무분별한 데이터센터 건설을 제한하겠다고 밝혔다.",
       "tags": [
-        "#화룽1호",
-        "#중국원전",
-        "#하이브리드원전"
+        "#데이터센터",
+        "#전력수요",
+        "#텍사스"
       ],
-      "event_date": "2026-12-27",
+      "event_date": null,
       "section": "international",
       "scope": "overseas",
-      "domain": "nucnet.org",
-      "theme": "construction",
-      "score": 16.929,
+      "domain": "chosun.com",
+      "theme": "grid_demand",
+      "score": 17.503,
       "breakdown": {
-        "importance": 10.0,
-        "event:project_milestone": 4.0,
+        "importance": 5.0,
+        "event:policy_decision": 6.0,
         "korea_relevance": 1.2,
         "market_materiality": 1.0,
         "policy_materiality": 2.0,
         "evidence_strength": 2.0,
         "report_worthiness": 0.67,
-        "source_tier2": 1.5,
-        "time_decay": -0.44,
-        "continuity:none": -5.0
+        "time_decay": -0.36
       },
-      "story_id": "story-d7d3be06ad37340e",
+      "story_id": "story-59e0dfea74bfd860",
       "story_article_count": 1,
       "story_outlet_count": 1,
       "story_tier1_count": 0,
       "story_independent_outlet_count": 1
+    },
+    {
+      "hash": "af0a595784a18535",
+      "brief_rank": 10,
+      "title_kr": "미 의회조사국(CRS), 대미 투자·규제 갈등으로 올해 한미 관계 긴장 상태였다고 평가",
+      "region": "해외",
+      "summary": "미국 의회조사국은 보고서를 통해 투자 이행 지연과 규제 문제 등으로 올해 한미 관계가 긴장 상태였으며 현안 진전이 없었다고 평가했다.",
+      "tags": [
+        "#한미관계",
+        "#원전수출",
+        "#에너지협력"
+      ],
+      "event_date": null,
+      "section": "international",
+      "scope": "overseas",
+      "domain": "fnnews.com",
+      "theme": "",
+      "score": 16.924,
+      "breakdown": {
+        "importance": 5.0,
+        "event:policy_decision": 6.0,
+        "korea_relevance": 3.6,
+        "market_materiality": 2.0,
+        "policy_materiality": 3.0,
+        "evidence_strength": 2.0,
+        "report_worthiness": 0.67,
+        "tracking:follow_up:cancelled": 0.0,
+        "coverage:outlets": 0.4,
+        "time_decay": -1.99,
+        "continuity:none": -3.75
+      },
+      "story_id": "story-af0a595784a18535",
+      "story_article_count": 3,
+      "story_outlet_count": 2,
+      "story_tier1_count": 0,
+      "story_independent_outlet_count": 2
     }
   ],
   "report_diag": {
     "candidates": [
-      "a47c3762",
-      "c909ef86",
-      "088d84bc",
-      "7cab067d",
-      "9fe86f0f",
-      "7571848e",
-      "fca80466",
-      "bf618981",
-      "06e6d1b7",
-      "4667154b",
-      "5730d9dd",
-      "7013c06e",
-      "814a3710",
-      "6333645f",
-      "d7d3be06"
+      "5d67f30e",
+      "7cb4f34f",
+      "ae3ada4b",
+      "93cacf6c",
+      "236129cf",
+      "a572cd9f",
+      "0132f8bb",
+      "9aaecbce",
+      "20f76d1b",
+      "43feac27",
+      "ccd3151a",
+      "59e0dfea",
+      "af0a5957"
     ],
     "recommended": [
       {
-        "hash": "c909ef86c5f62095",
-        "topic": "제12차 전력수급기본계획 확정에 따른 원전 비중 및 전력 수급 전략 분석",
-        "why": "AI와 반도체 등 첨단 산업 확대로 인한 대규모 전력 수요 증가가 반영되는 전력수기본계획 확정은 향후 원자력 발전 설비 계획과 국가 에너지 믹스에 직접적인 영향을 미치는 중대 사안이다.",
+        "hash": "5d67f30e35e242c9",
+        "topic": "제12차 전력수급기본계획 수립에 따른 원전·재생에너지 조화 믹스 전략 분석",
+        "why": "제12차 전기본에서 재생에너지와 원전의 조화가 공식화됨에 따라 향후 전력원 믹스의 구체적 방향성에 직접적인 의사결정 영향을 미치는 중대 사안이다.",
         "angles": [
-          "AI 및 반도체 클러스터 전력 수요 반영에 따른 원전 추가 물량 검토",
-          "제12차 전기본 상의 신규 원전 및 계속운전 반영 비율 분석",
-          "전력망 연계 및 부하 추정 변화에 따른 한수원 전력 판매 전략 수립"
+          "신규 원전 및 계속운전 반영 규모 분석",
+          "재생에너지 보급 목표와의 정합성 및 전력망 연계 방안",
+          "한수원 중장기 설비 투자 전략에 미치는 영향"
         ]
       },
       {
-        "hash": "9fe86f0f34eff2b5",
-        "topic": "제3차 고준위방사성폐기물 관리 기본계획 확정 및 저장조 포화 대응 전략",
-        "why": "원전 부지 내 저장시설 포화 시점이 임박하고 관련 법제화와 건식저장시설 건설이 시급해진 상황에서, 한수원의 원전 운영 안정성과 직접 연계되는 핵심 정책 과제이다.",
+        "hash": "a572cd9ff333dfbe",
+        "topic": "원전 소재 지방정부의 사용후핵연료 과세 및 지역자원시설세 인상 추진 대응",
+        "why": "원전 소재 지자체가 수명연장 및 건식저장시설 절차와 연계하여 과세를 공식 쟁점화함에 따라 한수원의 재무적 부담과 지역 수용성 관리에 미치는 파급효과가 크다.",
         "angles": [
-          "사용후핵연료 임시저장 및 건식저장시설 적기 확보를 위한 실행 로드맵 점검",
-          "고준위 방폐물 특별법 제정 지연에 따른 리스크 관리 방안",
-          "부지 내 저장시설 관련 지자체 수용성 제고 및 소통 전략"
+          "사용후핵연료 과세 타당성 및 법적 리스크 분석",
+          "지역자원시설세 인상에 따른 원전 운영 원가 영향",
+          "지자체 연대 대응 및 지역 수용성 제고 전략"
         ]
       }
     ]
   },
   "selection_stats": {
     "domestic": {
-      "candidate_count": 429,
+      "candidate_count": 433,
       "selected_count": 8,
-      "below_floor_count": 68,
-      "features_missing": 37,
+      "below_floor_count": 77,
+      "features_missing": 30,
       "cap": {
         "base": 3,
         "max": 8,
-        "eligible": 275,
-        "must_read": 5,
+        "eligible": 260,
+        "must_read": 2,
         "must_read_bonus": 2,
         "eligible_bonus": 3,
         "surge_bonus": 0,
@@ -742,22 +709,41 @@
         "cap_applied": 8
       },
       "continuity": {
-        "checked": 429,
-        "matched": 81,
+        "checked": 433,
+        "matched": 74,
         "dropped": 0,
         "by_progression": {
-          "material": 1,
-          "minor": 35,
-          "none": 45
+          "material": 0,
+          "minor": 36,
+          "none": 38
         },
         "samples": [
           {
-            "hash": "a137f6cf8138ffd6",
-            "title": "신영증권, 건설업 투자 초점 반도체·데이터센터·원전으로 이동 전망",
-            "prior_title": "정부, 2026년 AI 기본법 시행 및 AI 데이터센터 특별법 제정으로 인프라 기반 마련",
-            "prior_date": "2026-12-28",
+            "hash": "9ef8df02fafcdca8",
+            "title": "산업통상부, 차세대 원자로 냉각시스템 포함 10대 초격차 후보기술 확정",
+            "prior_title": "산업부, AI·원자로 냉각시스템 등 중견기업 10대 초격차 후보기술 확정",
+            "prior_date": "2026-12-29",
             "days_ago": 3,
-            "similarity": 0.222,
+            "similarity": 0.778,
+            "evidence_shared": 0,
+            "evidence_confirmed": false,
+            "progression": "none",
+            "progression_kind": "",
+            "window_days": 7,
+            "repeat_streak": 1,
+            "penalty": 5.0,
+            "drop": false,
+            "identity_confirmed": false,
+            "identity_method": "",
+            "story_id_inheritable": false
+          },
+          {
+            "hash": "3316485fff3b3193",
+            "title": "한수원, S&P 독자신용등급 'BBB'로 상향…국내 공공기관 최고 수준",
+            "prior_title": "S&P, 한수원 독자신용등급 8년 만에 'BBB'로 상향…원전 정산제도 개선 반영",
+            "prior_date": "2026-12-29",
+            "days_ago": 3,
+            "similarity": 0.517,
             "evidence_shared": 0,
             "evidence_confirmed": false,
             "progression": "none",
@@ -771,95 +757,76 @@
             "story_id_inheritable": false
           },
           {
-            "hash": "7fc53dc1fd82e649",
-            "title": "정부, 2027년 경제성장률 3.9% 전망…반도체 및 전력 인프라 투자가 주요 변수",
-            "prior_title": "정부, 2026년 AI 기본법 시행 및 AI 데이터센터 특별법 제정으로 인프라 기반 마련",
-            "prior_date": "2026-12-28",
-            "days_ago": 3,
-            "similarity": 0.3,
-            "evidence_shared": 0,
-            "evidence_confirmed": false,
-            "progression": "minor",
-            "progression_kind": "new_quantities",
-            "window_days": 1,
-            "repeat_streak": 1,
-            "penalty": 1.25,
-            "drop": false,
-            "identity_confirmed": false,
-            "identity_method": "",
-            "story_id_inheritable": false
-          },
-          {
-            "hash": "087a1f48fb9c0343",
-            "title": "울산 울주군, 지역 국회의원과 군수 등 새울원자력본부 연계 공공기관 유치 총력",
-            "prior_title": "정부, 2차 공공기관 이전 계획 확정…한국원자력안전재단 등 경북 배정",
-            "prior_date": "2026-12-27",
-            "days_ago": 4,
-            "similarity": 0.2,
-            "evidence_shared": 0,
-            "evidence_confirmed": false,
-            "progression": "none",
-            "progression_kind": "",
-            "window_days": 1,
-            "repeat_streak": 1,
-            "penalty": 1.25,
-            "drop": false,
-            "identity_confirmed": false,
-            "identity_method": "",
-            "story_id_inheritable": false
-          },
-          {
-            "hash": "52f6f1975dec1816",
-            "title": "임웅순 외교장관, 내년 1월 방미해 한·미 안보 실무협의 재개 조율",
-            "prior_title": "한국경제, 호주의 AUKUS 핵잠 도입 모델과 한국의 전략적 차이점 분석",
-            "prior_date": "2026-12-28",
-            "days_ago": 3,
-            "similarity": 0.071,
-            "evidence_shared": 0,
-            "evidence_confirmed": false,
-            "progression": "none",
-            "progression_kind": "",
-            "window_days": 1,
-            "repeat_streak": 3,
-            "penalty": 3.5,
-            "drop": false,
-            "identity_confirmed": false,
-            "identity_method": "",
-            "story_id_inheritable": false
-          },
-          {
-            "hash": "e7b97b25efafc1e3",
-            "title": "스페이스X 6GW 데이터센터 변수…전력기기주 다시 뛸까",
-            "prior_title": "미국 애리조나주, 스페이스X 500억 달러 데이터센터 승인 불복 항소 제기",
-            "prior_date": "2026-12-27",
-            "days_ago": 4,
-            "similarity": 0.4,
-            "evidence_shared": 0,
-            "evidence_confirmed": false,
-            "progression": "minor",
-            "progression_kind": "new_quantities",
-            "window_days": 1,
-            "repeat_streak": 1,
-            "penalty": 0.625,
-            "drop": false,
-            "identity_confirmed": false,
-            "identity_method": "",
-            "story_id_inheritable": false
-          },
-          {
-            "hash": "17961564374b6688",
-            "title": "외교장관·미 대사, 한미정상회담 JFS 신속 이행 공감대 형성",
-            "prior_title": "임웅순 외교부 장관, 미셸 스틸 주한 미대사 접견…한미동맹 현안 논의",
+            "hash": "8c6563ac962fed0b",
+            "title": "정부, 제16회 원자력 안전·진흥의 날 기념행사 개최…i-SMR 실증 가속화",
+            "prior_title": "정부, 제16회 원자력 안전 및 진흥의 날 개최…SMR 상용화 및 규제체계 구축 가속화",
             "prior_date": "2026-12-29",
-            "days_ago": 2,
-            "similarity": 0.346,
+            "days_ago": 3,
+            "similarity": 0.8,
+            "evidence_shared": 0,
+            "evidence_confirmed": false,
+            "progression": "minor",
+            "progression_kind": "unmarked_prior",
+            "window_days": 3,
+            "repeat_streak": 1,
+            "penalty": 2.5,
+            "drop": false,
+            "identity_confirmed": false,
+            "identity_method": "",
+            "story_id_inheritable": false
+          },
+          {
+            "hash": "08b0e96577bbc0a8",
+            "title": "S&P, 한국수력원자력 독자신용등급 8년 만에 'BBB'로 상향",
+            "prior_title": "S&P, 한수원 독자신용등급 8년 만에 'BBB'로 상향…원전 정산제도 개선 반영",
+            "prior_date": "2026-12-29",
+            "days_ago": 3,
+            "similarity": 0.833,
             "evidence_shared": 0,
             "evidence_confirmed": false,
             "progression": "none",
             "progression_kind": "",
+            "window_days": 7,
+            "repeat_streak": 4,
+            "penalty": 7.0,
+            "drop": false,
+            "identity_confirmed": false,
+            "identity_method": "",
+            "story_id_inheritable": false
+          },
+          {
+            "hash": "41780041cd174ae1",
+            "title": "제12차 전기본 수립 과정서 2040년 연간 전력소비량 전망치 대폭 상향",
+            "prior_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+            "prior_date": "2026-12-31",
+            "days_ago": 1,
+            "similarity": 0.333,
+            "evidence_shared": 0,
+            "evidence_confirmed": false,
+            "progression": "minor",
+            "progression_kind": "new_quantities",
             "window_days": 1,
-            "repeat_streak": 3,
-            "penalty": 5.25,
+            "repeat_streak": 2,
+            "penalty": 2.5,
+            "drop": false,
+            "identity_confirmed": false,
+            "identity_method": "",
+            "story_id_inheritable": false
+          },
+          {
+            "hash": "8dd6945489898707",
+            "title": "양기욱 전 산업부 산업자원안보실장, 한전 사장 취업심사 통과",
+            "prior_title": "정부, 차기 한국전력 사장에 양기욱 전 산업부 산업자원안보실장 내정",
+            "prior_date": "2026-12-31",
+            "days_ago": 1,
+            "similarity": 0.566,
+            "evidence_shared": 0,
+            "evidence_confirmed": false,
+            "progression": "minor",
+            "progression_kind": "unmarked_prior",
+            "window_days": 1,
+            "repeat_streak": 1,
+            "penalty": 2.5,
             "drop": false,
             "identity_confirmed": false,
             "identity_method": "",
@@ -867,12 +834,12 @@
           }
         ],
         "recheck": {
-          "checked": 343,
-          "matched": 62,
+          "checked": 337,
+          "matched": 53,
           "by_progression": {
-            "material": 1,
-            "minor": 30,
-            "none": 31
+            "material": 0,
+            "minor": 28,
+            "none": 25
           },
           "evidence_confirmed": 0,
           "evidence_overlapping": 0
@@ -880,38 +847,57 @@
       }
     },
     "overseas": {
-      "candidate_count": 94,
-      "selected_count": 11,
-      "below_floor_count": 56,
+      "candidate_count": 85,
+      "selected_count": 10,
+      "below_floor_count": 58,
       "features_missing": 0,
       "cap": {
         "base": 6,
         "max": 12,
-        "eligible": 28,
-        "must_read": 3,
-        "must_read_bonus": 2,
+        "eligible": 21,
+        "must_read": 1,
+        "must_read_bonus": 1,
         "eligible_bonus": 3,
         "surge_bonus": 0,
-        "cap_before_limits": 11,
-        "cap_applied": 11
+        "cap_before_limits": 10,
+        "cap_applied": 10
       },
       "continuity": {
-        "checked": 94,
-        "matched": 11,
-        "dropped": 2,
+        "checked": 85,
+        "matched": 10,
+        "dropped": 1,
         "by_progression": {
           "material": 0,
-          "minor": 1,
-          "none": 10
+          "minor": 3,
+          "none": 7
         },
         "samples": [
           {
-            "hash": "4c685d81f2fa20a0",
-            "title": "LS일렉트릭, 블룸에너지 협력 누적 수주 5억 달러 돌파…북미 전력망 공략",
-            "prior_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
-            "prior_date": "2026-12-27",
-            "days_ago": 4,
-            "similarity": 0.889,
+            "hash": "c73300be65d7fa1a",
+            "title": "러시아 국영 원자력기업 로사톰, 튀르키예 아쿠유 1호기 물리적 가동 착수",
+            "prior_title": "러시아 로스아톰, 튀르키예 아쿠유 원전 1호기 물리적 가동 개시",
+            "prior_date": "2026-12-29",
+            "days_ago": 3,
+            "similarity": 0.714,
+            "evidence_shared": 0,
+            "evidence_confirmed": false,
+            "progression": "none",
+            "progression_kind": "",
+            "window_days": 7,
+            "repeat_streak": 1,
+            "penalty": 5.0,
+            "drop": false,
+            "identity_confirmed": false,
+            "identity_method": "",
+            "story_id_inheritable": false
+          },
+          {
+            "hash": "06f1bc0862033f41",
+            "title": "러시아 로사톰, 튀르키예 아쿠유 원전 1호기 물리적 가동 개시",
+            "prior_title": "러시아 로스아톰, 튀르키예 아쿠유 원전 1호기 물리적 가동 개시",
+            "prior_date": "2026-12-29",
+            "days_ago": 3,
+            "similarity": 0.941,
             "evidence_shared": 0,
             "evidence_confirmed": false,
             "progression": "none",
@@ -925,54 +911,54 @@
             "story_id_inheritable": false
           },
           {
-            "hash": "263a55e49b56d372",
-            "title": "미 의회조사국, 한미 핵추진잠수함 및 농축·재처리 협상 지연 배경 지적",
-            "prior_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+            "hash": "af0a595784a18535",
+            "title": "미 의회조사국(CRS), 대미 투자·규제 갈등으로 올해 한미 관계 긴장 상태였다고 평가",
+            "prior_title": "미 의회조사국, 2026년 미한 관계 긴장 평가…투자 이행·규제 등 현안 진전 없어",
             "prior_date": "2026-12-30",
-            "days_ago": 1,
-            "similarity": 0.214,
+            "days_ago": 2,
+            "similarity": 0.5,
             "evidence_shared": 0,
             "evidence_confirmed": false,
             "progression": "none",
             "progression_kind": "",
             "window_days": 1,
-            "repeat_streak": 5,
-            "penalty": 7.0,
-            "drop": false,
-            "identity_confirmed": false,
-            "identity_method": "",
-            "story_id_inheritable": false
-          },
-          {
-            "hash": "c746b35727d3316a",
-            "title": "러시아 로사톰, 튀르키예 아쿠유 원자력발전소 시운전 개시",
-            "prior_title": "러시아 로스아톰, 튀르키예 아쿠유 원전 1호기 물리적 가동 개시",
-            "prior_date": "2026-12-29",
-            "days_ago": 2,
-            "similarity": 0.64,
-            "evidence_shared": 0,
-            "evidence_confirmed": false,
-            "progression": "none",
-            "progression_kind": "",
-            "window_days": 7,
             "repeat_streak": 1,
-            "penalty": 5.0,
+            "penalty": 3.75,
             "drop": false,
             "identity_confirmed": false,
             "identity_method": "",
             "story_id_inheritable": false
           },
           {
-            "hash": "333575f5c66b96ee",
-            "title": "뉴욕증시, 트럼프 대중 반도체 수출 통제 법안 입법 허용에 반도체주 하락",
-            "prior_title": "문화뉴스 칼럼, 미·중 기술 패권 충돌 속 한국 반도체 클러스터 인프라 지원 촉구",
-            "prior_date": "2026-12-28",
-            "days_ago": 3,
-            "similarity": 0.2,
+            "hash": "0dd25f0bbdddeb31",
+            "title": "호주 핵잠수함 인력 양성 사례 기반 한미 핵추진 잠수함 협정 체결 제언",
+            "prior_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
+            "prior_date": "2026-12-30",
+            "days_ago": 2,
+            "similarity": 0.25,
             "evidence_shared": 0,
             "evidence_confirmed": false,
             "progression": "none",
             "progression_kind": "",
+            "window_days": 1,
+            "repeat_streak": 2,
+            "penalty": 4.5,
+            "drop": false,
+            "identity_confirmed": false,
+            "identity_method": "",
+            "story_id_inheritable": false
+          },
+          {
+            "hash": "d841275cc80a55ab",
+            "title": "스텔란티스, 미국 배터리 합작법인 지분 삼성SDI에 8억 1,200만 달러에 매각",
+            "prior_title": "삼성SDI, 스텔란티스 배터리 합작법인 지분 100% 인수 및 ESS 전환 추진",
+            "prior_date": "2026-12-31",
+            "days_ago": 1,
+            "similarity": 0.515,
+            "evidence_shared": 0,
+            "evidence_confirmed": false,
+            "progression": "minor",
+            "progression_kind": "unmarked_prior",
             "window_days": 1,
             "repeat_streak": 1,
             "penalty": 2.5,
@@ -982,31 +968,12 @@
             "story_id_inheritable": false
           },
           {
-            "hash": "466a7d756cfd8fb4",
-            "title": "미국 민주당, 제120대 의회 출범으로 상하원 외교·군사위 지도부 교체",
-            "prior_title": "미국 120대 의회 출범 앞두고 외교·군사위 등 상임위 지도부 개편",
-            "prior_date": "2026-12-26",
-            "days_ago": 5,
-            "similarity": 0.643,
-            "evidence_shared": 0,
-            "evidence_confirmed": false,
-            "progression": "none",
-            "progression_kind": "",
-            "window_days": 7,
-            "repeat_streak": 1,
-            "penalty": 5.0,
-            "drop": false,
-            "identity_confirmed": false,
-            "identity_method": "",
-            "story_id_inheritable": false
-          },
-          {
-            "hash": "c73300be65d7fa1a",
-            "title": "러시아 국영 원자력기업 로사톰, 튀르키예 아쿠유 1호기 물리적 가동 착수",
-            "prior_title": "러시아 로스아톰, 튀르키예 아쿠유 원전 1호기 물리적 가동 개시",
-            "prior_date": "2026-12-29",
-            "days_ago": 2,
-            "similarity": 0.714,
+            "hash": "89515f668bb3ff50",
+            "title": "삼성SDI, 스텔란티스 합작법인 지분 전량 인수…AI 에너지 인프라 전환",
+            "prior_title": "삼성SDI, 스텔란티스 배터리 합작법인 지분 100% 인수 및 ESS 전환 추진",
+            "prior_date": "2026-12-31",
+            "days_ago": 1,
+            "similarity": 0.645,
             "evidence_shared": 0,
             "evidence_confirmed": false,
             "progression": "none",
@@ -1021,12 +988,12 @@
           }
         ],
         "recheck": {
-          "checked": 86,
+          "checked": 80,
           "matched": 9,
           "by_progression": {
             "material": 0,
-            "minor": 1,
-            "none": 8
+            "minor": 3,
+            "none": 6
           },
           "evidence_confirmed": 0,
           "evidence_overlapping": 0
@@ -1036,19 +1003,34 @@
   },
   "dropped_duplicates": [
     {
-      "hash": "3afda02211b93ee9",
-      "dup_of": "7cab067dd6a75887",
-      "title": "민간 석탄발전 4사, '2040 탈석탄 로드맵' 조기 폐지에 손실 보전 요구"
+      "hash": "9fddf9c10d6eb779",
+      "dup_of": "7cb4f34ffc1591e4",
+      "title": "정부, 국가전략기술 '수소' 분야를 소형모듈원자로 포함한 '미래형 에너지'로 확대 개편"
     },
     {
-      "hash": "d72275e0651cc04d",
-      "dup_of": "088d84bcc4c09092",
-      "title": "정부공직자윤리위원회, 양기욱 전 산업부 실장 한국전력 사장 취업 승인"
+      "hash": "dd001ddbf7104ac5",
+      "dup_of": "ae3ada4bcc242ccb",
+      "title": "조주홍 영덕군수, 대형원전 후보부지 선정 바탕 청정에너지 중심 도시 도약 추진"
+    },
+    {
+      "hash": "0d66d5b9c5b03ccb",
+      "dup_of": "0db2867ec8154622",
+      "title": "배경훈 과기정통부 장관, 경수형 SMR 상용화 및 7대 SEED 프로젝트 추진"
     },
     {
       "hash": "4d8befc960d519ca",
       "dup_of": "72d79a01ee012750",
       "title": "국가인권위원회, 과기부·기후부에 AI 데이터센터 주민 의견 수렴 및 환경평가 권고"
+    },
+    {
+      "hash": "b85b612922f4900e",
+      "dup_of": "4192f9ffb5ff9886",
+      "title": "산업통상부, 4월 1일부터 산업용 지역별 차등 전기요금제 시행"
+    },
+    {
+      "hash": "d7cef78e350ac621",
+      "dup_of": "3fe89c1fd4b9448b",
+      "title": "국토교통부, 제3차 고속도로 건설계획에 영덕~울진 구간 신규사업 반영"
     },
     {
       "hash": "05c8d9579c62056f",
@@ -1061,9 +1043,9 @@
       "title": "정부, 2040년까지 석탄발전소 60기 폐지 로드맵 공개…안보전원 지정 논란"
     },
     {
-      "hash": "9e1616145d6fa9bc",
-      "dup_of": "bf61898158c6a2da",
-      "title": "경상남도, 2026년 SMR 특별법 제정 등 주요 도정 성과 발표"
+      "hash": "1966ab0136c57eeb",
+      "dup_of": "3fe89c1fd4b9448b",
+      "title": "국토교통부, 울진 연결 영덕~울진 고속도로 신규사업 반영 등 광역교통망 확충"
     },
     {
       "hash": "28731b4ebe638d93",
@@ -1071,9 +1053,19 @@
       "title": "국토교통부, 제3차 고속도로 건설 계획에 영덕~울진 구간 신규 반영"
     },
     {
-      "hash": "eea2d7d167529876",
-      "dup_of": "7cab067dd6a75887",
-      "title": "민간 석탄발전 4사, 탈석탄 정책 따른 손실 보전 법제화 공식 요구"
+      "hash": "2fd5b8e5a41c7349",
+      "dup_of": "b28a9bbaf61db252",
+      "title": "정부, 2030년까지 154kV 변전소 113개 구축 목표 5.65배 확대"
+    },
+    {
+      "hash": "1f27dd611237eb69",
+      "dup_of": "72d79a01ee012750",
+      "title": "국가인권위원회, AI 데이터센터 확충에 따른 환경 부담 방지 법률 개정 권고"
+    },
+    {
+      "hash": "4ec62496d93fc2bd",
+      "dup_of": "ae3ada4bcc242ccb",
+      "title": "조주홍 영덕군수, 대형원전 후보부지 확정 기반 청정에너지 도시 도약 선언"
     },
     {
       "hash": "a643c1beec46d671",
@@ -1091,9 +1083,9 @@
       "title": "울진군, 신한울 4호기 연계 2030년까지 2만 3천 명 고용 목표 수립"
     },
     {
-      "hash": "2fd5b8e5a41c7349",
-      "dup_of": "b28a9bbaf61db252",
-      "title": "정부, 2030년까지 154kV 변전소 113개 구축 목표 5.65배 확대"
+      "hash": "d204b6c98f25f27b",
+      "dup_of": "ff063acca19eaa58",
+      "title": "정부, 미국에 핵잠수함 연료용 저농축 우라늄 잉곳 공급 요청"
     },
     {
       "hash": "2d7a35a1db8b2dfc",
@@ -1101,9 +1093,14 @@
       "title": "경상북도, 영덕 신규 대형원전 2기 유치 등 2027년 도정 방향 발표"
     },
     {
-      "hash": "890f108f5db6f983",
-      "dup_of": "bf61898158c6a2da",
-      "title": "경남도, 2026년 SMR 특별법 제정 및 국가전략기술 지정 성과 발표"
+      "hash": "dc1c7ba3c7f3ba26",
+      "dup_of": "ace1d9871a18ba47",
+      "title": "과기정통부·산업부, 외국인 투자자 대상 '2026 한국 데이터센터 투자 가이드북' 발간"
+    },
+    {
+      "hash": "74cb5683a7472d73",
+      "dup_of": "e5b49f8c8e96e32d",
+      "title": "대우건설, 6500억원 규모 북천안 AI 데이터센터 신축공사 수주"
     },
     {
       "hash": "39fa0277f3cc156f",
@@ -1116,14 +1113,9 @@
       "title": "국토교통부, 울진 포함 영덕~울진 고속도로 신규사업 반영"
     },
     {
-      "hash": "74cb5683a7472d73",
-      "dup_of": "e5b49f8c8e96e32d",
-      "title": "대우건설, 6500억원 규모 북천안 AI 데이터센터 신축공사 수주"
-    },
-    {
-      "hash": "b489de19f0c32bed",
-      "dup_of": "651fbb70cd104b19",
-      "title": "정부, 내년 핵추진잠수함 상세설계 및 건조 진입 추진…미국과 연료 협의 주력"
+      "hash": "4ddf8c13558bbb53",
+      "dup_of": "6aae2d3058c4427b",
+      "title": "정부, 2027년부터 SMR 설계 사전검토제 및 수열에너지 범위 확대 시행"
     },
     {
       "hash": "255f7e1c74c3e1e4",
@@ -1132,13 +1124,28 @@
     },
     {
       "hash": "bccd7d3f5166b8ff",
-      "dup_of": "0626a3e347af2128",
+      "dup_of": "baf7c7e716134d8a",
       "title": "울진군, 신한울 3·4호기 건설과 원자력수소 산단 통해 인구 소멸 대응"
     },
     {
-      "hash": "d204b6c98f25f27b",
-      "dup_of": "ff063acca19eaa58",
-      "title": "정부, 미국에 핵잠수함 연료용 저농축 우라늄 잉곳 공급 요청"
+      "hash": "35ea3a9d2272124c",
+      "dup_of": "a572cd9ff333dfbe",
+      "title": "전남 영광군, 원전 소재 지방정부와 연대해 지역자원시설세 인상 추진"
+    },
+    {
+      "hash": "a6dc3b0d52ad654d",
+      "dup_of": "99815d67fadce485",
+      "title": "정부, 2027년 AI 데이터센터 특별법 시행 및 전력계통영향평가 면제"
+    },
+    {
+      "hash": "d78f9fc71c87a18f",
+      "dup_of": "0e3f48d6f2611440",
+      "title": "정부, 내년부터 SMR·MMR 기술 국가전략기술 세액공제 대상에 포함"
+    },
+    {
+      "hash": "ba1a3282f4e39262",
+      "dup_of": "b95352a79b5e42a8",
+      "title": "BS한양·남부발전, 전남 고흥 96MW BESS 준공 및 상업운전 개시"
     },
     {
       "hash": "17cbb912b908e870",
@@ -1146,24 +1153,29 @@
       "title": "대우건설, 충남 천안에 6500억원 규모 북천안 AI 데이터센터 신축공사 수주"
     },
     {
+      "hash": "d356381a917697bc",
+      "dup_of": "1dc84b29af507d15",
+      "title": "정기선 HD현대 회장, 2027년 신년사서 SMR 등 차세대 에너지 사업 강조"
+    },
+    {
+      "hash": "014a273a5af28729",
+      "dup_of": "f21415d9936ae08c",
+      "title": "한국수력원자력 김회천 사장, 포천양수발전소 현장 안전점검 실시"
+    },
+    {
       "hash": "d38a8c9ee52960eb",
       "dup_of": "87b9cee979fe40a5",
       "title": "한국수력원자력, 제2기 안전이음단 발대식 개최…고경력 인력 현장 안전관리 확대"
     },
     {
-      "hash": "e129c23bfe76dbaa",
-      "dup_of": "8d5f83ae0b4886de",
-      "title": "정부, 2027년 4월 산업용 지역별 전기요금제 및 도매시장 가격제 시행"
+      "hash": "c4612b207c76dc2b",
+      "dup_of": "bddf907d263f9f2b",
+      "title": "정부, 비수도권 AI 데이터센터 전력계통영향평가 면제 추진"
     },
     {
-      "hash": "4771c8aed4b8ada7",
-      "dup_of": "6e4965910baaba85",
-      "title": "정부, 원안위 등 20개 중앙행정기관 세종 이전 추진…임대주택 3000가구 공급"
-    },
-    {
-      "hash": "20b927b1216b0525",
-      "dup_of": "8dd6945489898707",
-      "title": "양기욱 전 산업부 실장, 한전 사장 취업심사 통과로 인선 급물살"
+      "hash": "e0bd688e51c3d08d",
+      "dup_of": "a572cd9ff333dfbe",
+      "title": "장세일 영광군수, 농어촌 기본소득 및 원전 소재지 자원시설세 인상 연대 추진"
     },
     {
       "hash": "25a4ac0c3f2e05d9",
@@ -1172,7 +1184,7 @@
     },
     {
       "hash": "776b73e3029c8693",
-      "dup_of": "0626a3e347af2128",
+      "dup_of": "baf7c7e716134d8a",
       "title": "울진군, 신한울 3·4호기 연계 일자리 대책 포함 2030 종합계획 수립"
     },
     {
@@ -1196,6 +1208,11 @@
       "title": "원전 공론화위, 2040년 원전 발전 비중 30~50% 권고안 제시"
     },
     {
+      "hash": "593f3bde74b59e44",
+      "dup_of": "25f1e037c3b7df8d",
+      "title": "문주현 단국대 교수, 제39대 한국원자력학회장 취임"
+    },
+    {
       "hash": "9ef8df02fafcdca8",
       "dup_of": "4c4ba82d8e1f62cd",
       "title": "산업통상부, 차세대 원자로 냉각시스템 포함 10대 초격차 후보기술 확정"
@@ -1216,9 +1233,24 @@
       "title": "한국수력원자력, 제2기 안전이음단 발대식 개최해 현장 안전 강화"
     },
     {
+      "hash": "13e0f6c147d66328",
+      "dup_of": "e42462e7a846e52b",
+      "title": "제12차 전력수급기본계획 앞둔 원전 공론화, 시민 숙의 과정의 의의"
+    },
+    {
       "hash": "2d76500696b32512",
       "dup_of": "4c891d51e17deba6",
       "title": "월성원자력본부, 2026년 제4차 원전소통위원회 개최해 지역 상생 방안 논의"
+    },
+    {
+      "hash": "8dd6945489898707",
+      "dup_of": "20b927b1216b0525",
+      "title": "양기욱 전 산업부 산업자원안보실장, 한전 사장 취업심사 통과"
+    },
+    {
+      "hash": "43bae47110523181",
+      "dup_of": "f3f65cd67d25f5db",
+      "title": "한국전기산업진흥회, 2027년 전기산업 수출 215억 2000만 달러 전망"
     },
     {
       "hash": "dda284ff363dbe69",
@@ -1226,14 +1258,14 @@
       "title": "비에이치아이, 신한울 3·4호기 계약 및 MMR 협력 등 성과 발표"
     },
     {
+      "hash": "e5ffdedbeb081aea",
+      "dup_of": "f21415d9936ae08c",
+      "title": "김회천 한국수력원자력 사장, 포천양수발전소 건설현장 동절기 안전점검"
+    },
+    {
       "hash": "78cbcbe5154be5d5",
       "dup_of": "7972879876f57f1c",
       "title": "한국수력원자력, 경주시에 이웃돕기 성금 1억 원 기탁"
-    },
-    {
-      "hash": "8316e17359b0b41f",
-      "dup_of": "e940afd272891913",
-      "title": "원자력안전위원회, 원자력안전 규제지침 신설안 보고"
     },
     {
       "hash": "fd425492ad2483a9",
@@ -1251,9 +1283,9 @@
       "title": "정부, 2030년까지 154㎸ 변전소 113곳 건설…전력망 확충 가속화"
     },
     {
-      "hash": "651bad6a4e4c607e",
-      "dup_of": "87d2ced764b09911",
-      "title": "코람코 컨소시엄, 4조원 규모 춘천 AI데이터센터 입주협약 대상자 선정"
+      "hash": "f9ce2db568d59018",
+      "dup_of": "d0d3d111854172b8",
+      "title": "한수원 월성본부, 제4차 원전소통위원회 개최해 지역 상생 성과 공유"
     },
     {
       "hash": "70f1d7c78b4ae16e",
@@ -1261,19 +1293,19 @@
       "title": "한국원자력연구원, 출연연 최초 온프레미스 AI 에이전트 포털 구축"
     },
     {
-      "hash": "f7e7c84f2cc4c8ac",
-      "dup_of": "088d84bcc4c09092",
-      "title": "양기욱 전 산업부 실장, 한국전력 사장 사실상 내정"
+      "hash": "b2feba36c4da43fd",
+      "dup_of": "1dc84b29af507d15",
+      "title": "정기선 HD현대 회장, 2027년 신년사서 SMR 등 차세대 에너지 사업 강조"
+    },
+    {
+      "hash": "315f9fc39354ca20",
+      "dup_of": "25f1e037c3b7df8d",
+      "title": "문주현 단국대 교수, 제39대 한국원자력학회장 취임"
     },
     {
       "hash": "80d5c66ea31c3863",
       "dup_of": "4c4ba82d8e1f62cd",
       "title": "산업부, 차세대 원자로용 통합 냉각시스템 등 중견기업 10대 초격차 기술 확정"
-    },
-    {
-      "hash": "b586c581a3ab16d1",
-      "dup_of": "1c4e3c3c908aba0e",
-      "title": "정부, 제2차 공공기관 지방이전 계획 발표…경북에 한국원자력안전재단 등 배치"
     },
     {
       "hash": "6ec18718bd4452ed",
@@ -1286,6 +1318,16 @@
       "title": "새울원자력본부, 2025년 마지막 원전소통위원회 개최해 현황 공유"
     },
     {
+      "hash": "78122516570859fc",
+      "dup_of": "5d67f30e35e242c9",
+      "title": "기후에너지환경부, 제1차 전력수급기본계획 수립 지연"
+    },
+    {
+      "hash": "4772dbd719e22a7e",
+      "dup_of": "5baf573f9885f762",
+      "title": "김천시, 공공기관 이전 관련 산림·원자력 기관 분산배치 우려 표명"
+    },
+    {
       "hash": "fd495986dc4fc0ea",
       "dup_of": "d0d3d111854172b8",
       "title": "한수원 월성원자력본부, 제4차 원전소통위원회 개최해 지역 상생 및 건강지원 성과 점검"
@@ -1294,11 +1336,6 @@
       "hash": "ccdda7739895c5f2",
       "dup_of": "2a41288348e11209",
       "title": "한국원자력연구원, 온프레미스 기반 원자력 전문 AI 에이전트 포털 도입"
-    },
-    {
-      "hash": "f6cae10ffb502b89",
-      "dup_of": "baf7c7e716134d8a",
-      "title": "현대제철, R&D 조직 재편…신한울 3·4호기 및 SMR 격납용기용 소재 공급 등 에너지 분야 다각화"
     },
     {
       "hash": "ab7156e1601377c3",
@@ -1312,13 +1349,13 @@
     },
     {
       "hash": "086252a60423bafd",
-      "dup_of": "315f9fc39354ca20",
+      "dup_of": "25f1e037c3b7df8d",
       "title": "제39대 한국원자력학회장에 문주현 단국대 교수 취임"
     },
     {
-      "hash": "248919ccc7d82999",
-      "dup_of": "5e78c99240583d1d",
-      "title": "대신증권, 제12차 전기본 원전 증설 규모 시장 기대치 상회 전망"
+      "hash": "965cf5ccf59f3915",
+      "dup_of": "0762622dbe112b05",
+      "title": "2027년 국내 산업계, AI 인프라 투자와 반도체·전력기기 성장에 집중"
     },
     {
       "hash": "a35edfbcebc2c0b6",
@@ -1326,9 +1363,9 @@
       "title": "월성원자력본부, 2026년 제4차 원전소통위원회 개최해 현안 공유"
     },
     {
-      "hash": "027c559e5bb90090",
-      "dup_of": "46cc8e90ddb85e5a",
-      "title": "올해 1~11월 국내 기업 해외건설 수주액 265억달러 기록해 전년 대비 40.6% 감소"
+      "hash": "263095903d1e68be",
+      "dup_of": "f3f65cd67d25f5db",
+      "title": "한국전기산업진흥회, 2027년 전력기기 수출액 215억 달러 전망"
     },
     {
       "hash": "087a9fb7bc4d503f",
@@ -1356,14 +1393,9 @@
       "title": "용인 반도체 클러스터 전력 및 용수 공급 체계 점검"
     },
     {
-      "hash": "9cb2e2aa3178b105",
-      "dup_of": "6d86e1363bf19a4b",
-      "title": "과기정통부 등, 제16회 원자력 안전 및 진흥의 날 기념식서 김한곤 i-SMR 사업단장 포상"
-    },
-    {
-      "hash": "93916292b91bfd21",
-      "dup_of": "4c4ba82d8e1f62cd",
-      "title": "산업통상부, 차세대 원자로 냉각시스템 등 중견기업 10대 날개 프로젝트 후보기술 확정"
+      "hash": "dd0b037498c3fb58",
+      "dup_of": "2f27a611b3273510",
+      "title": "정부, 반도체·AI 데이터센터·피지컬 AI 육성 ‘3대 메가프로젝트’ 본격 추진"
     },
     {
       "hash": "1a591231c93f6147",
@@ -1371,14 +1403,14 @@
       "title": "산업용 전기요금 인하 타당성 논란 및 한전 수입 감소 우려"
     },
     {
+      "hash": "01bbc6802fe111f0",
+      "dup_of": "9b529ec3ef316ce6",
+      "title": "기후에너지환경부, 태양광 보급 및 송전망 전담 조직 신설"
+    },
+    {
       "hash": "60d167b5af408b2b",
       "dup_of": "4c891d51e17deba6",
       "title": "새울원자력본부, 제4차 원전소통위원회 개최해 운영 및 공정 현황 공유"
-    },
-    {
-      "hash": "34f3ce9bb25db805",
-      "dup_of": "7de70194a02bc678",
-      "title": "대한상의, 2027년 산업기상도 발표…배터리·조선 '대체로 맑음'"
     },
     {
       "hash": "d32636f6da620738",
@@ -1401,38 +1433,18 @@
       "title": "전력거래소, 이번 주 최대 전력수요 87.7GW 전망 및 안정적 수급 예상"
     },
     {
-      "hash": "4772dbd719e22a7e",
-      "dup_of": "5baf573f9885f762",
-      "title": "김천시, 공공기관 이전 관련 산림·원자력 기관 분산배치 우려 표명"
-    },
-    {
       "hash": "d29a5f7d68c435bc",
       "dup_of": "b3ebcf262d8483a2",
       "title": "BNK경영연구원, 내년 동남권 경제성장률 2.7% 전망… 조선·기계 회복 견인"
     },
     {
-      "hash": "cb7b070d5761469e",
-      "dup_of": "1ce7dd1b548104ce",
-      "title": "대신증권, 한전KPS 투자의견 유지…신규 원전 및 계속운전으로 실적 회복 전망"
-    },
-    {
-      "hash": "01bbc6802fe111f0",
-      "dup_of": "9b529ec3ef316ce6",
-      "title": "기후에너지환경부, 태양광 보급 및 송전망 전담 조직 신설"
-    },
-    {
-      "hash": "11c774c18fa39e2c",
-      "dup_of": "0da521a04f6eefbf",
-      "title": "S&P, 한국수력원자력 독자신용등급 'BBB'로 8년 만에 상향"
-    },
-    {
       "hash": "08b0e96577bbc0a8",
-      "dup_of": "0da521a04f6eefbf",
+      "dup_of": "11c774c18fa39e2c",
       "title": "S&P, 한국수력원자력 독자신용등급 8년 만에 'BBB'로 상향"
     },
     {
       "hash": "93f92031e7be6fd7",
-      "dup_of": "0da521a04f6eefbf",
+      "dup_of": "11c774c18fa39e2c",
       "title": "한국수력원자력, S&P 독자신용등급 8년 만에 'BBB'로 상향"
     },
     {
@@ -1441,44 +1453,49 @@
       "title": "BNK경영연구원, 내년 동남권 경제성장률 2.7% 전망…해외 원전 수요 호재 꼽아"
     },
     {
+      "hash": "ee34a9fa096bf85c",
+      "dup_of": "f21415d9936ae08c",
+      "title": "한수원 김회천 사장, 포천양수 건설현장 방문…동절기 안전관리 점검"
+    },
+    {
+      "hash": "8d2fdc2d92375ac2",
+      "dup_of": "d5e4cabb47c78fe5",
+      "title": "새해 3GW 규모 발전설비 가동 채비…전력수급 안정에 힘 보탠다"
+    },
+    {
       "hash": "72cf6b21c6d8c2a1",
       "dup_of": "9db9bdd96c73ae02",
       "title": "[시선집중] 김성환 \"가정용 전기요금 인상? 아직까지 계획 없어...검토도..."
     },
     {
       "hash": "2b1268efa6084aeb",
-      "dup_of": "315f9fc39354ca20",
+      "dup_of": "25f1e037c3b7df8d",
       "title": "한국원자력학회 신임 회장에 문주현 단국대 교수"
     },
     {
-      "hash": "338e8003ff4a8595",
-      "dup_of": "31d36528a25e2bab",
-      "title": "최혁진 의원 “과방위 소관 35곳 중 18곳, 중증장애인생산품 미달”"
+      "hash": "0e3f48d6f2611440",
+      "dup_of": "7cb4f34ffc1591e4",
+      "title": "정부, 2027년부터 소형모듈원자로(SMR) 기술을 국가전략기술 세액공제 범위에 포함"
     },
     {
-      "hash": "2d1563da73f0a565",
-      "dup_of": "7cab067dd6a75887",
-      "title": "민간 석탄발전 4사, 조기폐지 손실보전 법제화 등 기후에너지환경부에 공동 요구"
-    },
-    {
-      "hash": "651fbb70cd104b19",
-      "dup_of": "7571848eece8443a",
-      "title": "정부, 핵추진잠수함 연료 확보 위해 미국과 상호방위협정 신속 협의 추진"
-    },
-    {
-      "hash": "a6d682de2bc2615f",
-      "dup_of": "a1cd104ec833ea0f",
-      "title": "미국 NRG 에너지, 텍사스 AI 데이터센터와 15년 전력 공급 계약 체결"
-    },
-    {
-      "hash": "875dd3f9eb8e6782",
-      "dup_of": "dd1ab5d28302875e",
-      "title": "삼성SDI, 스텔란티스 북미 배터리 합작법인 지분 인수…ESS 사업 집중"
+      "hash": "e06e58838e8ca3be",
+      "dup_of": "93cacf6c272e8a88",
+      "title": "과학기술정보통신부, 4.6조원 규모 프론티어AI 개발 사업 추진계획 발표"
     },
     {
       "hash": "7f84a9d1f9037506",
       "dup_of": "af0a595784a18535",
       "title": "미국 의회조사국, 대미 투자 지연 및 규제 이유로 한미관계 긴장 평가"
+    },
+    {
+      "hash": "ff3e1388dc18ebda",
+      "dup_of": "a5d3256ed3119653",
+      "title": "글로벌 소형모듈원전 개발사, 경제성 확보 위해 원자로 대형화 추진"
+    },
+    {
+      "hash": "d9e75a63dfe8a399",
+      "dup_of": "8bcc473e2e821d35",
+      "title": "칠레 올해 구리 생산량 23년 만에 최저…전력망 및 데이터센터 구축 차질 우려"
     },
     {
       "hash": "c73300be65d7fa1a",
@@ -1489,108 +1506,57 @@
       "hash": "9e7705788ab13877",
       "dup_of": "e838a66668d2ff49",
       "title": "골드만삭스, 내년 미국 AI 데이터센터 투자 확대 전망"
-    },
-    {
-      "hash": "5f0586627ee2fd1f",
-      "dup_of": "2d719123ee2e078c",
-      "title": "S&P글로벌, 2040년 세계 구리 공급 부족량 1000만t 전망"
-    },
-    {
-      "hash": "c746b35727d3316a",
-      "dup_of": "06f1bc0862033f41",
-      "title": "러시아 로사톰, 튀르키예 아쿠유 원자력발전소 시운전 개시"
-    },
-    {
-      "hash": "6ef9f2694019e67e",
-      "dup_of": "c8e30945478be74c",
-      "title": "미국 에너지부, 연방전력법 제202조(c)에 따른 비상 전력 명령 97건 발동"
     }
   ],
   "prune_hashes": [
-    "06e6d1b730ef1327",
-    "07f199b0bb929140",
-    "088d84bcc4c09092",
-    "0b9942fa5eab589a",
-    "0d699fd2c82de8ef",
-    "0e39ef5049958f02",
-    "19756c22f85370fd",
-    "1b6a7e320cb26a43",
-    "1bb3376063f45d21",
-    "2a6728f903d7c377",
-    "2aa361829b83324b",
-    "2d1563da73f0a565",
-    "366299d84a89c8f5",
-    "382a72d21b7dc998",
-    "3afda02211b93ee9",
-    "4667154bef826794",
-    "46a27221fbe148de",
-    "48785bb4a857b314",
-    "545e8c327d6c275a",
-    "5730d9ddf1abf66c",
-    "6333645faa831fa9",
-    "638e9f33f857a716",
-    "6438bc43f37109d5",
-    "651fbb70cd104b19",
-    "6ef9f2694019e67e",
-    "7013c06eb125fe6b",
-    "70863270b6a5f35c",
-    "7571848eece8443a",
-    "7cab067dd6a75887",
-    "814a37104d99d650",
-    "82d1f0e0071a7dae",
-    "82f32811225d5d50",
-    "849ef20842f0a826",
-    "849f352b6db37847",
-    "875dd3f9eb8e6782",
-    "875eda21f7bd8cc7",
-    "890f108f5db6f983",
-    "911655ef72835c0b",
-    "927f1abfb3b9b83b",
-    "985d46814bdc9f7f",
-    "9a51dc3ddd764c9e",
-    "9e1616145d6fa9bc",
-    "9fe86f0f34eff2b5",
-    "a1cd104ec833ea0f",
-    "a2b4d58d1eb26be8",
-    "a3824eff150a7009",
-    "a40535438a901d39",
-    "a47c376249505fdb",
-    "a6d682de2bc2615f",
-    "a6e0bb03c6296e11",
-    "b404cac7e2107276",
-    "bf61898158c6a2da",
-    "bfd064223db48347",
-    "c80cbf5e4f3c2f40",
-    "c8617d51cc9e1e07",
-    "c8c66ac3ad287ed7",
-    "c8e30945478be74c",
-    "c909ef86c5f62095",
-    "d5d48523d3872b7b",
-    "d677c5b50b2f46b7",
-    "d72275e0651cc04d",
-    "d7d3be06ad37340e",
-    "d8ff3c35e41ab355",
-    "dd1ab5d28302875e",
-    "dd1e96feac06da7a",
-    "e2fbf585bd41a1a6",
-    "ec0b79113fc3d362",
-    "eea2d7d167529876",
-    "eea71fd28ac5e36d",
-    "efe72b1d1e01fe76",
-    "f7e7c84f2cc4c8ac",
-    "fb2b7e25402e7560",
-    "fca8046648b3c7c6"
-  ],
-  "cards": {
-    "date": "2026-12-31",
-    "sent_at": "2026-12-31T08:56:59.145672+09:00",
-    "count": 5,
-    "message_ids": [
-      2207,
-      2208,
-      2209,
-      2210,
-      2211
-    ]
-  }
+    "0132f8bb477ec342",
+    "0e3f48d6f2611440",
+    "11c748acf4db98a8",
+    "20f76d1ba4d09a68",
+    "236129cf5ac734bf",
+    "2c8cdd21a4d2e729",
+    "2d6fce43773bf917",
+    "325789866027cbf0",
+    "35ea3a9d2272124c",
+    "3fc71e0444aeaad3",
+    "4123cda8ff15fcce",
+    "43feac272ff7f6d1",
+    "45431d619b0391bf",
+    "47252b25c071dc97",
+    "4ec62496d93fc2bd",
+    "58e7daa37a48df8d",
+    "59e0dfea74bfd860",
+    "5a02be103aaee1ce",
+    "5d67f30e35e242c9",
+    "7412c2ea838f81e6",
+    "75a8a841a3cda809",
+    "75d51e17f64b634b",
+    "78122516570859fc",
+    "799b33527a5f17f1",
+    "7c684aced5535842",
+    "7cb4f34ffc1591e4",
+    "7f84a9d1f9037506",
+    "93cacf6c272e8a88",
+    "9453f97d773cc018",
+    "99e438b1c95e17d0",
+    "9aaecbce05320ebe",
+    "9fddf9c10d6eb779",
+    "a572cd9ff333dfbe",
+    "a7bfc20bcaa7b6a9",
+    "ace1d9871a18ba47",
+    "ae3ada4bcc242ccb",
+    "af0a595784a18535",
+    "c3243879ba98f12f",
+    "ccd3151a10149b78",
+    "dc1c7ba3c7f3ba26",
+    "dd001ddbf7104ac5",
+    "dd4f630e12c1d6dc",
+    "e06e58838e8ca3be",
+    "e0bd688e51c3d08d",
+    "e1837796959ed671",
+    "e23dee078c163bff",
+    "eb63a3804016505f",
+    "f6045cb05cc38841",
+    "fd6badb6a13f3ec7"
+  ]
 }
