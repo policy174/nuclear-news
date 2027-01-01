@@ -11502,6 +11502,16 @@
       "right_title": "현대건설, 美 SMR 개발사 FANCO와 5년 기본계약",
       "same_event": false
     },
+    "050a51b3312cbf07--18258e6cad82b1fb": {
+      "embedding_similarity": 0.8682,
+      "left_title": "미 에너지부, 테네시주 컴벌랜드 석탄화력발전소 폐쇄 유예 비상명령 발동",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 발전소 및 지역이 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "미 에너지부, 미국령 버진아일랜드 전력망 신뢰성 강화 긴급명령 발동",
+      "same_event": false
+    },
     "050a51b3312cbf07--6ef9f2694019e67e": {
       "embedding_similarity": 0.851,
       "left_title": "미 에너지부, 테네시주 컴벌랜드 석탄화력발전소 폐쇄 유예 비상명령 발동",
@@ -21890,6 +21900,16 @@
       "reason": "무역협회장 발언과 전력기기 기업 투자",
       "reviewed_at": "2026-12-30T23:04:47.530886+00:00",
       "right_title": "HD현대일렉트릭, 청주 배전캠퍼스 2단계 증설에 1980억 원 투자",
+      "same_event": false
+    },
+    "08ec696bb9fc1551--43bae47110523181": {
+      "embedding_similarity": 0.8693,
+      "left_title": "윤진식 무역협회 회장, 민간 통상외교와 AI 기반 수출 성장세 유지 강조",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기관의 발언 및 전망",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "한국전기산업진흥회, 2027년 전기산업 수출 215억 2000만 달러 전망",
       "same_event": false
     },
     "08ec696bb9fc1551--4596bd5e174013b0": {
@@ -34062,6 +34082,26 @@
       "right_title": "산업통상부 장관, 원전 등 전략 품목 육성 및 대미 투자 후속조치 추진",
       "same_event": false
     },
+    "0daefb3a9c8d4906--c2f97abfa39e04ed": {
+      "embedding_similarity": 0.8462,
+      "left_title": "정부, 200조 넘은 한전 부채 해소 위해 내년 주택용 전기요금 인상 검토",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기요금 인상 검토와 언론사의 신년 기획으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "전기신문, 신년기획 ‘K-에너지 리부트’ 통해 전력 인프라와 시장 개편 과제 진단",
+      "same_event": false
+    },
+    "0db2867ec8154622--6e511199b11aaca3": {
+      "embedding_similarity": 0.8577,
+      "left_title": "과기정통부, 2028년 i-SMR 표준설계 완료 및 글로벌 공급망 주도 선언",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "i-SMR 표준설계와 7대 SEED 프로젝트 추진으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "과기정통부, 경수형 SMR 상용화 및 핵융합 전력 생산 등 7대 SEED 프로젝트 추진",
+      "same_event": false
+    },
     "0db68d51b789ba06--0ed85cc5401abf5a": {
       "embedding_similarity": 0.8571,
       "left_title": "주한 체코 대사, 두코바니 원전 프로젝트를 양국 파트너십의 상징으로 강조",
@@ -36982,6 +37022,16 @@
       "right_title": "김성환 기후장관 “내년 1월 초·중순 12차 전기본 정부안 확정…원전 공론화 결과 반영”",
       "same_event": false
     },
+    "0f80c2dfe2c64572--5d67f30e35e242c9": {
+      "embedding_similarity": 0.8741,
+      "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "제12차 전력수급기본계획 수립에 대한 동일 보도",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
+      "same_event": true
+    },
     "0f80c2dfe2c64572--5edec3aed9034230": {
       "embedding_similarity": 0.8695,
       "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
@@ -37020,6 +37070,16 @@
       "reason": "12차 대체전원과 영흥화력 준공 상이",
       "reviewed_at": "2026-12-20T22:32:15.209858+00:00",
       "right_title": "남동발전 영흥화력, 5년 만에 탈황설비 준공…11차 전기본 LNG 대체 계획",
+      "same_event": false
+    },
+    "0f80c2dfe2c64572--6b2440a53c21459b": {
+      "embedding_similarity": 0.8522,
+      "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 전기본 대책과 연구원의 시나리오 분석으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "에너지경제연구원, 2050년 탄소중립 이행경로 시나리오 분석 결과 발표",
       "same_event": false
     },
     "0f80c2dfe2c64572--6d839a6267859ae3": {
@@ -55722,6 +55782,16 @@
       "right_title": "월성 2·3·4호기 계속운전 허가 신청에 찬반 갈등 격화",
       "same_event": false
     },
+    "17df4fdc8c3b01a8--d7d3be06ad37340e": {
+      "embedding_similarity": 0.8686,
+      "left_title": "중국, 장쑤성 쉬웨이 하이브리드 원전 두 번째 화룽 1호 원자로 핵섬 기초콘크리트 타설",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 원전 및 건설 단계가 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "중국 국가전력투자공사, 바이룽 원전 2호기 원자로 건물 철제 격납용기 하부 헤드 인프라 설치 완료",
+      "same_event": false
+    },
     "17df4fdc8c3b01a8--fefc09f09d644a55": {
       "embedding_similarity": 0.8787,
       "left_title": "중국 장쑤성 쉬웨이 원전 1단계 3개 호기 동시 건설 본격화",
@@ -56369,6 +56439,16 @@
       "prompt_version": 1,
       "reason": "괌과 버진아일랜드로 발동 대상 다름",
       "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "미 에너지부, 미국령 버진아일랜드 전력망 신뢰성 강화 긴급명령 발동",
+      "same_event": false
+    },
+    "18258e6cad82b1fb--e330e200d1a6871a": {
+      "embedding_similarity": 0.8659,
+      "left_title": "미국 에너지부, 콜로라도주 크레이그 석탄화력발전소 1호기 가동 유지 비상명령 발동",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "대상 지역 및 비상명령 사안이 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
       "right_title": "미 에너지부, 미국령 버진아일랜드 전력망 신뢰성 강화 긴급명령 발동",
       "same_event": false
     },
@@ -66822,6 +66902,16 @@
       "right_title": "한·미, 대북 정보공유 제한 해소 계기로 핵추진잠수함 및 농축·재처리 후속 협의 재개",
       "same_event": false
     },
+    "1c48fd58c29b3f2a--7571848eece8443a": {
+      "embedding_similarity": 0.8661,
+      "left_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "연료봉 제조 추진과 한미 협의 재개",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "한·미, 대북 정보공유 제한 해소 계기로 핵추진잠수함 및 농축·재처리 후속 협의 재개",
+      "same_event": false
+    },
     "1c52c317975f62f2--23d4e6473134bc53": {
       "embedding_similarity": 0.8931,
       "left_title": "정부, 한국형 핵잠수함 내년 계약 체결 및 2030년대 중반 진수 추진",
@@ -76402,6 +76492,16 @@
       "right_title": "과학기술정보통신부, 내년 SMR 포함 7대 SEED 예산 1조3000억원 편성",
       "same_event": false
     },
+    "207c50f06231c328--a1cd104ec833ea0f": {
+      "embedding_similarity": 0.8678,
+      "left_title": "미국 NRG 에너지, 텍사스주에 AI 데이터센터 전용 1.2GW 가스발전소 건설",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 건설 건과 업계 전반 동향",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "미국 AI 데이터센터 건설 붐, 자금난·수요 불확실성·규제로 제동",
+      "same_event": false
+    },
     "208050689d9c3bc0--4d2b5122b27a8c3e": {
       "embedding_similarity": 0.8771,
       "left_title": "EU 집행위원회, 체코 두코바니 원전 2기 국가보조금 최종 승인",
@@ -79730,6 +79830,16 @@
       "reason": "서로 다른 기업의 별개 수주 계약",
       "reviewed_at": "2026-12-30T21:12:31.857434+00:00",
       "right_title": "대우건설, 6500억원 규모 충남 천안 북천안 AI 데이터센터 신축공사 수주",
+      "same_event": false
+    },
+    "22a4534a3000d9e7--a6e0bb03c6296e11": {
+      "embedding_similarity": 0.8687,
+      "left_title": "오텍캐리어, 경북 구미 AI 데이터센터 냉동기 1000억원 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 별개 공급/인수 계약",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "스미토모화학, 도레이 구미 분리막 법인 지분 100% 인수 계약 체결",
       "same_event": false
     },
     "22a95c9bfec6508b--c909ef86c5f62095": {
@@ -90152,6 +90262,16 @@
       "right_title": "한수원, 체코 UJV-Rez와 원자력 청정수소 기반 연구 성과 공유회 개최",
       "same_event": false
     },
+    "27316e682ed6ed42--7013c06eb125fe6b": {
+      "embedding_similarity": 0.8693,
+      "left_title": "중국, 미국의 반도체 통제 맞서 AI 데이터센터 변압기 등 공급망 제재 검토",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "중국의 제재 검토와 미국의 수입제한 규정",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "미국 에너지부, 중국산 변압기 및 전력망 핵심 부품 수입 제한 규정안 제시",
+      "same_event": false
+    },
     "274511da46688793--32cf3fdaff8033f0": {
       "embedding_similarity": 0.8684,
       "left_title": "원자력안전위원회, 고리 3·4호기 및 한빛 1·2호기 사고관리계획서 승인",
@@ -95610,6 +95730,16 @@
       "reason": "서로 다른 기업의 별개 수주",
       "reviewed_at": "2026-12-31T13:18:32.721792+00:00",
       "right_title": "HD건설기계, 4분기 미국 AI 데이터센터용 발전 엔진 1조 원 수주 잇달아",
+      "same_event": false
+    },
+    "2a2be1f23ad5437c--42826932a7268ae4": {
+      "embedding_similarity": 0.8833,
+      "left_title": "LS일렉트릭, 블룸에너지향 북미 배전솔루션 누적 수주 5억 달러 돌파",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 기업 수주실적과 그룹 차원의 일반 동향",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "LS그룹, 해저케이블 및 북미 배전 솔루션 확대로 전력 슈퍼사이클 공략",
       "same_event": false
     },
     "2a2be1f23ad5437c--52af6a953c416a23": {
@@ -106370,6 +106500,16 @@
       "reason": "트럼프 발언과 비용 부과 법안으로 다름",
       "reviewed_at": "2026-12-06T15:19:02.179024+00:00",
       "right_title": "미국, 20MW 이상 신규 데이터센터에 발전·송전망 비용 부과 법안 최종 서명",
+      "same_event": false
+    },
+    "2ebe0353a614cefe--e23161a4593749b3": {
+      "embedding_similarity": 0.8684,
+      "left_title": "미국, 20MW 이상 신규 데이터센터에 발전·송전망 비용 부과 법안 최종 서명",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 법안 체결과 한국 기관의 제언",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "국회입법조사처, 대규모 전력수요 시설 전력망 비용 원인자 부담 원칙 법제화 제언",
       "same_event": false
     },
     "2ebe0353a614cefe--e5232024b351ebde": {
@@ -143382,6 +143522,16 @@
       "right_title": "한미, 정상회담 계기로 핵잠·원자력 농축·재처리 실무협의 가속화 추진",
       "same_event": false
     },
+    "3fe4e4009eab9e59--7571848eece8443a": {
+      "embedding_similarity": 0.8661,
+      "left_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "연료봉 제조 추진과 정상회담 실무협의",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "한미, 정상회담 계기로 핵잠·원자력 농축·재처리 실무협의 가속화 추진",
+      "same_event": false
+    },
     "3fe4e4009eab9e59--ac8d4998286ad3dd": {
       "embedding_similarity": 0.8651,
       "left_title": "당정, 한국형 핵잠수함 특별법 합의 및 대통령 직속 컨트롤타워 추진",
@@ -146471,6 +146621,26 @@
       "reviewed_at": "2026-09-13T23:09:42.019375+00:00",
       "right_title": "한빛 2호기 가동 중단, 계속운전 심사 지연으로 인한 전력 공백 및 비용 문제 제기",
       "same_event": true
+    },
+    "42826932a7268ae4--7c978bfc187df2dd": {
+      "embedding_similarity": 0.8544,
+      "left_title": "LS일렉트릭, 미국 블룸에너지와 5억 달러 규모 전력기기 공급 계약 체결",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 기업 공급계약과 그룹 전반의 전략으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "LS그룹, 해저케이블 및 북미 배전 솔루션 확대로 전력 슈퍼사이클 공략",
+      "same_event": false
+    },
+    "42826932a7268ae4--9f4570ca93f616e8": {
+      "embedding_similarity": 0.8837,
+      "left_title": "LS일렉트릭, 블룸에너지 협력으로 북미 데이터센터 누적 수주 5억 달러 달성",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 기업 수주실적과 그룹 차원의 일반 동향",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "LS그룹, 해저케이블 및 북미 배전 솔루션 확대로 전력 슈퍼사이클 공략",
+      "same_event": false
     },
     "4286edb8759f3995--96dffa21b827ca27": {
       "embedding_similarity": 0.8578,
@@ -161682,6 +161852,16 @@
       "right_title": "정부, SMR·양자 등 '7대 시드' 산업화 위해 민간 전문가 컨설팅 보드 운영",
       "same_event": true
     },
+    "4d6e5c351dbf5886--7571848eece8443a": {
+      "embedding_similarity": 0.8673,
+      "left_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "개별 정책 추진과 외교안보 수장 취임",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "이재명 정부 2기 외교·안보 수장 취임… 핵추진잠수함 및 한미 원자력협정 개정 과제",
+      "same_event": false
+    },
     "4d7358f4912865a1--507a308cc8162c54": {
       "embedding_similarity": 0.8878,
       "left_title": "웨스팅하우스, 500억 달러 이상 IPO 추진…한국 정부 지분 인수 협상 중",
@@ -167130,6 +167310,16 @@
       "reason": "전기본 확정 일정 다룸",
       "reviewed_at": "2026-12-25T22:30:25.279088+00:00",
       "right_title": "김성환 기후장관 “내년 1월 초·중순 12차 전기본 정부안 확정…원전 공론화 결과 반영”",
+      "same_event": false
+    },
+    "51022977490dba5d--5d67f30e35e242c9": {
+      "embedding_similarity": 0.8697,
+      "left_title": "기후부, 제12차 전력수급기본계획 확정 앞두고 재생에너지 제도 개편 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "제도 개편 추진과 기본계획 수립으로 안건이 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
       "same_event": false
     },
     "51022977490dba5d--5edec3aed9034230": {
@@ -188822,6 +189012,16 @@
       "right_title": "모도에너지 보고서, 미국 데이터센터 중단 원인의 62%가 주민 반대와 허가 중단",
       "same_event": false
     },
+    "5a618dc8f26b1b3d--e23161a4593749b3": {
+      "embedding_similarity": 0.8681,
+      "left_title": "모도에너지 보고서, 미국 데이터센터 중단 원인의 62%가 주민 반대와 허가 중단",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "미국 데이터센터 동향과 한국 입법 제언",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "국회입법조사처, 대규모 전력수요 시설 전력망 비용 원인자 부담 원칙 법제화 제언",
+      "same_event": false
+    },
     "5a618dc8f26b1b3d--e7a40d8804247044": {
       "embedding_similarity": 0.887,
       "left_title": "미국 AI 데이터센터 건설 잇단 차질…전력 공급 및 자금 조달 난항",
@@ -194091,6 +194291,66 @@
       "reviewed_at": "2026-09-19T22:55:10.370484+00:00",
       "right_title": "정부, 재생에너지 100GW 목표 속 전력망 병목 해소 과제 직면",
       "same_event": false
+    },
+    "5d67f30e35e242c9--7ca4ea1c3c9f6a0c": {
+      "embedding_similarity": 0.8571,
+      "left_title": "정부, 2040년까지 석탄발전 '제로' 로드맵 추진 및 대체 전원 과제 대두",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 로드맵과 전기본 수립 추진으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
+      "same_event": false
+    },
+    "5d67f30e35e242c9--8c76a67de3114777": {
+      "embedding_similarity": 0.8627,
+      "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 폐지 로드맵과 전기본 수립으로 사안이 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
+      "same_event": false
+    },
+    "5d67f30e35e242c9--9147c68d6bdf4107": {
+      "embedding_similarity": 0.8583,
+      "left_title": "정부, 2040년 석탄발전 폐쇄 계획 발표 속 신규 원전 규모는 미정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 폐쇄 발표와 전기본 수립 추진으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
+      "same_event": false
+    },
+    "5d67f30e35e242c9--c087c57537553bf7": {
+      "embedding_similarity": 0.8487,
+      "left_title": "정부, 2040년까지 석탄발전소 60기 폐지…무탄소 기저전원 원전 역할 부각",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 폐지 정책과 전기본 수립 추진으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
+      "same_event": false
+    },
+    "5d67f30e35e242c9--c909ef86c5f62095": {
+      "embedding_similarity": 0.8654,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "제12차 전력수급기본계획 수립·발표에 관한 보도",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
+      "same_event": true
+    },
+    "5d67f30e35e242c9--eced633be71b94b3": {
+      "embedding_similarity": 0.846,
+      "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "제12차 전력수급기본계획 발표·수립에 관한 보도",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후부, 재생에너지 대보급 및 원전 조화 담은 제12차 전력수급기본계획 수립 예정",
+      "same_event": true
     },
     "5d762385c63caec3--905227c1f85c7eda": {
       "embedding_similarity": 0.8948,
@@ -209562,6 +209822,26 @@
       "right_title": "해남군, 솔라시도에 AI 데이터센터 2GW 집적단지 조성 추진",
       "same_event": false
     },
+    "67daeb72fad7938a--c7e56e35c723aef7": {
+      "embedding_similarity": 0.8576,
+      "left_title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업의 데이터센터 투자 확대와 지자체 청의 현안",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "새만금청, AI 데이터센터 전력 공급 및 공항 지연 등 현안 산적",
+      "same_event": false
+    },
+    "67daeb72fad7938a--c909ef86c5f62095": {
+      "embedding_similarity": 0.8663,
+      "left_title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 확대",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "기업 사업 확대와 정부 기본계획 수립",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "same_event": false
+    },
     "67daeb72fad7938a--f297684a5b7a910b": {
       "embedding_similarity": 0.8525,
       "left_title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 확대",
@@ -212412,6 +212692,16 @@
       "right_title": "HD현대중공업 등 12개 기관, UNIST서 'SMR 해양 기술 실증센터' 출범 협약 체결",
       "same_event": false
     },
+    "69acc9a2a64dbc42--c909ef86c5f62095": {
+      "embedding_similarity": 0.847,
+      "left_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "중앙부처의 전기본 확정과 지자체의 반영 협의로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "우상호 강원도지사, 제12차 전력수급기본계획에 도내 전력망 확충 반영 협의",
+      "same_event": false
+    },
     "69b4715ecac73705--8cf456f02430212d": {
       "embedding_similarity": 0.8529,
       "left_title": "두산그룹, 체코 두코바니 원전 5·6호기 증기터빈 등 3200억원 공급 계약",
@@ -214490,6 +214780,26 @@
       "reason": "대상 사업 다름",
       "reviewed_at": "2026-09-09T18:37:45.049710+00:00",
       "right_title": "충청남도·당진시, 이에프디·엔에프디코리아와 1.2조원 규모 AI 데이터센터 투자 협약 체결",
+      "same_event": false
+    },
+    "6b2440a53c21459b--7ca4ea1c3c9f6a0c": {
+      "embedding_similarity": 0.8582,
+      "left_title": "정부, 2040년까지 석탄발전 '제로' 로드맵 추진 및 대체 전원 과제 대두",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 로드맵과 탄소중립 시나리오 분석으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "에너지경제연구원, 2050년 탄소중립 이행경로 시나리오 분석 결과 발표",
+      "same_event": false
+    },
+    "6b2440a53c21459b--9147c68d6bdf4107": {
+      "embedding_similarity": 0.8425,
+      "left_title": "정부, 2040년 석탄발전 폐쇄 계획 발표 속 신규 원전 규모는 미정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 석탄발전 폐쇄와 연구원 시나리오 분석으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "에너지경제연구원, 2050년 탄소중립 이행경로 시나리오 분석 결과 발표",
       "same_event": false
     },
     "6b250e152ba779eb--8919a752858d9db6": {
@@ -221572,6 +221882,16 @@
       "right_title": "한국 정부, 대미 자주외교 표방에도 한미 원자력협정 개정 논의 진전 부재",
       "same_event": false
     },
+    "6e5e567c02cc521d--7cab067dd6a75887": {
+      "embedding_similarity": 0.8667,
+      "left_title": "민간발전 4사, 2040년 탈석탄 정책에 따른 손실 보전 법제화 요구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "민간발전사 요구와 특정 지급 방식 제안",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "석탄발전소 폐쇄 손실 보전을 위한 할부 지급 방식 제기",
+      "same_event": false
+    },
     "6e76e2ae3f2154b0--d93cc8feb9329ae2": {
       "embedding_similarity": 0.8837,
       "left_title": "AI 데이터센터 특별법 시행령안, 비수도권 전력계통 영향평가 면제 추진",
@@ -222261,6 +222581,16 @@
       "reviewed_at": "2026-11-10T07:41:57.470208+00:00",
       "right_title": "한·튀르키예 정상회담 계기 시놉 신규 원전 프로젝트 금융협력 양해각서 체결",
       "same_event": true
+    },
+    "7013c06eb125fe6b--72fb0f925aadbf25": {
+      "embedding_similarity": 0.8666,
+      "left_title": "일본 전력업계, 중국산 초고압 변압기 품귀 및 공급망 리스크에 조달 다변화 착수",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "일본 업계 동향과 중국 제재 검토",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "중국, 미국의 반도체 통제 맞서 AI 데이터센터 변압기 등 공급망 제재 검토",
+      "same_event": false
     },
     "701525a4e815124e--8c6eb5250550b959": {
       "embedding_similarity": 0.8656,
@@ -231852,6 +232182,16 @@
       "right_title": "미 의회 트럼프 거부권 무력화… 한미 핵잠 및 원자력협정 개정 협상 변수 부상",
       "same_event": false
     },
+    "7571848eece8443a--8846c8b6e72426b6": {
+      "embedding_similarity": 0.866,
+      "left_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "연료봉 제조 추진과 정상회담 쟁점 보도",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "한미 정상회담, 원자력 추진 잠수함 및 우라늄 농축 권한 이행 쟁점",
+      "same_event": false
+    },
     "7571848eece8443a--9008f2c9068c8e84": {
       "embedding_similarity": 0.8837,
       "left_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
@@ -231911,6 +232251,16 @@
       "reviewed_at": "2026-12-31T15:53:00.194198+00:00",
       "right_title": "동아일보 사설, \"핵잠 건조 시작…한미 공동의 로드맵 조속히 마련해야\"",
       "same_event": false
+    },
+    "7571848eece8443a--c3a403788ad9937d": {
+      "embedding_similarity": 0.8656,
+      "left_title": "정부, 핵추진 잠수함 연료봉 국내 제조 추진…한미 군사협정 체결이 관문",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "국내 핵잠 연료봉 제작 추진 동일 사안",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "정부, 미국산 농축우라늄 도입해 국내 연료봉 제작 추진",
+      "same_event": true
     },
     "7571848eece8443a--c58ae03664529e72": {
       "embedding_similarity": 0.8829,
@@ -243661,6 +244011,16 @@
       "reviewed_at": "2026-12-31T15:53:00.194198+00:00",
       "right_title": "민간 석탄발전사 4사, 정부 석탄발전 폐지 로드맵에 9조원 손실 보전 소송 검토",
       "same_event": true
+    },
+    "7cab067dd6a75887--c087c57537553bf7": {
+      "embedding_similarity": 0.8688,
+      "left_title": "정부, 2040년까지 석탄발전소 60기 폐지…무탄소 기저전원 원전 역할 부각",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 정책과 민간발전사의 요구 사안",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "민간발전 4사, 2040년 탈석탄 정책에 따른 손실 보전 법제화 요구",
+      "same_event": false
     },
     "7cab067dd6a75887--e135f6fe6c6e941d": {
       "embedding_similarity": 0.8969,
@@ -267850,6 +268210,16 @@
       "reason": "저장시설 반대와 원자로 균열은 별개 안건",
       "reviewed_at": "2026-11-23T01:39:42.825221+00:00",
       "right_title": "한빛2호기 원자로 내부서 균열 징후 발견…수명연장 중단 요구",
+      "same_event": false
+    },
+    "920839f0749be5d8--95eebc6d21f5e78e": {
+      "embedding_similarity": 0.859,
+      "left_title": "경북도, 영덕 신규 원전 유치 및 해양용 K-MSR 기술개발 등 2026년 에너지 성과 발표",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "에너지 분야 성과와 도정 전체 방향으로 범위가 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "경북도, 2027년 도정 방향 AI·민생·세계화로 설정… HOPES 프로젝트 추진",
       "same_event": false
     },
     "920ec3d45798e4af--959a0bd83cc42eea": {
@@ -314632,6 +315002,16 @@
       "right_title": "산업부, 미국에 대형 원전 최대 8기 건설 방안 검토 보고",
       "same_event": true
     },
+    "c087c57537553bf7--d613e10e6262773b": {
+      "embedding_similarity": 0.8679,
+      "left_title": "정부, 2040년까지 석탄발전소 60기 폐지…무탄소 기저전원 원전 역할 부각",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전체 정책 발표와 개별 발전소 연기",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "정부, 대체 발전소 건설 지연에 하동화력 4기 폐지 연기 추진",
+      "same_event": false
+    },
     "c087c57537553bf7--eea2d7d167529876": {
       "embedding_similarity": 0.8481,
       "left_title": "정부, 2040년까지 석탄발전소 60기 폐지…무탄소 기저전원 원전 역할 부각",
@@ -320881,6 +321261,16 @@
       "reviewed_at": "2026-11-28T09:36:57.201932+00:00",
       "right_title": "한국형 핵추진잠수함 3척 개발 의결, 핵연료 조달 협의 남아",
       "same_event": true
+    },
+    "c7e56e35c723aef7--f9574630eeab2b55": {
+      "embedding_similarity": 0.8725,
+      "left_title": "정부, 호남 산단 및 삼성 투자 연계 AI 공급망 인프라 지원 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 지원 추진 사안과 새만금청 현안 사안으로 다름",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "새만금청, AI 데이터센터 전력 공급 및 공항 지연 등 현안 산적",
+      "same_event": false
     },
     "c7e7e5ac5bd01f11--fdc59ff2116b1ced": {
       "embedding_similarity": 0.8761,
@@ -332510,6 +332900,16 @@
       "reason": "발전 재개와 방사능방재 훈련은 별개",
       "reviewed_at": "2026-10-29T22:37:40.110456+00:00",
       "right_title": "한수원 한울원자력본부, 한울4호기 방사능방재 전체훈련 실시",
+      "same_event": false
+    },
+    "e0bd688e51c3d08d--fca8046648b3c7c6": {
+      "embedding_similarity": 0.8656,
+      "left_title": "영광군, 한빛원전 수명연장 과정서 안전·정보공개 최우선 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전 수명연장과 군수 공약 추진 사안",
+      "reviewed_at": "2027-01-01T00:05:51.664684+00:00",
+      "right_title": "장세일 영광군수, 농어촌 기본소득 및 원전 소재지 자원시설세 인상 연대 추진",
       "same_event": false
     },
     "e0c2d46c6a2b5c2a--f79d16a902e0cbda": {
