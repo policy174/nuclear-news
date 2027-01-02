@@ -1,13 +1,31 @@
 {
- "generated_at": "2027-01-01T12:44:55.792680+09:00",
+ "generated_at": "2027-01-02T10:26:21.744625+09:00",
  "window": "7d",
  "items": [
   {
    "keyword": "데이터센터",
-   "count_now": 162,
-   "count_prev": 153,
-   "direction": "미국 텍사스주의 데이터센터 건설 제한 움직임과 구리 가격 상승에 따른 비용 압박이 제기되는 동시에, 국내외에서 전력 공급 계약과 특별법 시행 등 인프라 확충 및 제도 개편이 추진되고 있다.",
+   "count_now": 156,
+   "count_prev": 152,
+   "direction": "미국 중서부와 텍사스 등지에서 AI 데이터센터의 전력망 비용 부담 및 건설 제한 조치가 추진되는 동시에, 카자흐스탄의 대규모 클러스터 구축과 새만금 사업 등 국내외 인프라 투자가 병행되는 양상을 보이고 있다. 이 과정에서 구리 가격 상승과 인프라 구축 비용 증가로 인한 수익성 검증 문제가 대두되고 있다.",
    "evidence": [
+    {
+     "hash": "b98f3ec8e070f0a3",
+     "title_kr": "미국 중서부 주지사들, AI 데이터센터 전력망 비용 전액 부담 추진",
+     "url": "https://www.theguru.co.kr/news/article.html?no=111641",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "a680302c7ddaad28",
+     "title_kr": "전문가들, 2027년 AI 생태계 속 인프라 구축 비용 상승 및 수익성 과제 지적",
+     "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197198",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "718dd82dbfe79c84",
+     "title_kr": "카자흐스탄, 100억 달러 규모 AI 데이터센터 클러스터 구축 추진",
+     "url": "https://www.joongang.co.kr/article/25492794",
+     "date": "2027-01-02"
+    },
     {
      "hash": "59e0dfea74bfd860",
      "title_kr": "미국 텍사스 주지사 당선인, 무분별한 데이터센터 건설 제동 시사",
@@ -21,29 +39,47 @@
      "date": "2027-01-01"
     },
     {
-     "hash": "a5c848b66a881ab8",
-     "title_kr": "과학기술정보통신부, 3월 AI 데이터센터 특별법 전면 시행 등 2027년 주요 제도 개편",
-     "url": "https://www.dailian.co.kr/news/view/1734285?sc=Naver",
-     "date": "2027-01-01"
-    },
-    {
-     "hash": "517f992524021aec",
-     "title_kr": "미국 엑셀에너지, 데이터센터 전력 공급을 위한 80억 달러 규모 투자 계약 체결",
-     "url": "http://coinreaders.com/282411",
+     "hash": "c7e56e35c723aef7",
+     "title_kr": "새만금청, AI 데이터센터 전력 공급 및 공항 지연 등 현안 산적",
+     "url": "https://www.newsis.com/view/NISX20261231_0003931012",
      "date": "2027-01-01"
     }
    ]
   },
   {
    "keyword": "SMR",
-   "count_now": 77,
-   "count_prev": 139,
-   "direction": "정부의 세제 혜택 확대 및 7대 SEED 프로젝트 추진과 함께, 국내 주요 기업들의 신년사와 지자체 계획에서 SMR 사업 육성 및 투자 의지가 강조되고 있다.",
+   "count_now": 90,
+   "count_prev": 120,
+   "direction": "정부와 지자체가 SMR을 비롯한 미래 산업 육성을 위해 예산 지원과 행정적 뒷받침을 본격화하는 흐름이다. 동시에 글로벌 개발사들은 단독 운영의 경제성 한계를 극복하기 위해 발전 용량을 확대하는 전략을 추진하고 있다.",
    "evidence": [
     {
-     "hash": "570fecb8a20353f6",
-     "title_kr": "박완수 경남도지사, SMR 등 3대 미래산업 육성 의지 표명",
-     "url": "https://www.newsis.com/view/NISX20261231_0003931946",
+     "hash": "e8f22f9670de23e5",
+     "title_kr": "박완수 경남지사, 우주항공·피지컬 AI 및 SMR을 새 성장동력으로 육성 선언",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089675",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "1e54969d2faf52bc",
+     "title_kr": "정부, SMR·핵융합 등 7대 미래산업 육성에 약 4조 원 투입",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=647281",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "f92ea77e400907b2",
+     "title_kr": "정부, 2027년부터 소형모듈원자로(SMR) 및 수소 분야 세제 지원 확대",
+     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "3d3efd510f1e824e",
+     "title_kr": "기후에너지환경부, 제12차 전력수급기본계획 통한 첨단산업 전력 공급 및 원전 건설 행정 지원 표명",
+     "url": "http://www.e-platform.net/news/articleView.html?idxno=108414",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "a5d3256ed3119653",
+     "title_kr": "글로벌 SMR 개발사, 경제성 확보 위해 발전 용량 확대 추진",
+     "url": "https://www.theguru.co.kr/news/article.html?no=111720",
      "date": "2027-01-01"
     },
     {
@@ -51,37 +87,31 @@
      "title_kr": "정부, 2027년부터 소형모듈원자로 포함 미래형 에너지 분야 세제 혜택 확대",
      "url": "https://www.inthenews.co.kr/news/article.html?no=96639",
      "date": "2027-01-01"
-    },
-    {
-     "hash": "0db2867ec8154622",
-     "title_kr": "과기정통부, 경수형 SMR 상용화 및 핵융합 전력 생산 등 7대 SEED 프로젝트 추진",
-     "url": "https://www.sedaily.com/article/20133201",
-     "date": "2027-01-01"
-    },
-    {
-     "hash": "047a33c9dd23b10f",
-     "title_kr": "박정원 두산그룹 회장, 2027년 신년사 통해 AI 시대 원전·SMR 투자 강조",
-     "url": "https://www.etnews.com/20270101000024",
-     "date": "2027-01-01"
-    },
-    {
-     "hash": "f69ae7b2cf5226a1",
-     "title_kr": "정부, 경수형 SMR 상용화 및 핵융합 전력 생산 등 AI 3강 도약 목표 제시",
-     "url": "https://www.koit.co.kr/news/articleView.html?idxno=210747",
-     "date": "2027-01-01"
     }
    ]
   },
   {
    "keyword": "전력망",
-   "count_now": 65,
-   "count_prev": 52,
-   "direction": "대규모 중앙집중형 전력망의 한계 속에서 전력 인프라와 시장 개편 필요성이 제기되었으며, 지역별 전력망 확충과 재생에너지 수용을 위한 정책적 대응이 논의되고 있다.",
+   "count_now": 68,
+   "count_prev": 53,
+   "direction": "미국의 AI 데이터센터 건설과 전력망 교체 수요에 따라 국내 전력기기 업계의 수주가 호조를 보이는 한편, 미국 지역별로는 데이터센터 사업자에게 전력망 비용 전액 부담을 요구하는 움직임이 나타나고 있다. 국내에서도 제12차 전력수급기본계획 반영 협의와 함께 원전 신증설 및 전력망 확충을 통한 에너지 생태계 혁신 요구가 제기되고 있다.",
    "evidence": [
     {
-     "hash": "0daefb3a9c8d4906",
-     "title_kr": "전기신문, 신년기획 ‘K-에너지 리부트’ 통해 전력 인프라와 시장 개편 과제 진단",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376615",
+     "hash": "b98f3ec8e070f0a3",
+     "title_kr": "미국 중서부 주지사들, AI 데이터센터 전력망 비용 전액 부담 추진",
+     "url": "https://www.theguru.co.kr/news/article.html?no=111641",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "f248ae58c52b8127",
+     "title_kr": "미국 AI 데이터센터 짓고 전력망 교체…국내 전력기기 업계 수주 호조",
+     "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008919868&plink=ORI",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "59c5dc93282efb94",
+     "title_kr": "서울경제 사설, 원전 신증설과 전력망 확충 통한 에너지 생태계 혁신 촉구",
+     "url": "https://www.sedaily.com/article/20133267",
      "date": "2027-01-01"
     },
     {
@@ -89,59 +119,65 @@
      "title_kr": "우상호 강원도지사, 제12차 전력수급기본계획에 도내 전력망 확충 반영 협의",
      "url": "https://www.news1.kr/local/kangwon/6404535",
      "date": "2027-01-01"
-    },
-    {
-     "hash": "7c9686caed02dfba",
-     "title_kr": "전력·에너지 전문가 10인, 대규모 중앙집중형 전력망 한계 지적",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376675",
-     "date": "2027-01-01"
-    },
-    {
-     "hash": "6cb3a43a513cd0ab",
-     "title_kr": "기후에너지환경부, 2030년 재생에너지 수용 위한 전력망 혁신대책 추진",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=434126",
-     "date": "2026-12-31"
     }
    ]
   },
   {
    "keyword": "한수원",
-   "count_now": 53,
-   "count_prev": 119,
-   "direction": "한국수력원자력은 체코 두코바니 신규 원전 건설사업 계약 체결 이후, 포천양수발전소 건설현장 동절기 안전점검과 지역 원전소통위원회 및 상생협의회 활동을 이어갔다.",
+   "count_now": 55,
+   "count_prev": 96,
+   "direction": "한국수력원자력은 화천수력 현대화 사업 완료와 포천 양수발전소 건설현장 안전 점검을 시행하는 등 설비 가동과 현장 관리에 주력하고 있다. 또한 체코 원전 수주 성과를 바탕으로 글로벌 영토를 확장하고 원전 제어망의 물리적 분리를 통한 보안 안전성을 강조하고 있다.",
    "evidence": [
     {
-     "hash": "a35edfbcebc2c0b6",
-     "title_kr": "월성원자력본부, 2026년 제4차 원전소통위원회 개최해 현안 공유",
-     "url": "https://biz.heraldcorp.com/article/10984762",
-     "date": "2026-12-31"
+     "hash": "63ecc3660807d186",
+     "title_kr": "한국수력원자력, 화천수력 3호기 현대화 사업 완료 및 27MW 국산 수차 실증",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376767",
+     "date": "2027-01-02"
     },
     {
-     "hash": "0953d4bbc7f3f944",
-     "title_kr": "한수원 컨소시엄, 10월 체코 두코바니 원전 건설사업 계약 체결",
-     "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243417",
-     "date": "2026-12-31"
+     "hash": "3780ffe151565ab0",
+     "title_kr": "국가 핵심시설 해킹 피해 속 한수원 “원전 제어망은 물리적 망 분리로 안전”",
+     "url": "https://www.newsis.com/view/NISX20261230_0003930162",
+     "date": "2027-01-02"
     },
     {
-     "hash": "e5ffdedbeb081aea",
-     "title_kr": "김회천 한국수력원자력 사장, 포천양수발전소 건설현장 동절기 안전점검",
-     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=231086",
-     "date": "2026-12-31"
+     "hash": "662d4f145fca6753",
+     "title_kr": "김회천 한수원 사장, 세밑 포천 양수발전소 건설현장 안전 점검",
+     "url": "https://view.asiae.co.kr/article/2027010113125633384",
+     "date": "2027-01-01"
     },
     {
-     "hash": "dc4867f85d56702a",
-     "title_kr": "홍천양수발전소 풍천리 상생협의회 출범…한수원·시공사와 첫 간담회 개최",
-     "url": "https://www.kwnews.co.kr/article/20261229500366",
-     "date": "2026-12-30"
+     "hash": "ba5f6ab2bb002e04",
+     "title_kr": "한국수력원자력, 체코 원전 및 SMR로 글로벌 영토 확장",
+     "url": "https://www.newspim.com/news/view/20261229000886",
+     "date": "2027-01-01"
+    },
+    {
+     "hash": "bbecb0b5cae19952",
+     "title_kr": "한수원 김회천 사장, 포천양수발전소 현장 안전 점검 실시",
+     "url": "https://www.cstimes.com/news/articleView.html?idxno=734050",
+     "date": "2027-01-01"
     }
    ]
   },
   {
    "keyword": "AI데이터센터",
-   "count_now": 46,
+   "count_now": 47,
    "count_prev": 38,
-   "direction": "정부의 3대 메가프로젝트 투자와 중동의 인프라 전환 속에서, 미국 내 전용 가스발전소 건설과 발전용 엔진 수주 등 급증하는 AI 데이터센터 전력 수요 대응이 본격화되고 있다.",
+   "direction": "글로벌 AI 투자 증가와 함께 AI데이터센터가 정부의 3대 메가프로젝트로 지정되는 등 관련 인프라 확보가 핵심 이슈로 부각되고 있다. 그러나 미국 내에서는 전력난과 주민 반발로 인한 건설 난항이 이어지고 있으며, 국내에서는 전력비 상승에 따른 광역상수도 요금 인상 검토로 이어지고 있다.",
    "evidence": [
+    {
+     "hash": "c9f2ec8df188319e",
+     "title_kr": "글로벌 AI 투자 45% 증가 전망 속 미국 데이터센터 건설 주민 반발 직면",
+     "url": "https://www.joongang.co.kr/article/25492714",
+     "date": "2027-01-02"
+    },
+    {
+     "hash": "a678f19c81dc46fa",
+     "title_kr": "정부, 2016년 이후 동결된 광역상수도 요금 인상 검토 착수",
+     "url": "http://kor.theasian.asia/archives/428642",
+     "date": "2027-01-02"
+    },
     {
      "hash": "856ac22b3da9ffb3",
      "title_kr": "정부, 반도체·피지컬AI·AI데이터센터 '3대 메가프로젝트' 투자 본격화",
@@ -149,54 +185,42 @@
      "date": "2027-01-01"
     },
     {
-     "hash": "e6b991a64c427b56",
-     "title_kr": "중동 산유국, 석유 의존 탈피해 AI 데이터센터 및 인프라 전환 추진",
-     "url": "https://www.g-enews.com/view.php?ud=202612301835376557fbbec65dfb_1",
-     "date": "2026-12-31"
-    },
-    {
-     "hash": "a1cd104ec833ea0f",
-     "title_kr": "미국 NRG 에너지, 텍사스주에 AI 데이터센터 전용 1.2GW 가스발전소 건설",
-     "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas",
-     "date": "2026-12-31"
-    },
-    {
-     "hash": "3fc71e0444aeaad3",
-     "title_kr": "HD건설기계, 4분기 미국 AI 데이터센터용 발전 엔진 1조 원 수주 잇달아",
-     "url": "https://biz.chosun.com/industry/company/2026/12/31/UERQRQ5AKNEFBCKLSK46U6NTIE",
-     "date": "2026-12-31"
+     "hash": "fc1eac38ba88ee84",
+     "title_kr": "전자신문, 2027년 AI 및 전력 인프라 확보 핫이슈 선정",
+     "url": "https://www.etnews.com/20270101000045",
+     "date": "2027-01-01"
     }
    ]
   },
   {
-   "keyword": "핵추진잠수함",
+   "keyword": "전력수요",
    "count_now": 35,
-   "count_prev": 64,
-   "direction": "국방부의 2027년 상세설계 및 건조 계약 추진과 함께 미국산 농축우라늄 도입 및 연료봉 제작 방안이 논의되고 있으며, 국내 조선사 간의 수주 경쟁이 가화되고 있다.",
+   "count_prev": 45,
+   "direction": "AI 데이터센터와 반도체 산업의 급격한 성장에 따라 제12차 전력수급기본계획에서 대규모 최대전력수요 전망이 제기되는 등 전력 수요 증가세가 이어지고 있다. 이에 대응하여 SK그룹 등 주요 기업은 반도체 경쟁력과 전력 수요를 연계한 사업 기회 창출을 모색하고 있다.",
    "evidence": [
     {
-     "hash": "5679b1acbeff146a",
-     "title_kr": "국방부, 한국형 핵추진잠수함 2027년 상세설계 및 건조 계약 추진",
-     "url": "https://www.segye.com/newsView/20270101503672?OutUrl=naver",
+     "hash": "677502848d48eddd",
+     "title_kr": "제12차 전기본 2040년 최대전력수요 158.4GW 전망…반도체·AI 전력수요 급증",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376674",
      "date": "2027-01-01"
     },
     {
-     "hash": "c3a403788ad9937d",
-     "title_kr": "정부, 미국산 농축우라늄 도입해 국내 연료봉 제작 추진",
-     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010&wlog_tag3=naver",
-     "date": "2026-12-31"
+     "hash": "3d82f79b289c29b0",
+     "title_kr": "최태원 SK 회장, AI 플라이휠 전략과 전력 수요를 연계한 새해 구상 밝혀",
+     "url": "https://www.joongang.co.kr/article/25492652",
+     "date": "2027-01-01"
     },
     {
-     "hash": "f7919782e8a517c6",
-     "title_kr": "한국형 핵추진잠수함, 내년 상세설계 착수 추진…핵연료·시설 확보는 과제",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751410",
-     "date": "2026-12-30"
+     "hash": "0594d9814d910229",
+     "title_kr": "최태원 SK그룹 회장 “반도체와 에너지 결합해 AI 시대 전력 수요 대응할 것”",
+     "url": "https://www.jibs.co.kr/news/articles/articlesDetail/69389?feed=na",
+     "date": "2027-01-01"
     },
     {
-     "hash": "2aae6535b4a52325",
-     "title_kr": "29조원 규모 한국형 핵추진잠수함 사업, HD현대중공업·한화오션 수주 경쟁 가화",
-     "url": "https://www.metroseoul.co.kr/article/20261230500740",
-     "date": "2026-12-30"
+     "hash": "872aa21576b18f40",
+     "title_kr": "IEA, AI 데이터센터 및 전기화 확대로 세계 전력수요 증가세 전망",
+     "url": "https://www.dailyt.co.kr/article/view/dlt202701010011",
+     "date": "2027-01-01"
     }
    ]
   }
