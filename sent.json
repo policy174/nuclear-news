@@ -4970,14 +4970,19 @@
     "b9a2c0659c00d3a8": "2027-01-02T09:01:48.018564+00:00",
     "e51a91e617c7ff40": "2027-01-02T09:01:48.018564+00:00",
     "cc3a76d4757ea116": "2027-01-02T09:01:48.018564+00:00",
-    "073406f8c3c86e61": "2027-01-02T09:01:48.018564+00:00"
+    "073406f8c3c86e61": "2027-01-02T09:01:48.018564+00:00",
+    "e8454d3697c03747": "2027-01-02T09:50:42.648693+00:00",
+    "2ad0cf4bbe7f7369": "2027-01-02T09:50:42.648693+00:00",
+    "7f73787835db6816": "2027-01-02T09:50:42.648693+00:00",
+    "d4f2798b000e63d1": "2027-01-02T09:50:42.648693+00:00",
+    "ee2cc2c9165c2bcf": "2027-01-02T09:50:42.648693+00:00"
   },
   "source_yield": {
-    "at": "2027-01-02T09:03:50+00:00",
+    "at": "2027-01-02T09:51:55+00:00",
     "counts": {
       "한수원 보도자료": 10,
-      "원안위 보도자료": 0,
-      "산업부 보도자료": 0,
+      "원안위 보도자료": 15,
+      "산업부 보도자료": 10,
       "원자력연구원 보도자료": 10,
       "IAEA Top News": 15,
       "WNN": 21,
@@ -4998,17 +5003,17 @@
       "POWER Magazine": 10,
       "Le Monde 에너지": 20,
       "FT 원자력": 5,
-      "Les Échos 원자력": 9,
+      "Les Échos 원자력": 10,
       "E&E News 원자력": 0,
       "Nuclear Engineering International": 0,
       "Euractiv 원자력": 0,
       "국내 원자력 보도": 10
     },
-    "kept": {},
-    "errors": {
-      "원안위 보도자료": "ConnectTimeout: HTTPSConnectionPool(host='www.nssc.go.kr', port=443): Max retries exceeded with url: /ajaxf/FR_BBS_SVC/BBSViewList.do (Caused by ConnectTimeoutE",
-      "산업부 보도자료": "ConnectTimeout: HTTPSConnectionPool(host='www.motir.go.kr', port=443): Max retries exceeded with url: /kor/article/ATCL3f49a5a8c/rss (Caused by ConnectTimeoutEr"
-    }
+    "kept": {
+      "La Tribune 원자력": 1,
+      "Les Échos 원자력": 1
+    },
+    "errors": {}
   },
   "scrap_seeds": {},
   "scrap_history": {
