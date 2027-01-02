@@ -582,6 +582,16 @@
       "right_title": "기후부, 제12차 전력수급기본계획 정부안 및 초광역특구법 추진",
       "same_event": true
     },
+    "008724e7f8d1ce7a--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8484,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 안건 추진",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후부, 제12차 전력수급기본계획 정부안 및 초광역특구법 추진",
+      "same_event": false
+    },
     "008e7e0864752ea7--0b9766ca2b9a7199": {
       "embedding_similarity": 0.8431,
       "left_title": "한수원, 대우건설·두산에너빌리티와 체코 두코바니 원전사업 시공 협약 종료",
@@ -6449,6 +6459,16 @@
       "prompt_version": 1,
       "reason": "전기본 확정과 재생에너지 고시는 다른 안건",
       "reviewed_at": "2026-12-30T23:34:22.381050+00:00",
+      "right_title": "정부, 2035년 재생에너지 발전 비중 30% 이상 확정 고시",
+      "same_event": false
+    },
+    "0308e2d9f356826a--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8588,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 정책 고시",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "정부, 2035년 재생에너지 발전 비중 30% 이상 확정 고시",
       "same_event": false
     },
@@ -34692,6 +34712,16 @@
       "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 확정 전망",
       "same_event": false
     },
+    "0e5766da4846d985--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8567,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정책 방침과 일정 전망",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 확정 전망",
+      "same_event": false
+    },
     "0e5766da4846d985--fd905aef340742d9": {
       "embedding_similarity": 0.8566,
       "left_title": "임이자 의원, 제12차 전력수급기본계획 정부안 지연 원인 진단 정책토론회 개최",
@@ -37320,6 +37350,16 @@
       "reason": "탈석탄 대체전원과 원전·재생 조화",
       "reviewed_at": "2027-01-01T19:34:01.039006+00:00",
       "right_title": "김성환 기후부 장관, 제12차 전기본서 원전·재생에너지 조화 해법 제시",
+      "same_event": false
+    },
+    "0f80c2dfe2c64572--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8878,
+      "left_title": "정부, 2040년 탈석탄 추진 속 제12차 전력수급기본계획서 대체 전원 및 전력망 확충 마련",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "탈석탄 대체전원 및 전력망 확충 보도로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
       "same_event": false
     },
     "0f80c2dfe2c64572--ec36b124dbdb27fc": {
@@ -49450,6 +49490,16 @@
       "reason": "규제 개편 소식과 기업 투자의견 하향",
       "reviewed_at": "2026-11-21T16:36:39.143435+00:00",
       "right_title": "삼성물산 SMR 파트너 GE버노바, 증권가 투자 의견 하향 조정",
+      "same_event": false
+    },
+    "144e89ad501da395--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8541,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 방침과 개인 제언",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "홍의락 한국가스공사 사장, 제12차 전기본서 원전·재생·가스 역할 재설계 제언",
       "same_event": false
     },
     "144ec370e09d6834--23abad8c5185dc8c": {
@@ -76772,6 +76822,16 @@
       "right_title": "기후부 김성환 장관, 전력수급기본계획 위한 원전 공론화 정책권고안 수령",
       "same_event": true
     },
+    "2084f96e3a7716d6--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8478,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "권고안 수령과 전기본 방침",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후부 김성환 장관, 전력수급기본계획 위한 원전 공론화 정책권고안 수령",
+      "same_event": false
+    },
     "2084f96e3a7716d6--eced633be71b94b3": {
       "embedding_similarity": 0.8578,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -82639,6 +82699,16 @@
       "prompt_version": 1,
       "reason": "전기본 확정과 석탄발전 폐지는 다른 안건",
       "reviewed_at": "2026-12-30T23:34:22.381050+00:00",
+      "right_title": "기후부, 2040년 석탄발전 60기 전면 폐지 로드맵 발표…탄소중립 정합성 지적",
+      "same_event": false
+    },
+    "23b33027eaf227fd--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8488,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 계획과 전기본 방침",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "기후부, 2040년 석탄발전 60기 전면 폐지 로드맵 발표…탄소중립 정합성 지적",
       "same_event": false
     },
@@ -101772,6 +101842,16 @@
       "right_title": "정부, 2027년 재생에너지 누적보급 목표 50GW 설정 및 RPS 폐지 추진",
       "same_event": false
     },
+    "2cada61bcc474f94--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8565,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 재생에너지 정책",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "정부, 2027년 재생에너지 누적보급 목표 50GW 설정 및 RPS 폐지 추진",
+      "same_event": false
+    },
     "2cb571df0cade074--f64d1b2239fdd371": {
       "embedding_similarity": 0.8835,
       "left_title": "정부, 2차 공공기관 이전 계획 확정…한국원자력안전재단 등 경북 배정",
@@ -103310,6 +103390,16 @@
       "reason": "부처 개편 논의와 전기본 확정",
       "reviewed_at": "2026-12-31T01:52:11.047428+00:00",
       "right_title": "기후에너지환경부, AI·반도체 전력수요 반영한 제12차 전기본 2월 확정",
+      "same_event": false
+    },
+    "2dcf2bd68f6a517a--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8516,
+      "left_title": "기후에너지환경부 1년…에너지 정책 산업부 환원론 대두",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "조직 개편론과 정책 방침",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
       "same_event": false
     },
     "2dd3840274a506c5--44a52742358c109b": {
@@ -126902,6 +126992,16 @@
       "right_title": "제12차 전력수급기본계획, 원전 공론화 진통으로 수립 지연",
       "same_event": false
     },
+    "384b65361c50eb79--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8548,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 방침과 지연 동향",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "제12차 전력수급기본계획, 원전 공론화 진통으로 수립 지연",
+      "same_event": false
+    },
     "384b65361c50eb79--eced633be71b94b3": {
       "embedding_similarity": 0.8696,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -136402,6 +136502,16 @@
       "right_title": "한국가스공사, 제12차 전기본에서 원전·재생에너지와 가스 역할 재설계 제안",
       "same_event": false
     },
+    "3d189c6924504fb2--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8781,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "가스공사의 제안 보도로 주체가 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "한국가스공사, 제12차 전기본에서 원전·재생에너지와 가스 역할 재설계 제안",
+      "same_event": false
+    },
     "3d1a03d307cd3c62--b795e4f7e7503f80": {
       "embedding_similarity": 0.8891,
       "left_title": "HD현대, AI 전력 인프라 투자 확대…1.6조 발전설비 수주",
@@ -138971,6 +139081,16 @@
       "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
       "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
       "same_event": true
+    },
+    "3ddead341c1d8f96--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8816,
+      "left_title": "정부, 제12차 전력수급기본계획 앞서 원전 비중 30% 찬성 공론화 진행",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전 비중 공론화 진행 보도로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "same_event": false
     },
     "3ddead341c1d8f96--ec36b124dbdb27fc": {
       "embedding_similarity": 0.8456,
@@ -166192,6 +166312,16 @@
       "right_title": "제12차 전력수급기본계획 정부안 지연…원전 공론화 차질 우려",
       "same_event": false
     },
+    "50159c5d4378ec94--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8502,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 방침과 지연 우려",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "제12차 전력수급기본계획 정부안 지연…원전 공론화 차질 우려",
+      "same_event": false
+    },
     "50159c5d4378ec94--eced633be71b94b3": {
       "embedding_similarity": 0.8455,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -189392,6 +189522,16 @@
       "right_title": "기후에너지환경부, 변전소 건설 단축 및 제12차 전력수급기본계획 방향 발표",
       "same_event": true
     },
+    "5a3f81e9ad71e393--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8899,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "변전소 건설 단축 등 계획 방향으로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 변전소 건설 단축 및 제12차 전력수급기본계획 방향 발표",
+      "same_event": false
+    },
     "5a3f81e9ad71e393--eced633be71b94b3": {
       "embedding_similarity": 0.8592,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -190119,6 +190259,16 @@
       "prompt_version": 1,
       "reason": "시민단체 촉구와 장관의 확정 방침",
       "reviewed_at": "2026-12-20T15:51:52.794426+00:00",
+      "right_title": "김성환 기후장관 “내년 1월 초·중순 12차 전기본 정부안 확정…원전 공론화 결과 반영”",
+      "same_event": false
+    },
+    "5ab6ebeed3bac0c8--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8983,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "확정 일정 및 공론화 반영 발표로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "김성환 기후장관 “내년 1월 초·중순 12차 전기본 정부안 확정…원전 공론화 결과 반영”",
       "same_event": false
     },
@@ -196842,6 +196992,16 @@
       "right_title": "정부, 2040년 탈석탄 정책 수정해 일부 석탄발전 존치 추진",
       "same_event": false
     },
+    "5edec3aed9034230--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8881,
+      "left_title": "기후에너지환경부, 제11차 전기본 반영 신규 LNG 열병합발전소 용량시장 입찰 추진",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "11차 LNG 용량시장 보도로 대상이 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "same_event": false
+    },
     "5edec3aed9034230--ecebd9709169d7c4": {
       "embedding_similarity": 0.8474,
       "left_title": "기후에너지환경부, 제11차 전기본 반영 신규 LNG 열병합발전소 용량시장 입찰 추진",
@@ -197891,6 +198051,16 @@
       "reviewed_at": "2026-12-16T13:24:55.452391+00:00",
       "right_title": "원전공론화위원회, 제12차 전력수급기본계획 2040년 원전 비중 권고안 발표 앞둬",
       "same_event": true
+    },
+    "6035170fb06822a1--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8512,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화위 동향과 기후부 방침",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "원전공론화위원회, 제12차 전력수급기본계획 2040년 원전 비중 권고안 발표 앞둬",
+      "same_event": false
     },
     "6035170fb06822a1--eced633be71b94b3": {
       "embedding_similarity": 0.8974,
@@ -219602,6 +219772,16 @@
       "right_title": "한수원노조, 제12차 전기본 지연 비판 및 에너지 정책 조직 개편 촉구",
       "same_event": false
     },
+    "6cd520def51f9603--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8579,
+      "left_title": "한수원노조, 제12차 전기본 지연 비판 및 에너지 정책 조직 개편 촉구",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "노조 주장과 정부 발표",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "same_event": false
+    },
     "6cd520def51f9603--eced633be71b94b3": {
       "embedding_similarity": 0.8511,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -221069,6 +221249,16 @@
       "prompt_version": 1,
       "reason": "권고안 폐기 촉구와 공론화 착수로 단계 다름",
       "reviewed_at": "2026-12-16T10:18:52.807456+00:00",
+      "right_title": "산업통상자원부, 제12차 전력수급기본계획 원전 비중 공론화 착수",
+      "same_event": false
+    },
+    "6d839a6267859ae3--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8625,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "산업통상자원부 공론화 착수로 주체 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "산업통상자원부, 제12차 전력수급기본계획 원전 비중 공론화 착수",
       "same_event": false
     },
@@ -225080,6 +225270,16 @@
       "reason": "투자 발표와 취임 1년 경영 동향으로 다름",
       "reviewed_at": "2026-10-17T12:50:56.766691+00:00",
       "right_title": "HD현대 정기선 회장 취임 1년, 테라파워 협력 SMR 설비 제작 추진",
+      "same_event": false
+    },
+    "71563809f1d1fb90--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8761,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "에너지경제연구원장의 주장으로 주체 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "송재도 에너지경제연구원장, 제12차 전기본서 전력망 유연성과 재생에너지 확대 강조",
       "same_event": false
     },
     "7160a03bddccd9ff--cb38eed27ac4ccd4": {
@@ -235102,6 +235302,16 @@
       "right_title": "전력거래소, 내년 상반기 4차 BESS 중앙계약시장 확대 개설 추진",
       "same_event": false
     },
+    "7633466ab1a0eef5--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8546,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "서로 다른 사안",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "전력거래소, 내년 상반기 4차 BESS 중앙계약시장 확대 개설 추진",
+      "same_event": false
+    },
     "7633466ab1a0eef5--eced633be71b94b3": {
       "embedding_similarity": 0.8403,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -238279,6 +238489,16 @@
       "prompt_version": 1,
       "reason": "대상 계획 차수 다름",
       "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
+      "right_title": "기후에너지환경부, 제1차 전력수급기본계획 수립 지연",
+      "same_event": false
+    },
+    "78122516570859fc--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8735,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "1차 전기본 수립 지연 보도로 대상 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "기후에너지환경부, 제1차 전력수급기본계획 수립 지연",
       "same_event": false
     },
@@ -242581,6 +242801,16 @@
       "reviewed_at": "2026-12-31T10:18:50.838443+00:00",
       "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
       "same_event": true
+    },
+    "7b26a695cb81ca96--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8512,
+      "left_title": "원전 공론화위원회, 2040년 원전 비중 30~50% 확대 정책권고안 제출",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화위 권고와 기후부 방침",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "same_event": false
     },
     "7b26a695cb81ca96--e42462e7a846e52b": {
       "embedding_similarity": 0.8515,
@@ -247212,6 +247442,16 @@
       "right_title": "원전 공론화위, AI 수요 대응 위해 12차 전기본 원전 확대 권고",
       "same_event": false
     },
+    "7ef44e5014176c55--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8604,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전공론화위 AI 수요 대응 권고로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "원전 공론화위, AI 수요 대응 위해 12차 전기본 원전 확대 권고",
+      "same_event": false
+    },
     "7ef44e5014176c55--eced633be71b94b3": {
       "embedding_similarity": 0.8642,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -250369,6 +250609,16 @@
       "prompt_version": 1,
       "reason": "정부 발표와 연구소 지적 의견으로 달라",
       "reviewed_at": "2026-12-30T23:34:22.381050+00:00",
+      "right_title": "녹색전환연구소, 제12차 전기본서 신규 원전 확대에 따른 계통 부담 지적",
+      "same_event": false
+    },
+    "8256bcd2e9eae4d0--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8602,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "녹색전환연구소의 지적 의견으로 주체 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "녹색전환연구소, 제12차 전기본서 신규 원전 확대에 따른 계통 부담 지적",
       "same_event": false
     },
@@ -263722,6 +263972,16 @@
       "right_title": "정부, 2040년 탈석탄 정책 수정해 일부 석탄발전 존치 추진",
       "same_event": false
     },
+    "8c76a67de3114777--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8774,
+      "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "석탄발전 폐지 로드맵 확정 보도로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "same_event": false
+    },
     "8c76a67de3114777--ecebd9709169d7c4": {
       "embedding_similarity": 0.8665,
       "left_title": "기후에너지환경부, 2040년까지 석탄발전 60기 단계적 폐지 로드맵 확정",
@@ -267362,6 +267622,16 @@
       "right_title": "제12차 전기본 확정 지연 우려…AI·원전 투자 불확실성 증대",
       "same_event": false
     },
+    "910b17912e6d4c4c--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8502,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 방침과 지연 우려",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "제12차 전기본 확정 지연 우려…AI·원전 투자 불확실성 증대",
+      "same_event": false
+    },
     "910b17912e6d4c4c--eced633be71b94b3": {
       "embedding_similarity": 0.8427,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -270809,6 +271079,16 @@
       "prompt_version": 1,
       "reason": "특정 성명 발표와 종합적 지연 동향 분석",
       "reviewed_at": "2026-12-16T13:24:55.452391+00:00",
+      "right_title": "제12차 전력수급기본계획 수립 지연…에너지정책 불확실성 우려 증폭",
+      "same_event": false
+    },
+    "9332d91f1c506d22--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8501,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 방침과 지연 우려",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "제12차 전력수급기본계획 수립 지연…에너지정책 불확실성 우려 증폭",
       "same_event": false
     },
@@ -276732,6 +277012,16 @@
       "right_title": "기후에너지부 장관, 원전 확대 공론화 결과 제12차 전력수급기본계획에 최대한 반영 방침 표명",
       "same_event": false
     },
+    "97f0b2089136e9ec--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8789,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전 확대 공론화 결과 반영 발표로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지부 장관, 원전 확대 공론화 결과 제12차 전력수급기본계획에 최대한 반영 방침 표명",
+      "same_event": false
+    },
     "97f0b2089136e9ec--eced633be71b94b3": {
       "embedding_similarity": 0.8672,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -282482,6 +282772,16 @@
       "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
       "same_event": true
     },
+    "9b5e11e3a0a2bbf1--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8805,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부안 공개 일정 보도로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 제12차 전력수급기본계획 정부안 내년 1월 중순 공개 예정",
+      "same_event": false
+    },
     "9b5e11e3a0a2bbf1--eced633be71b94b3": {
       "embedding_similarity": 0.8789,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -284222,6 +284522,16 @@
       "right_title": "김성환 장관 \"가정용 전기요금 인상 계획 없어…12차 전기본서 신규 원전 검토\"",
       "same_event": false
     },
+    "9db9bdd96c73ae02--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8939,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "전기요금 및 신규원전 검토 보도로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "김성환 장관 \"가정용 전기요금 인상 계획 없어…12차 전기본서 신규 원전 검토\"",
+      "same_event": false
+    },
     "9db9bdd96c73ae02--eced633be71b94b3": {
       "embedding_similarity": 0.867,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -284679,6 +284989,16 @@
       "prompt_version": 1,
       "reason": "전기본 확정과 재생에너지 정부안은 별개",
       "reviewed_at": "2026-12-30T23:34:22.381050+00:00",
+      "right_title": "기후에너지환경부, 2030년 재생에너지 100GW 달성 위한 제12차 전기본 정부안 공개 앞둬",
+      "same_event": false
+    },
+    "9e3804aaaf670eb7--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8815,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "재생에너지 100GW 달성 보도로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "기후에너지환경부, 2030년 재생에너지 100GW 달성 위한 제12차 전기본 정부안 공개 앞둬",
       "same_event": false
     },
@@ -287079,6 +287399,16 @@
       "prompt_version": 1,
       "reason": "시민단체 요구와 확정 연기 전망은 별개",
       "reviewed_at": "2026-12-17T09:19:34.334699+00:00",
+      "right_title": "제12차 전력수급기본계획 확정 시점 내년 2월로 연기 전망",
+      "same_event": false
+    },
+    "a072c8e98323797b--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8499,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 방침과 연기 전망",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "제12차 전력수급기본계획 확정 시점 내년 2월로 연기 전망",
       "same_event": false
     },
@@ -291910,6 +292240,16 @@
       "reason": "새울 3호기 상업운전 목표 vs 재정지",
       "reviewed_at": "2026-09-08T06:57:11.751282+00:00",
       "right_title": "한수원 새울 3호기, 재가동 이틀 만에 배관 누설로 수동 정지",
+      "same_event": false
+    },
+    "a4c25dfb7d45ac79--e313a24f6d34b61e": {
+      "embedding_similarity": 0.858,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부 발표와 노조 주장",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "한수원노조, 제12차 전기본 지연 비판 및 산업통상부 에너지정책 복귀 촉구",
       "same_event": false
     },
     "a4cff403d7cd67f3--cef8e4e842a5f89c": {
@@ -302602,6 +302942,16 @@
       "right_title": "원전 공론화위, 2040년 원전 비중 30% 이상 권고…제12차 전기본 내년 1월 마련",
       "same_event": false
     },
+    "b08a0c84d668b3cb--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8511,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "공론화위 권고와 기후부 방침",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "원전 공론화위, 2040년 원전 비중 30% 이상 권고…제12차 전기본 내년 1월 마련",
+      "same_event": false
+    },
     "b08a0c84d668b3cb--eced633be71b94b3": {
       "embedding_similarity": 0.8514,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -310679,6 +311029,16 @@
       "prompt_version": 1,
       "reason": "전기본 확정과 공론화위 권고안",
       "reviewed_at": "2026-12-31T01:52:11.047428+00:00",
+      "right_title": "원전공론화위, 2040년 전력수요 750TWh 이상 시 원전 비중 30~50% 권고",
+      "same_event": false
+    },
+    "bb37898ef7389ab0--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8723,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "원전공론화위 권고안 보도로 주체 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
       "right_title": "원전공론화위, 2040년 전력수요 750TWh 이상 시 원전 비중 30~50% 권고",
       "same_event": false
     },
@@ -319931,6 +320291,16 @@
       "reviewed_at": "2026-12-30T23:34:22.381050+00:00",
       "right_title": "기후에너지환경부, 내년 1월 초중순 제12차 전력수급기본계획 정부안 확정",
       "same_event": true
+    },
+    "c4a2d525e341ad95--e313a24f6d34b61e": {
+      "embedding_similarity": 0.9049,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "정부안 확정 일정 발표와 조화 대책으로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "기후에너지환경부, 내년 1월 초중순 제12차 전력수급기본계획 정부안 확정",
+      "same_event": false
     },
     "c4a2d525e341ad95--eced633be71b94b3": {
       "embedding_similarity": 0.9007,
@@ -333122,6 +333492,16 @@
       "right_title": "SK하이퍼, 15GW AI 데이터센터 구축 위해 3500억 달러 자금 조달 추진",
       "same_event": false
     },
+    "dd7eaedca2c90723--e313a24f6d34b61e": {
+      "embedding_similarity": 0.9085,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "12차 전기본 원전·재생에너지 조화 발표 동일",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "김성환 기후부 장관, 제12차 전기본서 원전·재생에너지 조화 해법 제시",
+      "same_event": true
+    },
     "dd7eaedca2c90723--eced633be71b94b3": {
       "embedding_similarity": 0.8655,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -334042,6 +334422,16 @@
       "right_title": "태양광 발전 늘면서…전력시장 피크 점점 '저녁형'으로",
       "same_event": false
     },
+    "e144cd233dd5348c--e313a24f6d34b61e": {
+      "embedding_similarity": 0.8705,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "시민참여단 권고안 반영 검토 보도로 다름",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "김성환 장관, 제12차 전력수급기본계획에 시민참여단 원전 권고안 반영 검토",
+      "same_event": false
+    },
     "e144cd233dd5348c--eced633be71b94b3": {
       "embedding_similarity": 0.8573,
       "left_title": "기후에너지환경부, 2040년 원전 비중 쟁점 담은 12차 전기본 권고안 17일 발표 예정",
@@ -334650,6 +335040,16 @@
       "reason": "권고안 발표와 정책 방침",
       "reviewed_at": "2027-01-02T01:09:01.507587+00:00",
       "right_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "same_event": false
+    },
+    "e313a24f6d34b61e--fd200faf83c7be8a": {
+      "embedding_similarity": 0.8504,
+      "left_title": "기후에너지환경부, 제12차 전기본에 원전·재생에너지 조화 대책 반영 방침 밝혀",
+      "model": "gemini-3.5-flash",
+      "prompt_version": 1,
+      "reason": "권고안 전달과 기후부 방침",
+      "reviewed_at": "2027-01-02T03:29:40.563848+00:00",
+      "right_title": "원전공론화위원회, 제12차 전기본 원전 비중 30~50% 권고안 김성환 장관에 전달",
       "same_event": false
     },
     "e3194ad7dd50f4f9--fa0f8dbbd606c64d": {
